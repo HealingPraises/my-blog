@@ -1,0 +1,33 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+	</head>
+	<body>
+		<Header />
+		<main>
+			<div style="display: flex; align-items: center; gap: 20px;">
+  <img src="/ProfilePicture.png" alt="Welcome to Healing Praises" width="130" />
+  <h1>Welcome to Healing Praises!</h1>
+</div>
+			<p>
+    This is the official blog supporting Healing Praises Christian Sound Healing. Healing Praises is a video channel for whole-person wellness—body, mind, and spirit—through sacred sound and vibrational healing. Rooted in the truth that consciousness is real and every person is a child of God, it offers original Scripture-inspired tongue drum hymns, tuning forks, singing bowls, and healing frequencies woven into guided meditations alongside natural wellness practices.
+</p>
+<p>
+    Sessions help viewers find calm, clarity, and vitality using accessible, non-pharmaceutical tools reflecting the Creator's design for flourishing. Scripture-based tongue drum hymnody grounds practice in gratitude and worship, while repetitive rhythmic patterns encourage meditative states.
+</p>
+<p>
+    The channel exists to equip, restoring praise as a source of healing and renewal. Sound is not a gimmick; frequency is not a fad; meditation is not a luxury. These are meaningful parts of a personal well-being toolkit, made accessible to everyone choosing an active role in their health.
+</p>   
+			
+		</main>
+		<Footer />
+	</body>
+</html>
