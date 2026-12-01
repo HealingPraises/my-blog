@@ -2,6 +2,9 @@
 title: 'How I Built This Website for Free'
 description: 'The step-by-step story of how I went from zero to a live blog + YouTube companion site, spending $0 on hosting.'
 pubDate: 'Nov 30, 2026'
+image:
+  url: "/ProfilePicture.png"
+  alt: "Healing Praises"
 ---
 <img src="/ProfilePicture.png" alt="Healing Praises" style="max-width: 300px; height: auto; display: block; margin: 0 auto; border-radius: 12px;" />
 

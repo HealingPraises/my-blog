@@ -2,7 +2,11 @@
 title: "Markdown Style Guide"
 description: "A quick reference for the Markdown syntax I use to write blog posts on this site."
 pubDate: 2026-12-01
+image:
+  url: "/MarkdownPicture.png"
+  alt: "Markdown logo"
 ---
+
 
 A quick reference for the Markdown syntax I use to write blog posts. Everything below is standard Markdown that Astro renders automatically.
 
