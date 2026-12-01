@@ -1,214 +1,181 @@
 ---
-title: 'Markdown Style Guide'
-description: 'Here is a sample of some basic Markdown syntax that can be used when writing Markdown content in Astro.'
-pubDate: 'Jun 19 2024'
-heroImage: '../../assets/blog-placeholder-1.jpg'
+title: "Markdown Style Guide"
+description: "A quick reference for the Markdown syntax I use to write blog posts on this site."
+pubDate: 2026-12-01
 ---
 
-Here is a sample of some basic Markdown syntax that can be used when writing Markdown content in Astro.
+A quick reference for the Markdown syntax I use to write blog posts. Everything below is standard Markdown that Astro renders automatically.
+
+## Text Formatting
+
+| Result | Syntax |
+|---|---|
+| **Bold** | `**bold**` |
+| *Italic* | `*italic*` |
+| ***Bold italic*** | `***both***` |
+| ~~Strikethrough~~ | `~~strikethrough~~` |
+| `Inline code` | `` `code` `` |
 
 ## Headings
 
-The following HTML `<h1>`—`<h6>` elements represent six levels of section headings. `<h1>` is the highest section level while `<h6>` is the lowest.
+Use hash marks before your text:
 
-# H1
+- One hash = Heading 1 (use sparingly — your post title is already an h1)
+- Two hashes = Heading 2 (main sections)
+- Three hashes = Heading 3 (subsections)
+- Four hashes = Heading 4 (rarely needed)
 
-## H2
+**Rule of thumb:** Use `##` for your main sections and `###` for subsections. Skip `#` entirely in your post body — Astro already renders your frontmatter `title` as the page's `<h1>`.
 
-### H3
+## Links
 
-#### H4
+Syntax:
 
-##### H5
+    [Link text](https://example.com)
 
-###### H6
-
-## Paragraph
-
-Xerum, quo qui aut unt expliquam qui dolut labo. Aque venitatiusda cum, voluptionse latur sitiae dolessi aut parist aut dollo enim qui voluptate ma dolestendit peritin re plis aut quas inctum laceat est volestemque commosa as cus endigna tectur, offic to cor sequas etum rerum idem sintibus eiur? Quianimin porecus evelectur, cum que nis nust voloribus ratem aut omnimi, sitatur? Quiatem. Nam, omnis sum am facea corem alique molestrunt et eos evelece arcillit ut aut eos eos nus, sin conecerem erum fuga. Ri oditatquam, ad quibus unda veliamenimin cusam et facea ipsamus es exerum sitate dolores editium rerore eost, temped molorro ratiae volorro te reribus dolorer sperchicium faceata tiustia prat.
-
-Itatur? Quiatae cullecum rem ent aut odis in re eossequodi nonsequ idebis ne sapicia is sinveli squiatum, core et que aut hariosam ex eat.
+Renders as: [Link text](https://example.com)
 
 ## Images
 
-### Syntax
+Syntax:
 
-```markdown
-![Alt text](./full/or/relative/path/of/image)
-```
+    ![Alt text describing the image](/image-file.png)
 
-### Output
+Put the image file in your `public/` folder and reference it with a leading `/`.
 
-![blog placeholder](../../assets/blog-placeholder-about.jpg)
+## Lists
 
-## Blockquotes
+### Unordered (bullet) list
 
-The blockquote element represents content that is quoted from another source, optionally with a citation which must be within a `footer` or `cite` element, and optionally with in-line changes such as annotations and abbreviations.
+Syntax:
 
-### Blockquote without attribution
+    - First item
+    - Second item
+    - Third item
 
-#### Syntax
+Renders as:
 
-```markdown
-> Tiam, ad mint andaepu dandae nostion secatur sequo quae.  
-> **Note** that you can use _Markdown syntax_ within a blockquote.
-```
+- First item
+- Second item
+- Third item
 
-#### Output
+### Ordered (numbered) list
 
-> Tiam, ad mint andaepu dandae nostion secatur sequo quae.  
-> **Note** that you can use _Markdown syntax_ within a blockquote.
+Syntax:
 
-### Blockquote with attribution
+    1. First step
+    2. Second step
+    3. Third step
 
-#### Syntax
+Renders as:
 
-```markdown
-> Don't communicate by sharing memory, share memory by communicating.<br>
-> — <cite>Rob Pike[^1]</cite>
-```
-
-#### Output
-
-> Don't communicate by sharing memory, share memory by communicating.<br>
-> — <cite>Rob Pike[^1]</cite>
-
-[^1]: The above quote is excerpted from Rob Pike's [talk](https://www.youtube.com/watch?v=PAAkCSZUG1c) during Gopherfest, November 18, 2015.
-
-## Tables
-
-### Syntax
-
-```markdown
-| Italics   | Bold     | Code   |
-| --------- | -------- | ------ |
-| _italics_ | **bold** | `code` |
-```
-
-### Output
-
-| Italics   | Bold     | Code   |
-| --------- | -------- | ------ |
-| _italics_ | **bold** | `code` |
-
-## Code Blocks
-
-### Syntax
-
-we can use 3 backticks ``` in new line and write snippet and close with 3 backticks on new line and to highlight language specific syntax, write one word of language name after first 3 backticks, for eg. html, javascript, css, markdown, typescript, txt, bash
-
-````markdown
-```html
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <title>Example HTML5 Document</title>
-  </head>
-  <body>
-    <p>Test</p>
-  </body>
-</html>
-```
-````
-
-### Output
-
-```html
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <title>Example HTML5 Document</title>
-  </head>
-  <body>
-    <p>Test</p>
-  </body>
-</html>
-```
-
-## List Types
-
-### Ordered List
-
-#### Syntax
-
-```markdown
-1. First item
-2. Second item
-3. Third item
-```
-
-#### Output
-
-1. First item
-2. Second item
-3. Third item
-
-### Unordered List
-
-#### Syntax
-
-```markdown
-- List item
-- Another item
-- And another item
-```
-
-#### Output
-
-- List item
-- Another item
-- And another item
+1. First step
+2. Second step
+3. Third step
 
 ### Nested list
 
-#### Syntax
+Syntax:
 
-```markdown
-- Fruit
-  - Apple
-  - Orange
-  - Banana
-- Dairy
-  - Milk
-  - Cheese
-```
+    - Parent item
+      - Child item (indent with 2 spaces)
+      - Another child
 
-#### Output
+Renders as:
 
-- Fruit
-  - Apple
-  - Orange
-  - Banana
-- Dairy
-  - Milk
-  - Cheese
+- Parent item
+  - Child item
+  - Another child
 
-## Other Elements — abbr, sub, sup, kbd, mark
+## Blockquotes
 
-### Syntax
+Syntax:
 
-```markdown
-<abbr title="Graphics Interchange Format">GIF</abbr> is a bitmap image format.
+    > This is a quoted passage.
+    > It can span multiple lines.
 
-H<sub>2</sub>O
+Renders as:
 
-X<sup>n</sup> + Y<sup>n</sup> = Z<sup>n</sup>
+> This is a quoted passage.
+> It can span multiple lines.
 
-Press <kbd>CTRL</kbd> + <kbd>ALT</kbd> + <kbd>Delete</kbd> to end the session.
+## Code Blocks
 
-Most <mark>salamanders</mark> are nocturnal, and hunt for insects, worms, and other small creatures.
-```
+For multi-line code, use triple backticks. Syntax:
 
-### Output
+    ```
+    const greeting = "Hello, world!";
+    console.log(greeting);
+    ```
 
-<abbr title="Graphics Interchange Format">GIF</abbr> is a bitmap image format.
+You can specify a language after the opening backticks for syntax highlighting:
 
-H<sub>2</sub>O
+    ```javascript
+    function hello() {
+      return "world";
+    }
+    ```
 
-X<sup>n</sup> + Y<sup>n</sup> = Z<sup>n</sup>
+## Tables
 
-Press <kbd>CTRL</kbd> + <kbd>ALT</kbd> + <kbd>Delete</kbd> to end the session.
+Syntax:
 
-Most <mark>salamanders</mark> are nocturnal, and hunt for insects, worms, and other small creatures.
+    | Column 1 | Column 2 | Column 3 |
+    |----------|----------|----------|
+    | Cell A   | Cell B   | Cell C   |
+    | Cell D   | Cell E   | Cell F   |
+
+Renders as:
+
+| Column 1 | Column 2 | Column 3 |
+|----------|----------|----------|
+| Cell A   | Cell B   | Cell C   |
+| Cell D   | Cell E   | Cell F   |
+
+## Horizontal Rule
+
+Three dashes on their own line creates a divider:
+
+    ---
+
+---
+
+## Embedding a YouTube Video
+
+Paste the embed code directly into your Markdown. Astro treats it as raw HTML:
+
+    <iframe src="https://www.youtube.com/embed/VIDEO_ID" width="560" height="315" frameborder="0" style="border-radius: 12px;"></iframe>
+
+## Frontmatter (the top of every post)
+
+Every post starts with YAML frontmatter between two sets of `---`:
+
+    ---
+    title: "My Post Title"
+    pubDate: 2026-12-01
+    description: "A short one-sentence summary for SEO."
+    image:
+      url: "/my-image.png"
+      alt: "Description of the image"
+    ---
+
+| Field | Purpose |
+|---|---|
+| `title` | Shows in the browser tab, blog list, and as the page heading |
+| `pubDate` | Format: YYYY-MM-DD. Shows under the title |
+| `description` | Your SEO meta description (keep under 160 characters) |
+| `image` | The hero image at the top of the post (file must be in `public/`) |
+
+## What I Actually Use (My Personal Cheat Sheet)
+
+For most posts, I only need:
+
+- `##` and `###` for sections
+- `**bold**` for emphasis
+- `-` for bullet lists
+- `> ` for quotes
+- `[text](url)` for links
+- `<iframe>` for YouTube embeds
+- A blank line between paragraphs (that's it — no extra tags needed)
+
+Everything else is for specific situations. When in doubt, keep it simple.   
