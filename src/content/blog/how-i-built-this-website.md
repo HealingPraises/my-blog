@@ -117,12 +117,31 @@ That's it. My local preview is back up, and I can start editing.
 
 No dashboard, no uploading files, no paying anyone.
 
+## Getting Found in Search Engines
+
+Once my site was live, I needed to tell search engines it existed.
+
+### Google
+
+I went to **search.google.com/search-console**, signed in with my business Google account, added my site as a "URL prefix" property, verified it with an HTML meta tag (pasted into my site's `BaseHead.astro` file), and submitted my sitemap. Google started crawling my pages within a few days.
+
+### Bing, Yahoo, and DuckDuckGo
+
+I went to **bing.com/webmasters** and clicked "Import from Google Search Console." That one step covers Bing, Yahoo, and DuckDuckGo — they all share the same index.
+
+### Brave Search
+
+I went to **search.brave.com/submit-url** and pasted my homepage URL. No account needed. I submit each new post's URL there too (optional but speeds things up).
+
+That's it. No paid ads, no SEO plugins, no backlink building. Just telling the search engines where I am.
+
 ## What I Learned
 
 - "Static" doesn't mean boring. I can still have images, embedded videos, forms, and interactive elements.
 - I don't need WordPress, a page builder, or a $12/month hosting plan.
 - The hardest part wasn't the technology — it was all the small typos (`abslute`, `lem`, `NOvember`, `create-asto`) that made me feel like I was speaking a foreign language.
 - Asking for help and pasting the exact error message is the fastest way to fix things.
+
 
 ## What's Next
 

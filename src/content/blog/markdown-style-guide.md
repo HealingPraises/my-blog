@@ -47,6 +47,28 @@ Syntax:
 
 Put the image file in your `public/` folder and reference it with a leading `/`.
 
+### A note on images in my blog posts
+
+There are two places an image can appear:
+
+1. **On the blog listing page** (`/blog`) — comes from the `image` field in frontmatter
+2. **On the individual post page** — comes from an `<img>` tag in the post body
+
+You need **both** if you want the image to show in both places:
+
+    ---
+    image:
+      url: "/my-image.png"
+      alt: "Description"
+    ---
+
+    <img src="/my-image.png" alt="Description" style="max-width: 300px; height: auto; display: block; margin: 0 auto; border-radius: 12px;" />
+
+    Your post content starts here...
+
+The frontmatter `image` field handles the thumbnail on the listing page. The `<img>` tag in the body handles the image at the top of the post itself.   
+
+
 ## Lists
 
 ### Unordered (bullet) list
