@@ -58,7 +58,7 @@ Everything was free. Here's the list:
 
 I installed Node.js first (it includes `npm`, which I use to install Astro), then VS Code, then Git. Astro itself isn't "installed" — I just ran one command:
 
-npx create astro@latest
+`npx create astro@latest`
 
 
 I picked the **Blog** template, and it set up everything: a folder structure, a sample post, a header, a footer, and a build system.
@@ -150,6 +150,6 @@ That's it. No paid ads, no SEO plugins, no backlink building. Just telling the s
 - Maybe adding a newsletter signup
 - Figuring out how to make the site look good on mobile
 
-And that's how I ended up with this live website that costs nothing to run. If you're a creator thinking about building a companion site for your channel, you don't need a computer science degree. You just need a free afternoon and the willingness to make a lot of typos and ask you Ai agent for help. 
+And that's how I ended up with this live website that costs nothing to run. If you're a creator thinking about building a companion site for your channel, you don't need a computer science degree. You just need a free afternoon and the willingness to make a lot of typos and ask your Ai agent for help. 
 
-I use Brave. I aked the Brave Ai to write this summary of my experience today. I made a few corrections and here it is.
+I use Brave. I asked the Brave Ai to write this summary of my experience today. I made a few corrections and here it is.
