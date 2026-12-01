@@ -1,15 +1,124 @@
 ---
-title: 'My First Post'
-description: 'New Website and Channel'
+title: ' How I Built This Website for Free'
+description: 'The step-by-step story of how I went from zero to a live blog + YouTube companion site, spending $0 on hosting.'
 pubDate: 'Nov 30, 2026'
 ---
 <img src="/ProfilePicture.png" alt="Healing Praises" style="max-width: 300px; height: auto; display: block; margin: 0 auto; border-radius: 12px;" />
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Vitae ultricies leo integer malesuada nunc vel risus commodo viverra. Adipiscing enim eu turpis egestas pretium. Euismod elementum nisi quis eleifend quam adipiscing. In hac habitasse platea dictumst vestibulum. Sagittis purus sit amet volutpat. Netus et malesuada fames ac turpis egestas. Eget magna fermentum iaculis eu non diam phasellus vestibulum lorem. Varius sit amet mattis vulputate enim. Habitasse platea dictumst quisque sagittis. Integer quis auctor elit sed vulputate mi. Dictumst quisque sagittis purus sit amet.
 
-Morbi tristique senectus et netus. Id semper risus in hendrerit gravida rutrum quisque non tellus. Habitasse platea dictumst quisque sagittis purus sit amet. Tellus molestie nunc non blandit massa. Cursus vitae congue mauris rhoncus. Accumsan tortor posuere ac ut. Fringilla urna porttitor rhoncus dolor. Elit ullamcorper dignissim cras tincidunt lobortis. In cursus turpis massa tincidunt dui ut ornare lectus. Integer feugiat scelerisque varius morbi enim nunc. Bibendum neque egestas congue quisque egestas diam. Cras ornare arcu dui vivamus arcu felis bibendum. Dignissim suspendisse in est ante in nibh mauris. Sed tempus urna et pharetra pharetra massa massa ultricies mi.
+When I started this project, I had no idea how to build a website. I didn't know what "static hosting" meant, and I wasn't sure where to even begin. So I did what any beginner does — I Googled "free web hosting" and got lost in a rabbit hole of options.
 
-Mollis nunc sed id semper risus in. Convallis a cras semper auctor neque. Diam sit amet nisl suscipit. Lacus viverra vitae congue eu consequat ac felis donec. Egestas integer eget aliquet nibh praesent tristique magna sit amet. Eget magna fermentum iaculis eu non diam. In vitae turpis massa sed elementum. Tristique et egestas quis ipsum suspendisse ultrices. Eget lorem dolor sed viverra ipsum. Vel turpis nunc eget lorem dolor sed viverra. Posuere ac ut consequat semper viverra nam. Laoreet suspendisse interdum consectetur libero id faucibus. Diam phasellus vestibulum lorem sed risus ultricies tristique. Rhoncus dolor purus non enim praesent elementum facilisis. Ultrices tincidunt arcu non sodales neque. Tempus egestas sed sed risus pretium quam vulputate. Viverra suspendisse potenti nullam ac tortor vitae purus faucibus ornare. Fringilla urna porttitor rhoncus dolor purus non. Amet dictum sit amet justo donec enim.
+Here's the story of how I ended up with a live blog that supports my YouTube channel, and how it cost me exactly $0.
 
-Mattis ullamcorper velit sed ullamcorper morbi tincidunt. Tortor posuere ac ut consequat semper viverra. Tellus mauris a diam maecenas sed enim ut sem viverra. Venenatis urna cursus eget nunc scelerisque viverra mauris in. Arcu ac tortor dignissim convallis aenean et tortor at. Curabitur gravida arcu ac tortor dignissim convallis aenean et tortor. Egestas tellus rutrum tellus pellentesque eu. Fusce ut placerat orci nulla pellentesque dignissim enim sit amet. Ut enim blandit volutpat maecenas volutpat blandit aliquam etiam. Id donec ultrices tincidunt arcu. Id cursus metus aliquam eleifend mi.
+## The Hosting Search
 
-Tempus quam pellentesque nec nam aliquam sem. Risus at ultrices mi tempus imperdiet. Id porta nibh venenatis cras sed felis eget velit. Ipsum a arcu cursus vitae. Facilisis magna etiam tempor orci eu lobortis elementum. Tincidunt dui ut ornare lectus sit. Quisque non tellus orci ac. Blandit libero volutpat sed cras. Nec tincidunt praesent semper feugiat nibh sed pulvinar proin gravida. Egestas integer eget aliquet nibh praesent tristique magna.
+I started by comparing the usual suspects:
+
+- **WordPress.com** — has a free plan, but it's limited to a subdomain, no plugins, and shows ads.
+- **Weebly** — generous free tier with basic ecommerce, but the platform has been in maintenance mode since Square acquired it in 2018.
+- **FreeHosting.com** — 10 GB storage, no ads, but no free SSL (a real problem in 2026).
+- **InfinityFree** — free SSL, PHP/MySQL, no ads, but a 50,000 daily hit cap and a history of random account suspensions.
+
+Then I discovered that my blog didn't need any of that. A blog with embedded YouTube videos is a **static site** — just HTML files being served to browsers. No database, no PHP, no server-side code.
+
+That changed everything.
+
+## Why Cloudflare Pages
+
+For static sites, **Cloudflare Pages** is the clear winner:
+
+- Unlimited bandwidth and requests
+- Free SSL
+- No ads, no subdomain branding
+- No credit card required
+- Auto-deploys every time I push code
+
+The only "catch" is that you need to know how to build a static site. That's where Astro came in.
+
+## What Is Astro?
+
+Astro is a free, open-source web framework that turns your Markdown files into fast, SEO-friendly HTML pages. The key idea: it sends **zero JavaScript** to the browser by default. Your blog posts are just text files that get compiled into finished web pages.
+
+It's owned by Cloudflare (since January 2026) and used by companies like Visa, IKEA, and NBC News. It's MIT-licensed, so it's free forever.
+
+## What I Installed
+
+Everything was free. Here's the list:
+
+| Tool | What it does |
+|---|---|
+| **Node.js** | The runtime that lets me build the site |
+| **VS Code** | The code editor where I write everything |
+| **Git** | Tracks my changes so I can push updates |
+| **Astro** | The framework that turns my Markdown into a website |
+| **GitHub** | Stores my code and triggers auto-deploys |
+| **Cloudflare Pages** | Hosts the site for free |
+
+I installed Node.js first (it includes `npm`, which I use to install Astro), then VS Code, then Git. Astro itself isn't "installed" — I just ran one command:
+
+npx create astro@latest
+
+
+I picked the **Blog** template, and it set up everything: a folder structure, a sample post, a header, a footer, and a build system.
+
+## Customizing the Site
+
+This is where it got fun (and where I made a lot of typos).
+
+### The Homepage
+
+I replaced the default "Hello, Astronaut!" content with my profile picture and a description of what Healing Praises is. I copied my profile picture into the `public/` folder and referenced it with an `<img>` tag.
+
+### The Header
+
+I changed the site title in a file called `consts.js` (one line: `SITE_TITLE = "Healing Praises Blog"`). I removed the social media icons that linked to Astro's own accounts. I spent way too long trying to get the title on the left and the nav links centered — it involved a CSS property called `position: absolute` and a typo where I typed `abslute` instead of `absolute`.
+
+### The About Page
+
+I replaced the placeholder text with my actual bio and added my profile picture as the hero image. I had to figure out that images in the blog template need to go in `src/assets/` (not `public/`) and be imported with JavaScript.
+
+### The Footer
+
+I deleted all the Astro social links and just kept the copyright line.
+
+### The Blog Post Layout
+
+I adjusted the CSS so the hero image displays as a square instead of a wide rectangle. This took several attempts — I tried `aspect-ratio`, `object-fit: contain`, and `max-height` before realizing the real fix was just setting equal width and height values on the `<Image>` component.
+
+## Getting It Live
+
+Once I was happy with how it looked at `localhost:4321` (my local preview), I pushed it to the internet in two steps:
+
+1. **GitHub** — I created a free account, made a new repository, and pushed my code with `git push`.
+2. **Cloudflare Pages** — I connected my GitHub repo in the Cloudflare dashboard, set the build command to `npm run build`, and hit deploy.
+
+About 30 seconds later, my site was live at a `workers.dev` URL.
+
+## My Workflow Now
+
+Every time I want to publish a new post or make a change:
+
+1. Write my post in a Markdown file (just plain text with some formatting symbols)
+2. Save it (Ctrl+S)
+3. Check it at `localhost:4321` to make sure it looks right
+4. Run `git add .` → `git commit -m "what I changed"` → `git push`
+5. Refresh my live URL — it's updated within 30 seconds
+
+No dashboard, no uploading files, no paying anyone.
+
+## What I Learned
+
+- "Static" doesn't mean boring. I can still have images, embedded videos, forms, and interactive elements.
+- I don't need WordPress, a page builder, or a $12/month hosting plan.
+- The hardest part wasn't the technology — it was all the small typos (`abslute`, `lem`, `NOvember`, `create-asto`) that made me feel like I was speaking a foreign language.
+- Asking for help and pasting the exact error message is the fastest way to fix things.
+
+## What's Next
+
+- Writing regular blog posts that pair with my YouTube videos
+- Adding a custom domain (about $10/year)
+- Maybe adding a newsletter signup
+- Figuring out how to make the site look good on mobile
+
+And that's how I ended up with this live website that costs nothing to run. If you're a creator thinking about building a companion site for your channel, you don't need a computer science degree. You just need a free afternoon and the willingness to make a lot of typos and ask you Ai agent for help. 
+
+I use Brave. I aked the Brave Ai to write this summary of my experience today. I made a few corrections and here it is.
