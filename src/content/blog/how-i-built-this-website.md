@@ -1,7 +1,7 @@
 ---
 title: 'How I Built This Website for Free'
 description: 'The step-by-step story of how I went from zero to a live blog + YouTube companion site, spending $0 on hosting.'
-pubDate: 'Nov 30, 2026'
+pubDate: '2026-11-30'
 image:
   url: "/ProfilePicture.png"
   alt: "Healing Praises"
