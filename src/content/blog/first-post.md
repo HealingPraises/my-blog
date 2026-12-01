@@ -95,7 +95,16 @@ About 30 seconds later, my site was live at a `workers.dev` URL.
 
 ## My Workflow Now
 
-Every time I want to publish a new post or make a change:
+### After turning on my computer
+
+1. Open **VS Code**
+2. **File → Open Folder** → select my `my-blog` folder
+3. Press **Ctrl+`** to open a terminal
+4. Type `npm run dev` and wait for `http://localhost:4321/` to appear
+
+That's it. My local preview is back up, and I can start editing.
+
+### Publishing a post or making a change
 
 1. Write my post in a Markdown file (just plain text with some formatting symbols)
 2. Save it (Ctrl+S)
