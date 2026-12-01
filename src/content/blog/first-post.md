@@ -1,13 +1,13 @@
 ---
-title: ' How I Built This Website for Free'
+title: 'How I Built This Website for Free'
 description: 'The step-by-step story of how I went from zero to a live blog + YouTube companion site, spending $0 on hosting.'
 pubDate: 'Nov 30, 2026'
 ---
 <img src="/ProfilePicture.png" alt="Healing Praises" style="max-width: 300px; height: auto; display: block; margin: 0 auto; border-radius: 12px;" />
 
-When I started this project, I had no idea how to build a website. I didn't know what "static hosting" meant, and I wasn't sure where to even begin. So I did what any beginner does — I Googled "free web hosting" and got lost in a rabbit hole of options.
+When I started this project, I had no idea how to build a website from scratch. So I did what any beginner does — I "Googled" (on Brave) "free web hosting" and got lost in a rabbit hole of options.
 
-Here's the story of how I ended up with a live blog that supports my YouTube channel, and how it cost me exactly $0.
+Here's the story of how I ended up with a live blog that supports my new upcoming YouTube channel, and how it cost me exactly $0.
 
 ## The Hosting Search
 
