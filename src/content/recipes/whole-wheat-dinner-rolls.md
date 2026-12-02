@@ -3,11 +3,11 @@ title: "100% Whole Wheat Dinner Rolls"
 description: "Soft, slightly sweet whole wheat dinner rolls made with honey, maple syrup, and olive oil. No refined flour."
 pubDate: 2026-12-02T13:00:00
 image:
-  url: "/ProfilePicture.png"
-  alt: "Healing Praises"
+  url: "/BreadLoaf.png"
+  alt: "Loaf of Bread"
 ---
 
-<img src="/LemonDrink.png" alt="Lemon Drink" style="max-width: 300px; height: auto; display: block; margin: 0 auto; border-radius: 12px;" />
+<img src="/BreadLoaf.png" alt="Lemon Drink" style="max-width: 300px; height: auto; display: block; margin: 0 auto; border-radius: 12px;" />
 
 *by B&W Bradley
 

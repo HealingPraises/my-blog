@@ -7,7 +7,7 @@ image:
   alt: "Lemon Elixir Drink"
 ---
 
-<img src="/LemonDrink.png" alt="Lemon Drink" style="max-width: 300px; height: auto; display: block; margin: 0 auto; border-radius: 12px;" />
+<img src="/RosemaryLemon.png" alt="Lemon Drink" style="max-width: 300px; height: auto; display: block; margin: 0 auto; border-radius: 12px;" />
 
 A refreshing morning drink packed with magnesium, calcium, and lemon. Boosts digestion, supports immunity, and energizes your day.
 
