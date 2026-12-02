@@ -105,9 +105,9 @@ pre > code {
 }
 blockquote {
 	border-left: 4px solid var(--accent);
-	padding: 0 0 0 20px;
+	padding: 0 0 0 60px;
 	margin: 0;
-	font-size: 1.333em;
+	font-size: 1.25em;
 }
 hr {
 	border: none;

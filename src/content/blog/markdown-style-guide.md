@@ -7,6 +7,7 @@ image:
   alt: "Markdown logo"
 ---
 
+<img src="/MarkdownLogo.svg" alt="Markdown Logo" style="max-width: 300px; height: auto; display: block; margin: 0 auto; border-radius: 12px;" />
 
 A quick reference for the Markdown syntax I use to write blog posts. Everything below is standard Markdown that Astro renders automatically.
 
@@ -67,7 +68,6 @@ You need **both** if you want the image to show in both places:
     Your post content starts here...
 
 The frontmatter `image` field handles the thumbnail on the listing page. The `<img>` tag in the body handles the image at the top of the post itself.   
-
 
 ## Lists
 

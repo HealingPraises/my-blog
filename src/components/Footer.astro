@@ -4,6 +4,8 @@ const today = new Date();
 
 <footer>
 	&copy; {today.getFullYear()} Healing Praises. All rights reserved.
+	<br />
+	<a href="mailto:foremail2day@proton.me">Get in touch</a>
 </footer>
 
 <style>
@@ -12,6 +14,13 @@ const today = new Date();
 		background: linear-gradient(var(--gray-gradient)) no-repeat;
 		color: rgb(var(--gray));
 		text-align: center;
+	}
+	footer a {
+		color: rgb(var(--gray));
+		text-decoration: underline;
+	}
+	footer a:hover {
+		color: rgb(var(--black));
 	}
 </style>
 	

@@ -20,29 +20,21 @@ const { title, description, pubDate, updatedDate, heroImage } = Astro.props;
 				max-width: 100%;
 				margin: 0;
 			}
-			.hero-image {
-				width: 100%;
+			.post-header {
+				 display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5em;
+    margin-bottom: 1.5em;
 			}
-			.hero-image img {
-				display: block;
-				margin: 0 auto;
+			.post-header .hero-image img {
+				width: 150px;
+				height: 150px;
+				object-fit: cover;
 				border-radius: 12px;
 				box-shadow: var(--box-shadow);
-				max-width:300px;
-				 height: auto;
-    object-fit: contain;
-				
 			}
-			.prose {
-				width: 720px;
-				max-width: calc(100% - 2em);
-				margin: auto;
-				padding: 1em;
-				color: rgb(var(--gray-dark));
-			}
-			.title {
-				margin-bottom: 1em;
-				padding: 1em 0;
+			.post-header .title {
 				text-align: center;
 				line-height: 1;
 			}
@@ -56,6 +48,13 @@ const { title, description, pubDate, updatedDate, heroImage } = Astro.props;
 			.last-updated-on {
 				font-style: italic;
 			}
+			.prose {
+				width: 950px;
+				max-width: calc(100% - 2em);
+				margin: auto;
+				padding: 1em;
+				color: rgb(var(--gray-dark));
+			}
 		</style>
 	</head>
 
@@ -63,26 +62,25 @@ const { title, description, pubDate, updatedDate, heroImage } = Astro.props;
 		<Header />
 		<main>
 			<article>
-				<div class="hero-image">
-					{heroImage && <Image width={510} height={450} src={heroImage} alt="" />}
-				</div>
-				<div class="prose">
+				<div class="post-header">
+					{heroImage && (
+						<div class="hero-image">
+							<Image width={510} height={510} src={heroImage} alt="" />
+						</div>
+					)}
 					<div class="title">
 						<div class="date">
 							<FormattedDate date={pubDate} />
-							{updatedDate && (
-								<div class="last-updated-on">
-									Last updated on <FormattedDate date={updatedDate} />
-								</div>
-							)}
 						</div>
 						<h1>{title}</h1>
 						<hr />
 					</div>
+				</div>
+				<div class="prose">
 					<slot />
 				</div>
 			</article>
 		</main>
 		<Footer />
 	</body>
-</html>
+</html>   
