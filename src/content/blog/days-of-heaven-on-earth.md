@@ -1,7 +1,7 @@
 ---
 title: '"Days of Heaven on Earth" — Warrior Notes Class'
 description: "Notes and reflections from the Warrior Notes School of Ministry class on living in divine alignment here on earth."
-pubDate: 2026-12-02
+pubDate: 2026-12-02T12:00:00
 image:
   url: "/WarriorNotes.png"
   alt: "Warrior with Notes"

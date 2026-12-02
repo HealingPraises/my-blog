@@ -1,7 +1,7 @@
 ---
 title: "Sample Healing Recipe"
 description: "A sample recipe to test the recipes section."
-pubDate: 2026-12-02
+pubDate: 2026-12-02T12:00:00
 image:
   url: "/ProfilePicture.png"
   alt: "Healing Praises"
