@@ -7,7 +7,7 @@ image:
   alt: "Healing Praises"
 ---
 
-<img src="/ProfilePicture.png" alt="Healing Praises" style="max-width: 300px; height: auto; display: block; margin: 0 auto; border-radius: 12px;" />
+<img src="/LemonDrink.png" alt="Lemon Drink" style="max-width: 300px; height: auto; display: block; margin: 0 auto; border-radius: 12px;" />
 
 ## Ingredients
 
