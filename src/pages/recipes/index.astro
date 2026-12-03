@@ -1,6 +1,8 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseHead from '../../components/BaseHead.astro';
+<link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
+<script src="/pagefind/pagefind-ui.js"></script>   
 import Footer from '../../components/Footer.astro';
 import FormattedDate from '../../components/FormattedDate.astro';
 import Header from '../../components/Header.astro';
@@ -88,6 +90,7 @@ const recipes = (await getCollection('recipes')).sort(
   <body>
     <Header />
     <main>
+    <div id="search" style="max-width: 400px; margin: 0 auto 2em;"></div>   
       <section>
         <ul>
           {recipes.map((recipe) => (
@@ -107,5 +110,14 @@ const recipes = (await getCollection('recipes')).sort(
       </section>
     </main>
     <Footer />
+    <script>
+  window.addEventListener('DOMContentLoaded', () => {
+    new PagefindUI({
+      element: "#search",
+      showSubResults: true,
+      showImages: false,
+    });
+  });
+</script>   
   </body>
 </html>   
