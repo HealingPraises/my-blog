@@ -112,14 +112,25 @@ const posts = (await getCollection('blog')).sort(
 			</section>
 		</main>
 		<Footer />
-<script>
+<script is:inline>
   window.addEventListener('DOMContentLoaded', () => {
-    new PagefindUI({
-      element: "#search",
-      showSubResults: true,
-      showImages: false,
-    });
+    const link = document.createElement('link');
+    link.rel = 'stylesheet';
+    link.href = '/pagefind/pagefind-ui.css';
+    document.head.appendChild(link);
+
+    const script = document.createElement('script');
+    script.src = '/pagefind/pagefind-ui.js';
+    document.body.appendChild(script);
+
+    script.onload = () => {
+      new PagefindUI({
+        element: "#search",
+        showSubResults: true,
+        showImages: false,
+      });
+    };
   });
-</script>   		
+</script>    		
 	</body>
 </html>

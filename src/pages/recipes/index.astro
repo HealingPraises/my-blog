@@ -15,8 +15,6 @@ const recipes = (await getCollection('recipes')).sort(
 <html lang="en">
   <head>
     <BaseHead title="Recipes" description="Healing recipes and natural wellness remedies." />
-   <link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
-  <script src="/pagefind/pagefind-ui.js"></script>
     <style>
       main {
         width: 960px;
@@ -110,13 +108,24 @@ const recipes = (await getCollection('recipes')).sort(
       </section>
     </main>
     <Footer />
-    <script>
+    <script is:inline>
   window.addEventListener('DOMContentLoaded', () => {
-    new PagefindUI({
-      element: "#search",
-      showSubResults: true,
-      showImages: false,
-    });
+    const link = document.createElement('link');
+    link.rel = 'stylesheet';
+    link.href = '/pagefind/pagefind-ui.css';
+    document.head.appendChild(link);
+
+    const script = document.createElement('script');
+    script.src = '/pagefind/pagefind-ui.js';
+    document.body.appendChild(script);
+
+    script.onload = () => {
+      new PagefindUI({
+        element: "#search",
+        showSubResults: true,
+        showImages: false,
+      });
+    };
   });
 </script>   
   </body>
