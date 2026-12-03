@@ -142,6 +142,8 @@ Once the basic blog was live, I added a **Recipes** section — a separate tab i
 
 I also added a **search box** to both the Blog and Recipes pages. I originally tried Pagefind (a free, no-backend search tool), but Cloudflare's build system kept injecting a server adapter that broke it. I ended up replacing it with a simple 5-line JavaScript filter that just hides list items that don't match what you type. For a small site, that's all you need.
 
+I also added a **tag system** to both blog posts and recipes. Each post has a `tags` field in its frontmatter (like `["bread", "dinner", "whole grain"]`), and the listing pages display clickable filter buttons that show or hide posts based on the selected tag. The buttons are generated automatically from whatever tags exist — so when I add a new recipe with a tag I haven't used before, a new button appears with no code changes.   
+
 Finally, I changed the **color scheme** from the template's default blue to a warm brown that matches my brand. That was just editing hex codes in a few CSS files — the accent color, the body background, the footer, and the header.   
 
 ## What I Learned
