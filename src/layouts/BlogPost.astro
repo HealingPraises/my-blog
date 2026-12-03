@@ -77,6 +77,13 @@ const { title, description, pubDate, updatedDate, heroImage } = Astro.props;
 					</div>
 				</div>
 				<div class="prose">
+{Astro.props.tags && (
+  <div style="margin-bottom: 1em;">
+    {Astro.props.tags.map((tag) => (
+      <span style="display: inline-block; background: #F5EDE3; color: #613920; padding: 0.2em 0.6em; border-radius: 4px; font-size: 0.85em; margin-right: 0.4em;">{tag}</span>
+    ))}
+  </div>
+)}   
 					<slot />
 				</div>
 			</article>
