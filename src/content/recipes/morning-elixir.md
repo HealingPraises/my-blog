@@ -2,13 +2,18 @@
 title: "Morning Elixir"
 description: "A magnesium-rich morning drink with lemon, turmeric, and honey to support digestion, immunity, and energy."
 pubDate: 2026-12-02T12:00:00
-tags: ["drink", "detox", "immunity", "morning routine"]   
+tags: ["drink", "detox", "immunity"]   
 image:
   url: "/RosemaryLemon.png"
   alt: "Lemon Elixir Drink"
 ---
 
-<img src="/RosemaryLemon.png" alt="Lemon Drink" style="max-width: 300px; height: auto; display: block; margin: 0 auto; border-radius: 12px;" />
+<div style="display: flex; align-items: center; gap: 20px; margin-bottom: 20px;">
+  <img src="/RosemaryLemon.png" alt="Golden pumpkin muffins with crumbly streusel topping in a muffin tin" style="max-width: 150px; height: auto; border-radius: 12px; flex-shrink: 0;" />
+  <blockquote style="margin: 0; padding: 0 0 0 20px; border-left: 4px solid #613920; font-style: italic; color: #613920;">
+    "A gentle tongue is a tree of life: but perverseness therein is a breach in the spirit." — Proverbs 15:4 (KJV)
+  </blockquote>
+</div>
 
 A refreshing morning drink packed with magnesium, calcium, and lemon. Boosts digestion, supports immunity, and energizes your day.
 

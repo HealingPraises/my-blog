@@ -2,15 +2,17 @@
 title: "Pumpkin Mumpkins with Cinnamon Streusel Topping"
 description: "Wholesome whole-wheat pumpkin muffins with a hearty oat and cinnamon streusel topping."
 pubDate: 2026-12-03T12:00:00
-tags: ["fall baking", "whole wheat", "pumpkin"]
+tags: ["whole wheat", "pumpkin"]
 image:
-  url: "/Pumpkin-Muffin.jpg"
-  alt: "Golden pumpkin muffins with crumbly streusel topping in a muffin tin"
+  url: "/PumpkinMuffin.jpg"
+  alt: "Golden pumpkin muffins with crumbly streusel topping"
 ---
 
-<div style="text-align: center; margin-bottom: 20px;">
-  <img src="/Pumpkin-Muffin.jpg" alt="Golden pumpkin muffins with crumbly streusel topping in a muffin tin" style="max-width: 300px; height: auto; display: block; margin: 0 auto; border-radius: 12px;" />
-  <p style="font-size: 0.7em; color: #888; margin-top: 5px;">Photo by Sixteen Miles Out on Unsplash</p>
+  <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 20px;">
+  <img src="/PumpkinMuffin.jpg" alt="Golden pumpkin muffins with crumbly streusel topping" style="max-width: 150px; height: auto; border-radius: 12px; flex-shrink: 0;" />
+  <blockquote style="margin: 0; padding: 0 0 0 20px; border-left: 4px solid #613920; font-style: italic; color: #613920;">
+    "For they are life unto those that find them, and health to all their flesh. Keep thy heart with all diligence; for out of it are the issues of life." — Proverbs 4:20-22 (KJV)
+  </blockquote>
 </div>
 
 These Pumpkin Mumpkins are my favorite way to use up canned pumpkin this time of year — they’re moist, warmly spiced, and topped with a delightful oat and cinnamon streusel.

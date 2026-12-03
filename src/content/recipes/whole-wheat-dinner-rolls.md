@@ -2,17 +2,22 @@
 title: "100% Whole Wheat Dinner Rolls"
 description: "Soft, slightly sweet whole wheat dinner rolls made with honey, maple syrup, and olive oil. No refined flour."
 pubDate: 2026-12-02T13:00:00
-tags: ["bread", "dinner", "whole grain"]
+tags: ["bread", "whole wheat"]
 image:
   url: "/BreadLoaf.png"
   alt: "Loaf of Bread"
 ---
 
-<img src="/BreadLoaf.png" alt="Lemon Drink" style="max-width: 300px; height: auto; display: block; margin: 0 auto; border-radius: 12px;" />
-
-*by B&W Bradley
+<div style="display: flex; align-items: center; gap: 20px; margin-bottom: 20px;">
+  <img src="/BreadLoaf.png" alt="Golden brown whole wheat dinner rolls on a baking sheet" style="max-width: 150px; height: auto; border-radius: 12px; flex-shrink: 0;" />
+  <blockquote style="margin: 0; padding: 0 0 0 20px; border-left: 4px solid #613920; font-style: italic; color: #613920;">
+    "And wine that maketh glad the heart of man, and oil to make his face to shine, and bread which strengtheneth man's heart." — Psalm 104:15 (KJV)
+  </blockquote>
+</div>
 
 Soft, slightly sweet dinner rolls made with 100% whole wheat flour. The honey and maple syrup keep them tender without any refined sugar.
+
+*Recipe contributed by B&W Bradley*
 
 ## Ingredients
 
