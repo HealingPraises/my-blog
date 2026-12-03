@@ -90,7 +90,9 @@ const posts = (await getCollection('blog')).sort(
 	<body>
 		<Header />
 		<main>
-		<div id="search" style="max-width: 400px; margin: 0 auto 2em;"></div>   
+		<div id="search" style="max-width: 400px; margin: 0 auto 2em;">
+  <input type="text" placeholder="Search recipes..." style="width: 100%; padding: 0.5em 1em; font-size: 1em; border: 1px solid #ccc; border-radius: 8px;" />
+</div>   
 			<section>
 				<ul>
 					{posts.map((post) => (
@@ -111,24 +113,13 @@ const posts = (await getCollection('blog')).sort(
 		</main>
 		<Footer />
 <script is:inline>
-  window.addEventListener('DOMContentLoaded', () => {
-    const link = document.createElement('link');
-    link.rel = 'stylesheet';
-    link.href = '/pagefind/pagefind-ui.css';
-    document.head.appendChild(link);
-
-    const script = document.createElement('script');
-    script.src = '/pagefind/pagefind-ui.js';
-    document.body.appendChild(script);
-
-    script.onload = () => {
-      new PagefindUI({
-        element: "#search",
-        showSubResults: true,
-        showImages: false,
-      });
-    };
+  document.querySelector('#search input').addEventListener('input', function() {
+    const query = this.value.toLowerCase();
+    document.querySelectorAll('ul li').forEach(function(item) {
+      const text = item.textContent.toLowerCase();
+      item.style.display = text.includes(query) ? '' : 'none';
+    });
   });
-</script>    		
+</script>   
 	</body>
 </html>
