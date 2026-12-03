@@ -1,0 +1,68 @@
+---
+title: "Pumpkin Mumpkins with Cinnamon Streusel Topping"
+description: "Wholesome whole-wheat pumpkin muffins with a hearty oat and cinnamon streusel topping."
+pubDate: 2026-12-03T12:00:00
+tags: ["fall baking", "whole wheat", "pumpkin"]
+image:
+  url: "/Pumpkin-Muffin.jpg"
+  alt: "Golden pumpkin muffins with crumbly streusel topping in a muffin tin"
+---
+
+<div style="text-align: center; margin-bottom: 20px;">
+  <img src="/Pumpkin-Muffin.jpg" alt="Golden pumpkin muffins with crumbly streusel topping in a muffin tin" style="max-width: 300px; height: auto; display: block; margin: 0 auto; border-radius: 12px;" />
+  <p style="font-size: 0.7em; color: #888; margin-top: 5px;">Photo by Sixteen Miles Out on Unsplash</p>
+</div>
+
+These Pumpkin Mumpkins are my favorite way to use up canned pumpkin this time of year — they’re moist, warmly spiced, and topped with a delightful oat and cinnamon streusel.
+
+*by Healing Praises*
+
+## Ingredients
+
+**For the Muffins:**
+- 2 ½ cups whole-wheat flour
+- 1 cup Sucanat (or brown sugar)
+- 1 tbsp pumpkin pie spice
+- 1 tsp baking soda
+- ¼ tsp sea salt
+- 1 cup pumpkin puree (canned)
+- ¼ cup olive oil
+- 2 large eggs
+- ⅔ cup buttermilk
+
+**For the Cinnamon Streusel Topping:**
+- 1 cup rolled oats
+- ½ cup oat bran
+- ½ cup whole-wheat flour
+- ½ cup Sucanat (or brown sugar)
+- 2 tsp ground cinnamon
+- ½ cup cold butter, sliced
+
+## Instructions
+
+1. Preheat your oven to 350°F (175°C). Grease a muffin tin or line it with cupcake papers.
+2. For the topping, place the oats, oat bran, flour, Sucanat, and cinnamon in a food processor. Pulse to mix.
+3. Lay the sliced cold butter on top of the mixture. Pulse briefly until the mixture looks chunky, like granola. Set aside.
+4. In a large bowl, whisk together the whole-wheat flour, Sucanat, pumpkin pie spice, baking soda, and salt.
+5. In a separate bowl, beat the eggs, then mix in the pumpkin puree, olive oil, and buttermilk.
+6. Pour the wet ingredients into the dry ingredients. Stir gently until just combined — don’t overmix.
+7. Spoon the batter into the muffin cups, filling them about ¾ full.
+8. Sprinkle the streusel generously over each muffin.
+9. Bake for 25–30 minutes, or until a toothpick inserted in the center comes out clean.
+10. Let the muffins cool in the pan for 5 minutes, then transfer them to a wire rack to cool completely.
+
+## Notes
+
+- **Buttermilk substitute**: Add 1 tsp vinegar or lemon juice to ⅔ cup of regular milk and let it sit for 5 minutes.
+- **Make-ahead topping**: This streusel makes a great batch. Save any leftovers in a freezer bag and freeze it for future muffins.
+- **Sucanat**: This is a minimally refined sugar that keeps more molasses flavor than regular brown sugar. You can use brown sugar instead if needed.
+- **Don’t overmix**: Stir until you no longer see dry flour. Overmixing makes the muffins tough.
+- **Storage**: Store leftover muffins in an airtight container at room temperature for up to 3 days, or freeze them for longer storage.
+
+## Benefits
+
+- **Whole Grains** — Whole-wheat flour and oat bran add fiber and nutrients that support steady energy levels.
+- **Warm Spices** — Pumpkin pie spice and cinnamon aid digestion and add flavor without extra sugar.
+- **Healthy Fats** — Olive oil provides heart-healthy monounsaturated fats, while butter adds richness.
+- **Probiotics** — Buttermilk contains beneficial bacteria that support gut health.
+- **Seasonal Comfort** — Pumpkin is rich in vitamin A and beta-carotene, perfect for the fall season.
