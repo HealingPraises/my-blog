@@ -1,0 +1,161 @@
+---
+title: "Days of Heaven on Earth Hymn"
+description: "My new tongue drum hymn 'Days of Heaven on Earth' based on my Warrior Notes class, using sound and Scripture for peace and renewal."
+pubDate: 2026-12-03T12:00:00
+tags: ["sound healing", "hymn", "warrior notes", "meditation", "tongue drum"]
+image:
+  url: "/DaysofHeaven.png"
+  alt: "Heaven shining down on person"
+---
+
+<img src="/DaysofHeaven.png" alt="Heaven shining down on person" style="max-width: 300px; height: auto; display: block; margin: 0 auto; border-radius: 12px;" />
+
+I recently completed Level 1 of the **Warrior Notes School of Ministry** class entitled *Days of Heaven on Earth*. The experience of studying the class material—followed immediately by writing and composing this hymn—was profound.
+
+**The Perfect Will of God is that I am Healed, Delivered, and Prospered.** This isn’t supposed to be a distant, after-death reality. It’s can be a lived, present-tense alignment with God’s original design for our bodies, minds, and communities. Writing this hymn turned the class’s scriptural blueprint into a sonic tool that can be used to enhance your daily spiritual walk and bring down the Days of Heaven on Earth.
+
+## The Scriptural Foundation
+
+This hymn weaves together the pillars of the class. Each verse corresponds to specific passages:
+
+- **Deuteronomy 11:18-27** — Binding God’s word to our hearts
+- **Romans 12:1-2** — The renewal of the mind (soul)
+- **2 Corinthians 10:3-6** — Spiritual warfare and pulling down strongholds
+- **Matthew 4:1-11** — Christ’s temptation and victory
+- **Matthew 26:31-35** — Peter’s denial
+- **John 21:15-17** — Restoration and love
+- **John 14:15-24** — The indwelling of the Father and Son
+- **Psalms 37:4-5** — Delight and trust
+- **Proverbs 3:5-6** — Committing our way to God
+- **Hebrews 4:12** — The power of Scripture
+- **2 Corinthians 5:16-17** — New creation
+- **John 8:43-45** — Truth and freedom
+
+Each verse of the hymn corresponds to a piece of the “Days of Heaven” puzzle, from the foundation of obedience to the hope of eternal life.
+
+## The Sound of Peace
+
+For this piece, I chose specific frequencies on the tongue drum—B3, C#4, D4, E4, and F#4—along with singing bowls tuned to 289.9 Hz, 326.7 Hz, and 487.1 Hz. These slow, idiophonic tones are known to soothe the nervous system and encourage deep relaxation. 
+
+As the class taught us, our spirit is saved, but our **soul**—our mind, will, and emotions—needs daily renewal. When you listen, you’re not just hearing music. You’re entering a space where your mind can settle, your breath can slow, and your spirit can focus on the truth of God’s Word. It’s a form of sonic catechesis—learning and memorizing Scripture through melody and repetition.
+
+I’ve found that when I play or listen to this hymn, I feel a tangible shift in my atmosphere. The anxiety of the day falls away, and I’m reminded that I’m not fighting in my own strength. Christ has already won the victory.
+
+## The Hymn: Days of Heaven on Earth
+
+Here are the full lyrics. I pray they bless you as much as they have blessed me.
+
+<style>
+.hymn-columns {
+  column-count: 2;
+  column-gap: 40px;
+  text-align: left;
+  font-style: italic;
+  line-height: 1.8;
+  font-size: 1.05em;
+}
+.hymn-section {
+  break-inside: avoid;
+  margin-bottom: 20px;
+}
+.hymn-section h4 {
+  font-style: normal;
+  font-weight: bold;
+  margin-bottom: 5px;
+  font-size: 0.95em;
+}
+</style>
+
+<div class="hymn-columns">
+
+<div class="hymn-section">
+<h4>Verse One: The Foundation of Scripture</h4>
+O children, set your hearts above,<br>
+On Christ the Living Word;<br>
+Bind His commandments with true love,<br>
+By faith in Him be sealed.
+</div>
+
+<div class="hymn-section">
+<h4>Verse Two: The Renewed Mind</h4>
+A living sacrifice, O Lord,<br>
+Renew this mind in me;<br>
+That I may prove Thy perfect will,<br>
+From worldly passions flee.
+</div>
+
+<div class="hymn-section">
+<h4>Verse Three: The Spiritual Warfare</h4>
+Though in the flesh, we war not so,<br>
+With carnal might or sword;<br>
+But by His truth, strongholds lay low,<br>
+And Heaven’s peace attain.
+</div>
+
+<div class="hymn-section">
+<h4>Verse Four: Christ’s Temptation and Victory</h4>
+The tempter came with stone and pride,<br>
+But Christ, by Scripture, stood;<br>
+His vict’ry o’er the foe is ours,<br>
+By faith we stand in Him.
+</div>
+
+<div class="hymn-section">
+<h4>Verse Five: Restoration and Love</h4>
+Though Peter swore he’d never flee,<br>
+His strength was but a reed;<br>
+Yet love restored, by Galilee,<br>
+“Then feed My lambs,” in need.
+</div>
+
+<div class="hymn-section">
+<h4>Verse Six: The Comforter’s Indwelling</h4>
+If ye shall love Me, keep My word,<br>
+The Comforter shall come;<br>
+The Father and the Son are heard,<br>
+And make in you their home.
+</div>
+
+<div class="hymn-section">
+<h4>Verse Seven: Faith, Trust, and Eternal Hope</h4>
+Delight in Him, commit thy way,<br>
+He shall direct thy path;<br>
+The Days of Heaven now draw near,<br>
+We cast away all fear.
+</div>
+
+<div class="hymn-section">
+<h4>Doxology</h4>
+These are the Days of Heaven’s reign,<br>
+On Earth as it shall be;<br>
+When Christ in us, we live again,<br>
+From sin and bondage free.
+</div>
+
+<div class="hymn-section">
+<h4>Chorus</h4>
+Days of Heav’n now come to Earth;<br>
+I pray, come rest on me.<br>
+Bring now Thy Heav’nly ways to Earth;<br>
+That I may sup with Thee.
+</div>
+
+</div>
+
+## How to Use This Hymn
+
+I designed this piece for daily quiet reflection. Here’s how I recommend using it:
+
+1. **Find a quiet space** where you won’t be disturbed.
+2. **Listen to the song** allow your nervous system to settle.
+3. **Breathe slowly** as you listen, letting the tones wash over you.
+4. **Read or sing along** with the verses to help memorize the truths.
+5. **Journal afterward** about any thoughts or feelings that arise.
+
+You can use this during your morning devotional time, before prayer, or whenever you need to reset your heart and mind. It’s also wonderful for times of spiritual dryness or when you feel overwhelmed by the noise of the world.
+
+If this hymn blesses you, I’d love to hear how God speaks to you through it. You can reach me at [foremail2day@proton.me](mailto:foremail2day@proton.me).
+
+*by Healing Praises*
+ 
+
