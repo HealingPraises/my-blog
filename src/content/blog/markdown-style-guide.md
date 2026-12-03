@@ -2,6 +2,7 @@
 title: "Markdown Style Guide"
 description: "A quick reference for the Markdown syntax I use to write blog posts on this site."
 pubDate: 2026-12-01T12:00:00
+tags: ["webdev", "markdown"]
 image:
   url: "/MarkdownLogo.svg"
   alt: "Markdown logo"
