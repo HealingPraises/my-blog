@@ -135,6 +135,14 @@ I went to **search.brave.com/submit-url** and pasted my homepage URL. No account
 
 That's it. No paid ads, no SEO plugins, no backlink building. Just telling the search engines where I am.
 
+## Adding More to the Site
+
+Once the basic blog was live, I added a **Recipes** section — a separate tab in the header with its own listing page and individual recipe pages. It turned out to be the same workflow as adding a blog post, just in a different folder (`src/content/recipes/` instead of `src/content/blog/`). No new hosting, no new accounts, no new infrastructure.
+
+I also added a **search box** to both the Blog and Recipes pages. I originally tried Pagefind (a free, no-backend search tool), but Cloudflare's build system kept injecting a server adapter that broke it. I ended up replacing it with a simple 5-line JavaScript filter that just hides list items that don't match what you type. For a small site, that's all you need.
+
+Finally, I changed the **color scheme** from the template's default blue to a warm brown that matches my brand. That was just editing hex codes in a few CSS files — the accent color, the body background, the footer, and the header.   
+
 ## What I Learned
 
 - "Static" doesn't mean boring. I can still have images, embedded videos, forms, and interactive elements.
