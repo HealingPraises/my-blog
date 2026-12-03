@@ -2,7 +2,7 @@
 title: 'How I Built This Website for Free'
 description: 'The step-by-step story of how I went from zero to a live blog + YouTube companion site, spending $0 on hosting.'
 pubDate: 2026-11-30T12:00:00
-tags: ["webdev", "tutorial", "free hosting"]
+tags: ["webdev", "tutorial"]
 image:
   url: "/ProfilePicture.png"
   alt: "Healing Praises"

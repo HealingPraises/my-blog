@@ -9,6 +9,7 @@ import { SITE_DESCRIPTION, SITE_TITLE } from '../../consts';
 const posts = (await getCollection('blog')).sort(
   (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
 );
+const allTags = [...new Set(posts.flatMap((p) => p.data.tags || []))].sort();   
 ---
 
 <!doctype html>
@@ -105,36 +106,66 @@ const posts = (await getCollection('blog')).sort(
   <body>
     <Header />
     <main>
-      <div id="search" style="max-width: 400px; margin: 0 auto 2em;">
-<input type="text" placeholder="Search blog..." style="width: 100%; padding: 0.5em 1em; font-size: 1em;" />
-      </div>
-      <section>
-        <ul>
-          {posts.map((post) => (
-            <li>
-              <a href={`/blog/${post.id}/`}>
-                {post.data.image && (
-                  <img src={post.data.image.url} alt={post.data.image.alt || post.data.title} style="width: 100px; height: 100px; border-radius: 12px; margin-bottom: 0.5em; object-fit: cover;" />
-                )}
-                <h4 class="title">{post.data.title}</h4>
-                <p class="date">
-                  <FormattedDate date={post.data.pubDate} />
-                </p>
-              </a>
-            </li>
-          ))}
-        </ul>
-      </section>
-    </main>
+  <div id="search" style="max-width: 400px; margin: 0 auto 2em;">
+    <input type="text" placeholder="Search blog..." style="width: 100%; padding: 0.5em 1em; font-size: 1em;" />
+  </div>
+  <div id="tag-filters" style="display: flex; flex-wrap: wrap; gap: 0.5em; justify-content: center; margin-bottom: 2em;">
+    <button class="tag-btn active" data-tag="all" style="padding: 0.2em 0.5em; border: 1px solid #333333; border-radius: 4px; background: #333333; color: #fff; cursor: pointer; font-size: 0.65em;">All</button>
+    {allTags.map((tag) => (
+      <button class="tag-btn" data-tag={tag} style="padding: 0.2em 0.5em; border: 1px solid #333333; border-radius: 4px; background: #fff; color: #333333; cursor: pointer; font-size: 0.65em;">{tag}</button>
+    ))}
+  </div>
+  <section>
+    <ul>
+      {posts.map((post) => (
+        <li data-tags={(post.data.tags || []).join(",")}>
+          <a href={`/blog/${post.id}/`}>
+            {post.data.image && (
+              <img src={post.data.image.url} alt={post.data.image.alt || post.data.title} style="width: 100px; height: 100px; border-radius: 12px; margin-bottom: 0.5em; object-fit: cover;" />
+            )}
+            <h4 class="title">{post.data.title}</h4>
+            <p class="date">
+              <FormattedDate date={post.data.pubDate} />
+            </p>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+</main>   
     <Footer />
-    <script is:inline>
-      document.querySelector('#search input').addEventListener('input', function() {
-        const query = this.value.toLowerCase();
-        document.querySelectorAll('ul li').forEach(function(item) {
-          const text = item.textContent.toLowerCase();
-          item.style.display = text.includes(query) ? '' : 'none';
-        });
+   <script is:inline>
+  document.querySelector('#search input').addEventListener('input', function() {
+    const query = this.value.toLowerCase();
+    document.querySelectorAll('ul li').forEach(function(item) {
+      const text = item.textContent.toLowerCase();
+      item.style.display = text.includes(query) ? '' : 'none';
+    });
+  });
+
+  const buttons = document.querySelectorAll('.tag-btn');
+  buttons.forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      const tag = this.getAttribute('data-tag');
+      buttons.forEach(function(b) {
+        b.style.background = '#fff';
+        b.style.color = '#333333';
+        b.classList.remove('active');
       });
-    </script>
+      this.style.background = '#333333';
+      this.style.color = '#fff';
+      this.classList.add('active');
+
+      document.querySelectorAll('ul li').forEach(function(item) {
+        if (tag === 'all') {
+          item.style.display = '';
+        } else {
+          const itemTags = (item.getAttribute('data-tags') || '').split(',');
+          item.style.display = itemTags.includes(tag) ? '' : 'none';
+        }
+      });
+    });
+  });
+</script>   
   </body>
 </html>   
