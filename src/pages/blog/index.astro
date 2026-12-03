@@ -16,6 +16,8 @@ const posts = (await getCollection('blog')).sort(
 <html lang="en">
 	<head>
 		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+		<link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
+<script src="/pagefind/pagefind-ui.js"></script>   
 		<style>
 			main {
 				width: 960px;
@@ -90,6 +92,7 @@ const posts = (await getCollection('blog')).sort(
 	<body>
 		<Header />
 		<main>
+		<div id="search" style="max-width: 400px; margin: 0 auto 2em;"></div>   
 			<section>
 				<ul>
 					{posts.map((post) => (
@@ -109,5 +112,14 @@ const posts = (await getCollection('blog')).sort(
 			</section>
 		</main>
 		<Footer />
+<script>
+  window.addEventListener('DOMContentLoaded', () => {
+    new PagefindUI({
+      element: "#search",
+      showSubResults: true,
+      showImages: false,
+    });
+  });
+</script>   		
 	</body>
 </html>
