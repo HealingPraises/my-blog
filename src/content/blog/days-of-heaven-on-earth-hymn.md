@@ -154,7 +154,7 @@ I designed this piece for daily quiet reflection. Here’s how I recommend using
 
 You can use this during your morning devotional time, before prayer, or whenever you need to reset your heart and mind. It’s also wonderful for times of spiritual dryness or when you feel overwhelmed by the noise of the world.
 
-If this hymn blesses you, I’d love to hear how God speaks to you through it. 
+If this hymn blesses you, I’d love to hear how God speaks to you through it. You can reach me at [HealingPraises@proton.me](mailto:HealingPraises@proton.me).
 
 *by Healing Praises*
  

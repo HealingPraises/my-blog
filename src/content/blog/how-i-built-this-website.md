@@ -166,3 +166,5 @@ Finally, I added a **tag system** to both blog posts and recipes. Each post has 
 And that's how I ended up with this live website that costs nothing to run. If you're a creator thinking about building a companion site for your channel, you don't need a computer science degree. You just need a free afternoon and the willingness to make a lot of typos and ask your Ai agent for help. 
 
 I use Brave. I asked the Brave Ai to write this summary of my experience today. I made a few corrections and here it is.
+
+*by Healing Praises*

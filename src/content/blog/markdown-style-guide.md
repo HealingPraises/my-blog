@@ -205,4 +205,6 @@ For most posts, I only need:
 - `<iframe>` for YouTube embeds
 - A blank line between paragraphs (that's it — no extra tags needed)
 
-Everything else is for specific situations. When in doubt, keep it simple.   
+Everything else is for specific situations. When in doubt, keep it simple.  
+
+*by Healing Praises*

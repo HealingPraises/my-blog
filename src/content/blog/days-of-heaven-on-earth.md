@@ -67,4 +67,6 @@ As we align ourselves with God's design for health, economics, and governance, w
 
 That's what this channel is about. Sound, Scripture, and the active pursuit of a life that reflects the Creator's original intention.
 
-I'll be taking more classes from Warrior Notes and sharing what I learn. If there's a topic you'd like me to explore, let me know.   
+I'll be taking more classes from Warrior Notes and sharing what I learn. If there's a topic you'd like me to explore, let me know. You can reach me at [HealingPraises@proton.me](mailto:HealingPraises@proton.me).  
+
+*by Healing Praises*
