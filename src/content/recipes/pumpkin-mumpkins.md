@@ -2,7 +2,7 @@
 title: "Pumpkin Mumpkins with Cinnamon Streusel Topping"
 description: "Wholesome whole-wheat pumpkin muffins with a hearty oat and cinnamon streusel topping."
 pubDate: 2026-12-03T12:00:00
-tags: ["whole wheat", "pumpkin"]
+tags: ["whole wheat", "pumpkin", "breakfast", "muffins"]
 image:
   url: "/PumpkinMuffin.jpg"
   alt: "Golden pumpkin muffins with crumbly streusel topping"

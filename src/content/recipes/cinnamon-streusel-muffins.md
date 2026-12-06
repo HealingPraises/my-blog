@@ -1,0 +1,66 @@
+---
+title: "Cinnamon Streusel Muffins with Oat Topping"
+description: "Light, wholesome whole-wheat muffins topped with a crunchy oat and cinnamon streusel."
+pubDate: 2026-12-06T12:00:00
+tags: ["breakfast", "whole wheat", "muffins"]
+image:
+  url: "/CinnamonStreusel.jpg"
+  alt: "Golden cinnamon streusel muffins in a tin with crumbly oat topping"
+---
+
+<div style="text-align: center; margin-bottom: 20px;">
+  <img src="/CinnamonStreusel.jpg" alt="Golden cinnamon streusel muffin with crumbly oat topping" style="max-width: 300px; height: auto; border-radius: 12px;" />
+  <p style="font-size: 0.7em; color: #888; margin-top: 5px;">Photo by sixteen-miles-out on Unsplash</p>
+</div>
+
+These Cinnamon Streusel Muffins are a delightful, light breakfast treat with a crunchy oat topping that adds just the right amount of texture.
+
+*by Healing Praises*
+
+## Ingredients
+
+**For the Muffins:**
+- 1 ¾ cups whole-wheat pastry flour
+- ¾ cup Sucanat (or brown sugar)
+- 1 tbsp baking powder
+- ½ tsp ground cinnamon
+- 2 large egg whites
+- ⅔ cup buttermilk
+- ¼ cup safflower oil
+- 1 tsp vanilla extract
+
+**For the Cinnamon Streusel Topping:**
+- 1 cup rolled oats
+- ½ cup oat bran
+- ½ cup whole-wheat flour
+- ½ cup Sucanat (or brown sugar)
+- 2 tsp ground cinnamon
+- ½ cup cold butter, sliced
+
+## Instructions
+
+1. Preheat your oven to 375°F (190°C). Grease a muffin tin or line it with cupcake papers.
+2. For the topping, place the oats, oat bran, flour, Sucanat, and cinnamon in a food processor. Pulse to mix.
+3. Lay the sliced cold butter on top of the mixture. Pulse briefly until it looks chunky, like granola. Set aside.
+4. In a large bowl, whisk together the pastry flour, Sucanat, baking powder, and cinnamon. Make a well in the center.
+5. In a smaller bowl, beat the egg whites, then whisk in the buttermilk, safflower oil, and vanilla.
+6. Pour the wet ingredients into the well. Stir gently until just combined.
+7. Spoon the batter into the muffin cups, filling them about ¾ full.
+8. Top each muffin generously with the streusel mixture.
+9. Bake for 15–20 minutes, or until the tops are golden and a toothpick comes out clean.
+10. Cool in the pan for 5 minutes, then transfer to a wire rack to cool completely.
+
+## Notes
+
+- **Buttermilk substitute**: Add 1 tsp vinegar or lemon juice to ⅔ cup of regular milk and let it sit for 5 minutes.
+- **Pastry flour**: This creates a lighter, tenderer crumb than regular whole-wheat flour. If you don't have it, regular whole-wheat flour works too.
+- **Make-ahead topping**: This streusel makes a great batch. Save any leftovers in a freezer bag and freeze it for future muffins.
+- **Sucanat**: This is a minimally refined sugar that keeps more molasses flavor than regular brown sugar.
+
+## Benefits
+
+- **Whole Grains** — Whole-wheat flour and oat bran add fiber and nutrients that support steady energy levels.
+- **Warm Spices** — Cinnamon aids digestion and adds natural flavor without extra sugar.
+- **Lighter Fats** — Using egg whites and safflower oil keeps these muffins lighter than traditional butter-heavy versions.
+- **Probiotics** — Buttermilk contains beneficial bacteria that support gut health.
+- **Heart-Healthy** — Oats are rich in beta-glucan, a soluble fiber that supports heart health.

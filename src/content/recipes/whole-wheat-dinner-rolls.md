@@ -2,7 +2,7 @@
 title: "100% Whole Wheat Dinner Rolls"
 description: "Soft, slightly sweet whole wheat dinner rolls made with honey, maple syrup, and olive oil. No refined flour."
 pubDate: 2026-12-02T13:00:00
-tags: ["bread", "whole wheat"]
+tags: ["bread", "whole wheat", "dinner"]
 image:
   url: "/BreadLoaf.png"
   alt: "Loaf of Bread"
