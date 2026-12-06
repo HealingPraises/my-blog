@@ -8,9 +8,14 @@ image:
   alt: "Golden cinnamon streusel muffins in a tin with crumbly oat topping"
 ---
 
-<div style="text-align: center; margin-bottom: 20px;">
-  <img src="/CinnamonStreusel.jpg" alt="Golden cinnamon streusel muffin with crumbly oat topping" style="max-width: 300px; height: auto; border-radius: 12px;" />
-  <p style="font-size: 0.7em; color: #888; margin-top: 5px;">Photo by sixteen-miles-out on Unsplash</p>
+<div style="display: flex; align-items: center; gap: 20px; margin-bottom: 20px;">
+  <div style="text-align: center;">
+    <img src="/CinnamonStreusel.jpg" alt="Golden cinnamon streusel muffin with crumbly oat topping" style="max-width: 150px; height: auto; border-radius: 12px;" />
+    <p style="font-size: 0.7em; color: #888; margin-top: 5px;">Photo by sixteen-miles-out on Unsplash</p>
+  </div>
+  <blockquote style="margin: 0; padding: 0 0 0 20px; border-left: 4px solid #613920; font-style: italic; color: #613920;">
+    "He causeth the grass to grow for the cattle, and herb for the service of man: that he may bring forth food out of the earth; ... and bread which strengtheneth man's heart." — Psalm 104:15 (KJV)
+  </blockquote>
 </div>
 
 These Cinnamon Streusel Muffins are a delightful, light breakfast treat with a crunchy oat topping that adds just the right amount of texture.
