@@ -7,7 +7,18 @@ image:
   url: "/WarriorNotes.png"
   alt: "Warrior with Notes"
 ---
-<img src="/DaysofHeaven.png" alt="Heaven shining down on person" style="max-width: 300px; height: auto; display: block; margin: 0 auto; border-radius: 12px;" />
+
+<div style="display: flex; align-items: center; gap: 20px; margin-bottom: 20px;">
+  <div style="text-align: center;">
+    <img src="/DaysofHeaven.png" alt="Heaven shining down on person" style="max-width: 300px; height: auto; display: block; margin: 0 auto; border-radius: 12px;" />
+  </div>
+  <blockquote style="margin: 0; padding: 0 0 0 20px; border-left: 4px solid #613920; font-style: italic; color: #613920;">
+    “All things are lawful for me, but all things are not expedient: all things are lawful for me, but all things edify not.” — 1 Corinthians 10:23 (KJV)
+  </blockquote>
+</div>
+
+
+
 
 I recently completed Level 1 of the **Warrior Notes School of Ministry** class entitled *Days of Heaven on Earth*. Here's what stood out to me.
 
@@ -55,18 +66,12 @@ After the prayer spend time to reflect. Rest in His presence. Breathe. Be still.
 
 I'm planing on making this a regular part of my prayer life, and encourage you to try it yourself.
 
-## One Verse I'm Sitting With
-
-> "All things are legitimate, but not all things are helpful. All things are legitimate, but not all things are constructive and edifying." — 1 Corinthians 10:23
-
-Just because you *can* do something doesn't mean it builds you up. That's a lens I'm applying to everything — food, media, relationships, habits.
-
 ## The Bigger Picture
 
 As we align ourselves with God's design for health, economics, and governance, we begin to experience the peace, abundance, and vitality of heaven itself — right here on earth.
 
 That's what this channel is about. Sound, Scripture, and the active pursuit of a life that reflects the Creator's original intention.
 
-I'll be taking more classes from Warrior Notes and sharing what I learn. If there's a topic you'd like me to explore, let me know. You can reach me at [HealingPraises@proton.me](mailto:HealingPraises@proton.me).  
+I'll be taking more classes from Warrior Notes and sharing what I learn. 
 
 *by Healing Praises*

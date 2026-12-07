@@ -8,15 +8,23 @@ image:
   alt: "Heaven shining down on person"
 ---
 
-<img src="/DaysofHeaven.png" alt="Heaven shining down on person" style="max-width: 300px; height: auto; display: block; margin: 0 auto; border-radius: 12px;" />
+<div style="display: flex; align-items: center; gap: 20px; margin-bottom: 20px;">
+  <div style="text-align: center;">
+    <img src="/DaysofHeaven.png" alt="Heaven shining down on person" style="max-width: 300px; height: auto; display: block; margin: 0 auto; border-radius: 12px;" />
+  </div>
+  <blockquote style="margin: 0; padding: 0 0 0 20px; border-left: 4px solid #613920; font-style: italic; color: #613920;">
+    “Delight thyself also in the LORD; and he shall give thee the desires of thine heart. ⁠Commit thy way unto the LORD; trust also in him; and he shall bring it to pass." - Psalm 37:3-5 ⁠(KJV)
+  </blockquote>
+</div>
 
-I recently completed Level 1 of the **Warrior Notes School of Ministry** class entitled *Days of Heaven on Earth*. The experience of studying the class material—followed immediately by writing and composing this hymn—was profound.
+After completing Level 1 of the **Warrior Notes School of Ministry** class entitled *Days of Heaven on Earth* I felt inspired to write this hymn for my tongue drum. 
 
-**The Perfect Will of God is that I am Healed, Delivered, and Prospered.** This isn’t supposed to be a distant, after-death reality. It’s can be a lived, present-tense alignment with God’s original design for our bodies, minds, and communities. Writing this hymn turned the class’s scriptural blueprint into a sonic tool that can be used to enhance your daily spiritual walk and bring down the Days of Heaven on Earth.
 
 ## The Scriptural Foundation
 
-This hymn weaves together the pillars of the class. Each verse corresponds to specific passages:
+The scriptures teach us that **The Perfect Will of God is that I am Healed, Delivered, and Prospered.** I do not have to wait until after death for this to be a reality, I can experience Heaven on Earth now, in my everyday life. Writing this hymn turned the class’s scriptural blueprint into a sonic tool that can be used to enhance your daily spiritual walk and bring down the Days of Heaven on Earth into your life. 
+
+Each verse of the hymn corresponds to a piece of the “Days of Heaven” blueprint, from the foundation of obedience to the hope of eternal life as learned about in these scriptures:
 
 - **Deuteronomy 11:18-27** — Binding God’s word to our hearts
 - **Romans 12:1-2** — The renewal of the mind (soul)
@@ -30,16 +38,6 @@ This hymn weaves together the pillars of the class. Each verse corresponds to sp
 - **Hebrews 4:12** — The power of Scripture
 - **2 Corinthians 5:16-17** — New creation
 - **John 8:43-45** — Truth and freedom
-
-Each verse of the hymn corresponds to a piece of the “Days of Heaven” puzzle, from the foundation of obedience to the hope of eternal life.
-
-## The Sound of Peace
-
-For this piece, I chose specific frequencies on the tongue drum—B3, C#4, D4, E4, and F#4—along with singing bowls tuned to 289.9 Hz, 326.7 Hz, and 487.1 Hz. These slow, idiophonic tones are known to soothe the nervous system and encourage deep relaxation. 
-
-As the class taught us, our spirit is saved, but our **soul**—our mind, will, and emotions—needs daily renewal. When you listen, you’re not just hearing music. You’re entering a space where your mind can settle, your breath can slow, and your spirit can focus on the truth of God’s Word. It’s a form of sonic catechesis—learning and memorizing Scripture through melody and repetition.
-
-I’ve found that when I play or listen to this hymn, I feel a tangible shift in my atmosphere. The anxiety of the day falls away, and I’m reminded that I’m not fighting in my own strength. Christ has already won the victory.
 
 ## The Hymn: Days of Heaven on Earth
 
@@ -142,6 +140,16 @@ That I may sup with Thee.
 
 </div>
 
+## The Sound of Peace
+
+For this piece, I chose specific frequencies on the tongue drum—B3, C#4, D4, E4, and F#4—along with singing bowls tuned to 289.9 Hz, 326.7 Hz, and 487.1 Hz. These slow, idiophonic tones are known to soothe the nervous system and encourage deep relaxation. 
+
+As the class taught us, our spirit is saved, but our **soul**—our mind, will, and emotions—needs daily renewal. When you listen, you’re not just hearing music. You’re entering a space where your mind can settle, your breath can slow, and your spirit can focus on the truth of God’s Word. It’s a form of sonic catechesis—learning and memorizing Scripture through melody and repetition.
+
+I’ve found that when I play or listen to this hymn, I feel a tangible shift in my atmosphere. The anxiety of the day falls away, and I’m reminded that I’m not fighting in my own strength. Christ has already won the victory.
+
+
+
 ## How to Use This Hymn
 
 I designed this piece for daily quiet reflection. Here’s how I recommend using it:
@@ -154,7 +162,7 @@ I designed this piece for daily quiet reflection. Here’s how I recommend using
 
 You can use this during your morning devotional time, before prayer, or whenever you need to reset your heart and mind. It’s also wonderful for times of spiritual dryness or when you feel overwhelmed by the noise of the world.
 
-If this hymn blesses you, I’d love to hear how God speaks to you through it. You can reach me at [HealingPraises@proton.me](mailto:HealingPraises@proton.me).
+If this hymn blesses you, I’d love to hear how God speaks to you through it.
 
 *by Healing Praises*
  
