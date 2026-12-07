@@ -11,7 +11,6 @@ image:
  <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 20px;">
   <div style="text-align: center;">
     <img src="/PumpkinMuffin.jpg" alt="Golden pumpkin muffins with crumbly streusel topping" style="max-width: 150px; height: auto; border-radius: 12px;" />
-    <p style="font-size: 0.7em; color: #888; margin-top: 5px;">Photo by sixteen-miles-out on Unsplash</p>
   </div>
   <blockquote style="margin: 0; padding: 0 0 0 20px; border-left: 4px solid #613920; font-style: italic; color: #613920;">
     "For they are life unto those that find them, and health to all their flesh. Keep thy heart with all diligence; for out of it are the issues of life." — Proverbs 4:20-22 (KJV)
@@ -71,3 +70,5 @@ These Pumpkin Mumpkins are my favorite way to use up canned pumpkin this time of
 - **Healthy Fats** — Olive oil provides heart-healthy monounsaturated fats, while butter adds richness.
 - **Probiotics** — Buttermilk contains beneficial bacteria that support gut health.
 - **Seasonal Comfort** — Pumpkin is rich in vitamin A and beta-carotene, perfect for the fall season.
+
+<p style="font-size: 0.7em; color: #888; margin-top: 5px;">Photo by sixteen-miles-out on Unsplash</p>

@@ -9,7 +9,9 @@ image:
 ---
 
 <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 20px;">
-  <img src="/BreadLoaf.png" alt="Golden brown whole wheat dinner rolls on a baking sheet" style="max-width: 150px; height: auto; border-radius: 12px; flex-shrink: 0;" />
+  <div style="text-align: center;">
+    <img src="/BreadLoaf.png" alt="Golden brown whole wheat dinner rolls on a baking sheet" style="max-width: 150px; height: auto; border-radius: 12px;" />
+  </div>
   <blockquote style="margin: 0; padding: 0 0 0 20px; border-left: 4px solid #613920; font-style: italic; color: #613920;">
     "And wine that maketh glad the heart of man, and oil to make his face to shine, and bread which strengtheneth man's heart." — Psalm 104:15 (KJV)
   </blockquote>

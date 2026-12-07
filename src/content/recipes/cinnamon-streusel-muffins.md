@@ -11,7 +11,6 @@ image:
 <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 20px;">
   <div style="text-align: center;">
     <img src="/CinnamonStreusel.jpg" alt="Golden cinnamon streusel muffin with crumbly oat topping" style="max-width: 150px; height: auto; border-radius: 12px;" />
-    <p style="font-size: 0.7em; color: #888; margin-top: 5px;">Photo by sixteen-miles-out on Unsplash</p>
   </div>
   <blockquote style="margin: 0; padding: 0 0 0 20px; border-left: 4px solid #613920; font-style: italic; color: #613920;">
     "He causeth the grass to grow for the cattle, and herb for the service of man: that he may bring forth food out of the earth; ... and bread which strengtheneth man's heart." — Psalm 104:15 (KJV)
@@ -69,3 +68,5 @@ These Cinnamon Streusel Muffins are a delightful, light breakfast treat with a c
 - **Lighter Fats** — Using egg whites and safflower oil keeps these muffins lighter than traditional butter-heavy versions.
 - **Probiotics** — Buttermilk contains beneficial bacteria that support gut health.
 - **Heart-Healthy** — Oats are rich in beta-glucan, a soluble fiber that supports heart health.
+
+ <p style="font-size: 0.7em; color: #888; margin-top: 5px;">Photo by sixteen-miles-out on Unsplash</p>

@@ -9,7 +9,9 @@ image:
 ---
 
 <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 20px;">
-  <img src="/RosemaryLemon.png" alt="Golden pumpkin muffins with crumbly streusel topping in a muffin tin" style="max-width: 150px; height: auto; border-radius: 12px; flex-shrink: 0;" />
+  <div style="text-align: center;">
+    <img src="/RosemaryLemon.png" alt="Glass of green morning elixir with lemon" style="max-width: 150px; height: auto; border-radius: 12px;" />
+  </div>
   <blockquote style="margin: 0; padding: 0 0 0 20px; border-left: 4px solid #613920; font-style: italic; color: #613920;">
     "A gentle tongue is a tree of life: but perverseness therein is a breach in the spirit." — Proverbs 15:4 (KJV)
   </blockquote>

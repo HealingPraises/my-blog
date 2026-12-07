@@ -11,7 +11,6 @@ image:
 <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 20px;">
   <div style="text-align: center;">
     <img src="/ReceivingLight.jpg" alt="Person raising hand receiving soft light" style="max-width: 150px; height: auto; border-radius: 12px;" />
-    <p style="font-size: 0.7em; color: #888; margin-top: 5px;">Photo by Dev Benjamin on Unsplash</p>
   </div>
   <blockquote style="margin: 0; padding: 0 0 0 20px; border-left: 4px solid #613920; font-style: italic; color: #613920;">
     "The eyes of your heart being enlightened; that ye may know what is the hope of his calling..." — Ephesians 1:18 (KJV)
@@ -105,3 +104,5 @@ You can use this in a few different ways:
 I hope this meditation brings you peace and clarity. If it blesses you, I’d love to hear how God spoke to you through it. You can reach me at [HealingPraises@proton.me](mailto:HealingPraises@proton.me).
 
 *by Healing Praises*
+
+<p style="font-size: 0.7em; color: #888; margin-top: 5px;">Photo by Dev Benjamin on Unsplash</p>
