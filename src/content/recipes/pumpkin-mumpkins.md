@@ -1,5 +1,5 @@
 ---
-title: "Pumpkin Mumpkins"
+title: "Pumpkin Mumpkin Muffins with Oat Topping"
 description: "Wholesome whole-wheat pumpkin muffins with a hearty oat and cinnamon streusel topping."
 pubDate: 2026-12-03T12:00:00
 tags: ["whole wheat", "pumpkin", "breakfast", "muffins"]
