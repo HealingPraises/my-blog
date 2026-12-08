@@ -1,5 +1,5 @@
 ---
-title: "Days of Heaven on Earth Hymn"
+title: '"Days of Heaven on Earth" — Original Hymn'
 description: "My new tongue drum hymn 'Days of Heaven on Earth' based on my Warrior Notes class, using sound and Scripture for peace and renewal."
 pubDate: 2026-12-03T12:00:00
 tags: ["sound healing", "hymn", "warrior notes", "meditation", "tongue drum"]

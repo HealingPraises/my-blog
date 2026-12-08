@@ -2,7 +2,7 @@
 title: "Cinnamon Streusel Muffins with Oat Topping"
 description: "Light, wholesome whole-wheat muffins topped with a crunchy oat and cinnamon streusel."
 pubDate: 2026-12-06T12:00:00
-tags: ["breakfast", "whole wheat", "muffins"]
+tags: ["breakfast", "whole-wheat", "muffins"]
 image:
   url: "/CinnamonStreusel.jpg"
   alt: "Golden cinnamon streusel muffins in a tin with crumbly oat topping"
@@ -13,7 +13,7 @@ image:
     <img src="/CinnamonStreusel.jpg" alt="Golden cinnamon streusel muffin with crumbly oat topping" style="max-width: 150px; height: auto; border-radius: 12px;" />
   </div>
   <blockquote style="margin: 0; padding: 0 0 0 20px; border-left: 4px solid #613920; font-style: italic; color: #613920;">
-    "He causeth the grass to grow for the cattle, and herb for the service of man: that he may bring forth food out of the earth; ... and bread which strengtheneth man's heart." — Psalm 104:15 (KJV)
+    "The fruit of the spirit is love, joy, peace, longsuffering, gentleness, goodness, faith." — Galatians 5:22 (KJV)
   </blockquote>
 </div>
 
@@ -25,7 +25,7 @@ These Cinnamon Streusel Muffins are a delightful, light breakfast treat with a c
 
 **For the Muffins:**
 - 1 ¾ cups whole-wheat pastry flour
-- ¾ cup Sucanat (or brown sugar)
+- ¾ cup sucanat (or brown sugar)
 - 1 tbsp baking powder
 - ½ tsp ground cinnamon
 - 2 large egg whites
@@ -37,16 +37,16 @@ These Cinnamon Streusel Muffins are a delightful, light breakfast treat with a c
 - 1 cup rolled oats
 - ½ cup oat bran
 - ½ cup whole-wheat flour
-- ½ cup Sucanat (or brown sugar)
+- ½ cup sucanat (or brown sugar)
 - 2 tsp ground cinnamon
 - ½ cup cold butter, sliced
 
 ## Instructions
 
 1. Preheat your oven to 375°F (190°C). Grease a muffin tin or line it with cupcake papers.
-2. For the topping, place the oats, oat bran, flour, Sucanat, and cinnamon in a food processor. Pulse to mix.
+2. For the topping, place the oats, oat bran, flour, sucanat, and cinnamon in a food processor. Pulse to mix.
 3. Lay the sliced cold butter on top of the mixture. Pulse briefly until it looks chunky, like granola. Set aside.
-4. In a large bowl, whisk together the pastry flour, Sucanat, baking powder, and cinnamon. Make a well in the center.
+4. In a large bowl, whisk together the pastry flour, sucanat, baking powder, and cinnamon. Make a well in the center.
 5. In a smaller bowl, beat the egg whites, then whisk in the buttermilk, safflower oil, and vanilla.
 6. Pour the wet ingredients into the well. Stir gently until just combined.
 7. Spoon the batter into the muffin cups, filling them about ¾ full.

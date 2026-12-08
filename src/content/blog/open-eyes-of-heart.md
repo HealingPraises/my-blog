@@ -1,5 +1,5 @@
 ---
-title: "Open the Eyes of My Heart: A Guided Christian Meditation"
+title: '"Open the Eyes of My Heart" —  A Guided Christian Meditation'
 description: "A guided Christian meditation based on Ephesians 1 to open the eyes of your heart and find hope in God's calling."
 pubDate: 2026-12-04T12:00:00
 tags: ["meditation", "prayer", "spiritual living", "healing"]
@@ -19,9 +19,9 @@ image:
 
 ## Why This Meditation?
 
-**“Open the eyes of your heart”** is a phrase that has been resting on my heart since taking the “Days of Heaven on Earth” class from Warrior Notes. It is a simple request, but it can change everything if we look up to God for understanding and vision. This guided meditation is designed to help you settle into that quiet place where God’s hope and wisdom can truly take root.
+**“Open the eyes of your heart”** is a phrase that has been resting on my heart since taking the “Days of Heaven on Earth” class from Warrior Notes. It seems like a simple request, but it can change everything if we look up to God for understanding and vision. This guided meditation is designed to help you settle into that quiet place where God’s hope and wisdom can truly take root.
 
-We face so many uncertainties every day. We often struggle with questions like: "Where should I give my time?", "How do I use my gifts?",  "What is God calling me to do?"
+We face so many uncertainties every day. We often struggle with questions like: "Where should I give my time?", "How do I use my gifts?", "What is God calling me to do?"
 
 Sometimes, the answers don’t come as loud voices or lightning bolts. They come as a gentle nudging in our spirit, if we’re still enough to listen.
 

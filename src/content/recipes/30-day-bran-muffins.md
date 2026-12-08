@@ -2,7 +2,7 @@
 title: "30-Day Bran Muffins"
 description: "Classic, moist bran muffins with a month-long batter that makes baking easy and convenient."
 pubDate: 2026-12-07T12:00:00
-tags: ["breakfast", "muffins", "whole wheat"]
+tags: ["breakfast", "muffins", "whole-wheat"]
 image:
   url: "/Muffin.jpg"
   alt: "bran muffins"
@@ -10,14 +10,14 @@ image:
 
 <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 20px;">
   <div style="text-align: center;">
-    <img src="/Muffin.jpg" alt="bran muffins" style="max-width: 150px; height: auto; border-radius: 12px;" />
+    <img src="/Muffin.jpg" alt=" freshly baked bran muffins" style="max-width: 150px; height: auto; border-radius: 12px;" />
   </div>
   <blockquote style="margin: 0; padding: 0 0 0 20px; border-left: 4px solid #613920; font-style: italic; color: #613920;">
     "For thou shalt eat the labour of thine hands: happy shalt thou be, and it shall be well with thee." — Psalm 128:2 (KJV)
   </blockquote>
 </div>
 
-These 30 Day Bran Muffins are a favorite from my childhood and are wonderful with raspberry jam. They’re moist, hearty, and perfect for a wholesome breakfast.
+These 30-Day Bran Muffins are a favorite from my childhood and are wonderful with raspberry jam. They’re moist, hearty, and perfect for a wholesome breakfast.
 
 *by Healing Praises*
 
@@ -33,7 +33,7 @@ These 30 Day Bran Muffins are a favorite from my childhood and are wonderful wit
 - 1 tbsp sea salt
 - 5 tsp baking soda
 - 4 cups bran flakes
-- 1 ½ cups dates, nuts, or Craisins (add just before baking)
+- 1 ½ cups dates, nuts, or craisins (add just before baking)
 
 ## Instructions
 
@@ -42,14 +42,14 @@ These 30 Day Bran Muffins are a favorite from my childhood and are wonderful wit
 3. Add the eggs to the butter mixture and blend well.
 4. Alternately add the buttermilk and the sifted dry ingredients (flour, salt, baking soda) to the butter mixture, mixing well after each addition.
 5. Stir in the cooled bran mixture and the bran flakes.
-6. If using dates, nuts, or Craisins, fold them into the batter just before baking.
+6. If using dates, nuts, or craisins, fold them into the batter just before baking.
 7. Spoon the batter into greased or lined muffin tins.
 8. Bake at 350°F (175°C) for 20 minutes, or until a toothpick inserted in the center comes out clean.
 
 ## Notes
 
 - **Batter Storage:** This is the best part! Store the batter in a covered container in the refrigerator for up to 30 days. Just scoop and bake whenever you want fresh muffins.
-- **Add-ins:** Add your dates, nuts, or Craisins right before you scoop the batter into the tin to keep them from sinking to the bottom.
+- **Add-ins:** Add your dates, nuts, or craisins right before you scoop the batter into the tin to keep them from sinking to the bottom.
 - **Yield:** This makes a large batch — about 5 to 6 dozen muffins.
 - **Cooling:** Let the muffins cool in the pan for 5 minutes before transferring them to a wire rack.
 
@@ -61,4 +61,4 @@ These 30 Day Bran Muffins are a favorite from my childhood and are wonderful wit
 - **Natural Sweetness** — Dates and Craisins add natural sweetness and antioxidants.
 - **Convenient** — Making a month’s worth of batter saves time on busy mornings.
 
-<p style="font-size: 0.7em; color: #888; margin-top: 5px;">Photo by Photo by Alina Karpenko on Unsplash
+<p style="font-size: 0.7em; color: #888; margin-top: 5px;">Photo by Alina Karpenko on Unsplash

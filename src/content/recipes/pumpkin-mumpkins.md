@@ -2,7 +2,7 @@
 title: "Pumpkin Mumpkin Muffins with Oat Topping"
 description: "Wholesome whole-wheat pumpkin muffins with a hearty oat and cinnamon streusel topping."
 pubDate: 2026-12-03T12:00:00
-tags: ["whole wheat", "pumpkin", "breakfast", "muffins"]
+tags: ["whole-wheat", "pumpkin", "breakfast", "muffins"]
 image:
   url: "/PumpkinMuffin.jpg"
   alt: "Golden pumpkin muffins with crumbly streusel topping"
@@ -25,7 +25,7 @@ These Pumpkin Mumpkins are my favorite way to use up canned pumpkin this time of
 
 **For the Muffins:**
 - 2 ½ cups whole-wheat flour
-- 1 cup Sucanat (or brown sugar)
+- 1 cup sucanat (or brown sugar)
 - 1 tbsp pumpkin pie spice
 - 1 tsp baking soda
 - ¼ tsp sea salt
@@ -38,16 +38,16 @@ These Pumpkin Mumpkins are my favorite way to use up canned pumpkin this time of
 - 1 cup rolled oats
 - ½ cup oat bran
 - ½ cup whole-wheat flour
-- ½ cup Sucanat (or brown sugar)
+- ½ cup sucanat (or brown sugar)
 - 2 tsp ground cinnamon
 - ½ cup cold butter, sliced
 
 ## Instructions
 
 1. Preheat your oven to 350°F (175°C). Grease a muffin tin or line it with cupcake papers.
-2. For the topping, place the oats, oat bran, flour, Sucanat, and cinnamon in a food processor. Pulse to mix.
+2. For the topping, place the oats, oat bran, flour, sucanat, and cinnamon in a food processor. Pulse to mix.
 3. Lay the sliced cold butter on top of the mixture. Pulse briefly until the mixture looks chunky, like granola. Set aside.
-4. In a large bowl, whisk together the whole-wheat flour, Sucanat, pumpkin pie spice, baking soda, and salt.
+4. In a large bowl, whisk together the whole-wheat flour, sucanat, pumpkin pie spice, baking soda, and salt.
 5. In a separate bowl, beat the eggs, then mix in the pumpkin puree, olive oil, and buttermilk.
 6. Pour the wet ingredients into the dry ingredients. Stir gently until just combined — don’t overmix.
 7. Spoon the batter into the muffin cups, filling them about ¾ full.
