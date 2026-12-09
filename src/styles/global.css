@@ -21,7 +21,7 @@ body {
 	margin: 0;
 	padding: 0;
 	text-align: left;
-	background: linear-gradient(rbga(210, 175, 130, 0.25), #fff) no-repeat;   
+	background: linear-gradient(rgba(210, 175, 130, 0.25), #fff) no-repeat;   
 	background-size: 100% 600px;
 	word-wrap: break-word;
 	overflow-wrap: break-word;
