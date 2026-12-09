@@ -23,17 +23,17 @@ These 30-Day Bran Muffins are a favorite from my childhood and are wonderful wit
 
 ## Ingredients
 
-- 2 cups boiling water
-- 2 cups 100% bran (round or long)
-- 1 cup butter, softened
-- 2 cups sugar
+- 2 C boiling water
+- 2 C 100% bran (round or long)
+- 1 C butter, softened
+- 2 C sugar
 - 4 large eggs
-- 1 quart buttermilk
-- 5 cups whole-wheat flour, sifted
-- 1 tbsp sea salt
+- 4 C buttermilk
+- 5 C whole-wheat flour, sifted
+- 1 T sea salt
 - 5 tsp baking soda
-- 4 cups bran flakes
-- 1 ½ cups dates, nuts, or craisins (add just before baking)
+- 4 C bran flakes
+- 1 ½ C dates, nuts, or craisins (add just before baking)
 
 ## Instructions
 

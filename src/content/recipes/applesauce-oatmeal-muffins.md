@@ -24,23 +24,23 @@ These hearty muffins are the best of both worlds. They are moist from applesauce
 ## Ingredients
 
 **For the Muffins:**
-- 1 ½ c rolled oats
-- 1 c whole-wheat flour
-- ½ c sucanat (or brown sugar)
-- 1 t baking powder
-- ½ t baking soda
+- 1 ½ C rolled oats
+- 1 C whole-wheat flour
+- ½ C sucanat (or brown sugar)
+- 1 T baking powder
+- ½ T baking soda
 - 1 tsp ground cinnamon
 - ½ tsp sea salt
-- 1 c unsweetened applesauce
-- 1 c buttermilk
-- ¼ c olive oil
+- 1 C unsweetened applesauce
+- 1 C buttermilk
+- ¼ C olive oil
 - 1 egg
-- ½ c raisins or craisins (optional)
+- ½ C raisins or craisins (optional)
 
 **For the Optional Oat Topping:**
-- 2 t rolled oats
-- 1 t sucanat
-- ½ t butter, melted
+- 2 T rolled oats
+- 1 T sucanat
+- ½ T butter, melted
 - ⅛ tsp ground cinnamon
 
 ## Instructions
@@ -67,3 +67,5 @@ These hearty muffins are the best of both worlds. They are moist from applesauce
 - **Heart Health** — Oats are known for their beta-glucan fiber, which supports healthy cholesterol.
 - **Natural Sweetness** — Sucanat and applesauce provide natural sweetness without refined sugars.
 - **Digestion** — Applesauce and cinnamon aid digestion and add warmth to the body.
+
+<p style="font-size: 0.7em; color: #888; margin-top: 5px;">Photo by linda-roisum on Unsplash</p>

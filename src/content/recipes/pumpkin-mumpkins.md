@@ -24,24 +24,24 @@ These Pumpkin Mumpkins are my favorite way to use up canned pumpkin this time of
 ## Ingredients
 
 **For the Muffins:**
-- 2 ½ c whole-wheat flour
-- 1 cup sucanat (or brown sugar)
-- 1 tbsp pumpkin pie spice
+- 2 ½ C whole-wheat flour
+- 1 C sucanat (or brown sugar)
+- 1 T pumpkin pie spice
 - 1 tsp baking soda
 - 1 tsp baking powder
 - ¼ tsp sea salt
-- 1 c pumpkin puree (canned)
-- ¼ c olive oil
+- 1 C pumpkin puree (canned)
+- ¼ C olive oil
 - 2 large eggs
-- ⅔ c buttermilk
+- ⅔ C buttermilk
 
 **For the Cinnamon Streusel Topping:**
-- 1 cup rolled oats
-- ½ cup oat bran
-- ½ cup whole-wheat flour
-- ½ cup sucanat (or brown sugar)
+- 1 C rolled oats
+- ½ C oat bran
+- ½ C whole-wheat flour
+- ½ C sucanat (or brown sugar)
 - 2 tsp ground cinnamon
-- ½ cup cold butter, sliced
+- ½ C cold butter, sliced
 
 ## Instructions
 

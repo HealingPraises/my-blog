@@ -24,22 +24,22 @@ These Cinnamon Streusel Muffins are a delightful, light breakfast treat with a c
 ## Ingredients
 
 **For the Muffins:**
-- 1 ¾ cups whole-wheat pastry flour
-- ¾ cup sucanat (or brown sugar)
-- 1 tsp baking powder 
+- 1 ¾ C whole-wheat pastry flour
+- ¾ C sucanat (or brown sugar)
+- 1 tsp baking powder
 - ½ tsp ground cinnamon
 - 2 large egg whites
-- ⅔ cup buttermilk
-- ¼ cup safflower oil
+- ⅔ C buttermilk
+- ¼ C safflower oil
 - 1 tsp vanilla extract
 
 **For the Cinnamon Streusel Topping:**
-- 1 cup rolled oats
-- ½ cup oat bran
-- ½ cup whole-wheat flour
-- ½ cup sucanat (or brown sugar)
+- 1 C rolled oats
+- ½ C oat bran
+- ½ C whole-wheat flour
+- ½ C sucanat (or brown sugar)
 - 2 tsp ground cinnamon
-- ½ cup cold butter, sliced
+- ½ C cold butter, sliced
 
 ## Instructions
 

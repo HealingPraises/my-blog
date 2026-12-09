@@ -13,45 +13,50 @@ image:
     <img src="/RosemaryLemon.png" alt="Glass of green morning elixir with lemon" style="max-width: 150px; height: auto; border-radius: 12px;" />
   </div>
   <blockquote style="margin: 0; padding: 0 0 0 20px; border-left: 4px solid #613920; font-style: italic; color: #613920;">
-    "A gentle tongue is a tree of life: but perverseness therein is a breach in the spirit." — Proverbs 15:4 (KJV)
+    "I praise you because I am fearfully and wonderfully made; your works are wonderful, I know that full well." — Psalm 139:14 (KJV)
   </blockquote>
 </div>
 
-A refreshing morning drink packed with magnesium, calcium, and lemon. Boosts digestion, supports immunity, and energizes your day.
+This Golden Lemon Immunity Elixir is a potent, anti-inflammatory drink packed with nutrients. It combines the cleansing power of lemon with turmeric, essential minerals, and healing herbs to support your body's natural defenses.
 
 *by Healing Praises*
 
 ## Ingredients
 
+**Wet Ingredients:**
+- 12 oz water
+- 1 lemon, including peel
+- 1 T apple cider vinegar
+- 1 T coconut oil
+- 1 tsp honey
+
+**Dry Ingredients:**
+- 1 T sunflower lecithin
 - ½ tsp potassium bicarbonate
 - ½ tsp magnesium citrate
 - ½ tsp calcium citrate
 - ½ tsp cream of tartar
 - ½ tsp triphala powder
 - ½ tsp turmeric powder
-- Dash of black pepper
-- Dash of sea salt
-- 1 tbsp sunflower lecithin
-- 1 lemon, including peel
-- 1 tbsp apple cider vinegar
-- 1 tsp honey
 - 1/16 tsp cayenne pepper
-- 1 tbsp coconut oil
-- 12 oz water
+- Dash of sea salt
+- Dash of black pepper
 
 ## Instructions
 
-1. Cut the lemon (peel included) into small pieces.
-2. Add all ingredients to a blender.
-3. Blend on high for 30–60 seconds until smooth.
-4. Pour into a glass and enjoy immediately.
+1. Scrub the lemon very well under warm water to remove any wax.
+2. Cut the lemon into small pieces (you can leave the peel on, but remove the seeds if there are many).
+3. Add all ingredients to a blender.
+4. Blend on high for 30–60 seconds until smooth and frothy.
+5. Pour into a glass and enjoy immediately.
 
 ## Notes
 
-- Best taken on an empty stomach in the morning.
-- The cayenne and lemon will give you a warm sensation — that's normal.
-- Store any leftover in the fridge for up to 24 hours. Shake before drinking (ingredients separate naturally).
-- Adjust the cayenne to your tolerance. Start with less if you're new to it.
+- **Best taken on an empty stomach** in the morning for maximum absorption.
+- **The cayenne and lemon** will give you a warm sensation — that's normal.
+- **Storage:** Store any leftover in the fridge for up to 24 hours. Shake well before drinking as ingredients separate naturally.
+- **Adjust the cayenne** to your tolerance. Start with less if you're new to it.
+- **Triphala:** If you are new to Triphala, start with ¼ tsp and work your way up to ½ tsp.
 
 ## Benefits
 
