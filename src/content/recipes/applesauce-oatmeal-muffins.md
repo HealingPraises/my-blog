@@ -1,7 +1,7 @@
 ---
 title: "Ultimate Applesauce Oatmeal Muffins"
 description: "Moist, wholesome whole-wheat muffins with applesauce, oats, and the option for raisins or craisins."
-pubDate: 2026-12-08T12:00:00
+pubDate: 2026-12-04T12:00:00
 tags: ["breakfast", "muffins", "whole-wheat"]
 image:
   url: "/OatmealMuffins.jpg"

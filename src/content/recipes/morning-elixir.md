@@ -1,7 +1,7 @@
 ---
 title: "Morning Elixir"
 description: "A magnesium-rich morning drink with lemon, turmeric, and honey to support digestion, immunity, and energy."
-pubDate: 2026-12-02T12:00:00
+pubDate: 2027-12-02T12:00:00
 tags: ["drink", "detox", "immunity"]   
 image:
   url: "/RosemaryLemon.png"

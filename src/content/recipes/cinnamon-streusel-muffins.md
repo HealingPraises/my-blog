@@ -1,7 +1,7 @@
 ---
 title: "Cinnamon Streusel Muffins with Oat Topping"
 description: "Light, wholesome whole-wheat muffins topped with a crunchy oat and cinnamon streusel."
-pubDate: 2026-12-06T12:00:00
+pubDate: 2026-12-05T12:00:00
 tags: ["breakfast", "whole-wheat", "muffins"]
 image:
   url: "/CinnamonStreusel.jpg"

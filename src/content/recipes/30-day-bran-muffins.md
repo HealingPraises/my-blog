@@ -1,7 +1,7 @@
 ---
 title: "30-Day Bran Muffins"
 description: "Classic, moist bran muffins with a month-long batter that makes baking easy and convenient."
-pubDate: 2026-12-07T12:00:00
+pubDate: 2026-12-02T12:00:00
 tags: ["breakfast", "muffins", "whole-wheat"]
 image:
   url: "/Muffin.jpg"
