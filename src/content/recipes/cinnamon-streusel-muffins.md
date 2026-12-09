@@ -26,7 +26,7 @@ These Cinnamon Streusel Muffins are a delightful, light breakfast treat with a c
 **For the Muffins:**
 - 1 ¾ cups whole-wheat pastry flour
 - ¾ cup sucanat (or brown sugar)
-- 1 tbsp baking powder
+- 1 tsp baking powder 
 - ½ tsp ground cinnamon
 - 2 large egg whites
 - ⅔ cup buttermilk
@@ -56,10 +56,13 @@ These Cinnamon Streusel Muffins are a delightful, light breakfast treat with a c
 
 ## Notes
 
-- **Buttermilk substitute**: Add 1 tsp vinegar or lemon juice to ⅔ cup of regular milk and let it sit for 5 minutes.
-- **Pastry flour**: This creates a lighter, tenderer crumb than regular whole-wheat flour. If you don't have it, regular whole-wheat flour works too.
-- **Make-ahead topping**: This streusel makes a great batch. Save any leftovers in a freezer bag and freeze it for future muffins.
-- **Sucanat**: This is a minimally refined sugar that keeps more molasses flavor than regular brown sugar.
+## Notes
+
+- **Beat the Egg Whites:** Beat the egg whites until they form stiff peaks (stand up straight) before folding them in. This traps air and makes the muffins much lighter.
+- **Sucanat Tip:** This is a minimally refined sugar that keeps more molasses flavor than regular brown sugar. Soak the sucanat in the buttermilk for a few minutes before mixing. This helps it dissolve completely for a smoother batter.
+- **Buttermilk Substitute:** Add 1 tsp vinegar or lemon juice to ⅔ cup of regular milk and let it sit for 5 minutes.
+- **Pastry flour**: This creates a lighter, tenderer texture than regular whole-wheat flour. If you don't have it, regular whole-wheat flour works too.
+- **Make-ahead topping:** This streusel makes a great batch. Save any leftovers in a freezer bag and freeze it for future muffins.- **Buttermilk substitute**: Add 1 tsp vinegar or lemon juice to ⅔ cup of regular milk and let it sit for 5 minutes.
 
 ## Benefits
 

@@ -24,15 +24,16 @@ These Pumpkin Mumpkins are my favorite way to use up canned pumpkin this time of
 ## Ingredients
 
 **For the Muffins:**
-- 2 ½ cups whole-wheat flour
+- 2 ½ c whole-wheat flour
 - 1 cup sucanat (or brown sugar)
 - 1 tbsp pumpkin pie spice
 - 1 tsp baking soda
+- 1 tsp baking powder
 - ¼ tsp sea salt
-- 1 cup pumpkin puree (canned)
-- ¼ cup olive oil
+- 1 c pumpkin puree (canned)
+- ¼ c olive oil
 - 2 large eggs
-- ⅔ cup buttermilk
+- ⅔ c buttermilk
 
 **For the Cinnamon Streusel Topping:**
 - 1 cup rolled oats
@@ -57,11 +58,12 @@ These Pumpkin Mumpkins are my favorite way to use up canned pumpkin this time of
 
 ## Notes
 
-- **Buttermilk substitute**: Add 1 tsp vinegar or lemon juice to ⅔ cup of regular milk and let it sit for 5 minutes.
+- **Beat the Eggs:** Beat the eggs well before adding them to the wet ingredients. This traps air and makes the muffins lighter.
+- **Sucanat Tip:** This is a minimally refined sugar that keeps more molasses flavor than regular brown sugar. Soak the sucanat in the buttermilk for a few minutes before mixing. This helps it dissolve completely for a smoother batter.
+- **Don’t Overmix:** Stir until you no longer see dry flour. Overmixing makes the muffins tough and dense.
+- **Buttermilk Substitute:** Add 1 tsp vinegar or lemon juice to ⅔ cup of regular milk and let it sit for 5 minutes.
+- **Storage:** Store leftover muffins in an airtight container at room temperature for up to 3 days, or freeze them for longer storage.
 - **Make-ahead topping**: This streusel makes a great batch. Save any leftovers in a freezer bag and freeze it for future muffins.
-- **Sucanat**: This is a minimally refined sugar that keeps more molasses flavor than regular brown sugar. You can use brown sugar instead if needed.
-- **Don’t overmix**: Stir until you no longer see dry flour. Overmixing makes the muffins tough.
-- **Storage**: Store leftover muffins in an airtight container at room temperature for up to 3 days, or freeze them for longer storage.
 
 ## Benefits
 
