@@ -1,8 +1,7 @@
 ---
 title: "Master Whole-Wheat Muffin Base"
 description: "A versatile whole-wheat muffin base recipe for blueberry, raspberry, and more."
-pubDate: 2027-01-01T12:00:00
-draft: true
+pubDate: 2026-12-09T12:00:00
 tags: ["breakfast", "muffins", "whole-wheat"]
 image:
   url: "/MasterMuffin.jpg"

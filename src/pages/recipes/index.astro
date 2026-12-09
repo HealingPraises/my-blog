@@ -6,9 +6,11 @@ import FormattedDate from '../../components/FormattedDate.astro';
 import Header from '../../components/Header.astro';
 import { SITE_DESCRIPTION, SITE_TITLE } from '../../consts';
 
-const recipes = (await getCollection('recipes')).sort(
-  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
-);
+const recipes = (await getCollection('recipes'))
+  .filter((recipe) => new Date(recipe.data.pubDate) <= new Date())
+  .sort(
+    (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
+  );
 const allTags = [...new Set(recipes.flatMap((r) => r.data.tags || []))].sort();   
 ---
 
