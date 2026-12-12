@@ -82,4 +82,3 @@ These whole-wheat cinnamon rolls are warm, soft, and perfect for a peaceful morn
 - **Comforting —** Warm cinnamon and soft dough are great for a calm, peaceful start to your day.
 
 <p style="font-size: 0.8em; color: #999999; margin-top: 20px; text-align: left;">Photo by Eve Maier on Unsplash</p>
-
