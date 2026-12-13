@@ -4,12 +4,12 @@ description: "A moist, golden cornbread recipe made with whole-wheat flour and o
 pubDate: 2026-12-13T12:00:00
 tags: ["side dish", "bread", "whole-wheat"]
 image:
-  url: "/CornBread.jpg"
+  url: "/Cornbread.jpg"
   alt: "Golden cornbread in a cast iron skillet"
 ---
 
 <div style="display: inline-block; vertical-align: top;">
-  <img src="/CornBread.jpg" alt="Golden cornbread in a cast iron skillet" style="max-width: 150px; height: auto; border-radius: 12px;" />
+  <img src="/Cornbread.jpg" alt="Golden cornbread in a cast iron skillet" style="max-width: 150px; height: auto; border-radius: 12px;" />
 </div>
 
 <div style="display: inline-block; vertical-align: top; margin-left: 20px; max-width: 700px;">
