@@ -98,5 +98,3 @@ You are not alone. Your child is not alone. And the God who formed them in the w
 *by Healing Praises*
 
 <p style="font-size: 0.8em; color: #999999; margin-top: 10px; text-align: left;">Photo by Jimmy Conover on Unsplash</p>
-
-Did this work?
