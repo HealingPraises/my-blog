@@ -2,7 +2,7 @@
 title: "Easy Cornbread"
 description: "A moist, golden cornbread recipe made with whole-wheat flour and olive oil. Perfect for Sunday dinner or a comforting side dish."
 pubDate: 2026-12-13T12:00:00
-tags: ["side dish", "bread", "whole-wheat"]
+tags: ["side dish", "bread", "whole-wheat", "dinner"]
 image:
   url: "/Cornbread.jpg"
   alt: "Golden cornbread in a cast iron skillet"

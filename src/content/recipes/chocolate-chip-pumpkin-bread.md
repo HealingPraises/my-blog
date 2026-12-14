@@ -2,7 +2,7 @@
 title: "Chocolate Chip Pumpkin Bread"
 description: "A healthier whole-wheat pumpkin bread made with applesauce, sucanat, and dark chocolate chips."
 pubDate: 2026-12-11T12:00:00
-tags: ["pumpkin", "bread"]
+tags: ["bread"]
 image:
   url: "/ChocolateChipPumpkinBread.jpg"
   alt: "Freshly baked chocolate chip pumpkin bread"

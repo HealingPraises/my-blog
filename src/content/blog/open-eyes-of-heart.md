@@ -2,7 +2,7 @@
 title: '"Open the Eyes of My Heart" —  A Guided Christian Meditation'
 description: "A guided Christian meditation based on Ephesians 1 to open the eyes of your heart and find hope in God's calling."
 pubDate: 2026-12-04T12:00:00
-tags: ["meditation", "prayer", "spiritual living", "healing"]
+tags: ["meditation", "prayer", "spiritual living", "sound healing", "warrior notes"]
 image:
   url: "/ReceivingLight.jpg"
   alt: "Person raising hand receiving soft light"
