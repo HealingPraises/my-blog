@@ -2,7 +2,7 @@
 title: "Whole-Wheat Cinnamon Rolls"
 description: "Warm, whole-wheat cinnamon rolls with a choice of Caramel Glaze or Buttercream Frosting."
 pubDate: 2026-12-12T12:00:00
-tags: ["breakfast", "whole-wheat"]
+tags: ["breakfast", "whole-wheat", "yeast dough"]
 image:
   url: "/CinnamonRolls.jpg"
   alt: "Freshly baked whole-wheat cinnamon rolls"

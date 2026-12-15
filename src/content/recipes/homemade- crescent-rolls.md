@@ -2,7 +2,7 @@
 title: "Homemade Crescent Rolls"
 description: "Soft, buttery homemade crescent rolls that taste better than any store-bought pack — perfect for turkey crescent rolls."
 pubDate: 2026-12-15T12:00:00
-tags: ["bread", "yeast dough"]
+tags: ["bread", "yeast dough", "dinner"]
 image:
   url: "/CrescentRolls.jpg"
   alt: "Golden homemade crescent rolls on a baking sheet"

@@ -2,7 +2,7 @@
 title: "Lemon Bread"
 description: "A moist lemon bread with a bright lemon glaze. Made with whole-wheat flour and olive oil for a lighter twist on a classic."
 pubDate: 2026-12-14T12:00:00
-tags: ["bread", "lemon", "whole-wheat"]
+tags: ["bread", "whole-wheat"]
 image:
   url: "/LemonBread.jpg"
   alt: "Freshly baked lemon bread drizzled with glaze"
