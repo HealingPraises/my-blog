@@ -2,7 +2,7 @@
 title: "Whole-Wheat Bread"
 description: "A hearty, homemade whole-wheat bread recipe made in a Bosch mixer, perfect for wholesome family meals."
 pubDate: 2026-12-10T12:00:00
-tags: ["bread", "whole-wheat", "dinner"]
+tags: ["bread", "whole-wheat", "dinner", "yeast dough"]
 image:
   url: "/WholeWheatBread.jpg"
   alt: "Freshly baked whole-wheat bread loaf"
