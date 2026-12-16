@@ -29,4 +29,8 @@ To sustain this walk, we must feed our spirits daily through prayer, Bible study
 
 Living in alignment with God’s will brings tangible blessings that extend beyond the spiritual realm. When we walk in wisdom and obedience, we open the door to the "days multiplied"—a life filled with productivity, longevity, and peace for our households. This isn’t just about spiritual correctness; it’s about experiencing the healing, deliverance, and prosperity that come from trusting God’s plan. By feeding our spirits daily and maintaining our faith, we create a foundation where our bodies, minds, and spirits can thrive together.
 
+<p style="text-align: center; margin: 16px 0;">
+  👉 Read more in my new book: <a href="https://books.brightlearn.ai/Days-of-Heaven-on-Earth-Walking-in-the-448c07ad8-en/index.html" target="_blank" rel="noopener noreferrer" style="color: #613920; font-weight: bold;">Days of Heaven on Earth: Walking in the Perfect Will of God</a>
+</p>
+
 *by Healing Praises*
