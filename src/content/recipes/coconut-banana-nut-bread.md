@@ -1,7 +1,7 @@
 ---
 title: "Coconut Banana Nut Bread"
 description: "Moist, wholesome whole-wheat banana bread with coconut oil and shredded coconut."
-pubDate: 2026-12-23T12:00:00
+pubDate: 2026-12-08T12:00:00
 tags: ["bread", "whole-wheat"]
 image:
   url: "/CoconutBananaBread.jpg"

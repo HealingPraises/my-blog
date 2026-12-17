@@ -1,7 +1,7 @@
 ---
 title: "Welcome to Earth: A Meditation for Mother and Baby"
 description: "A gentle guided meditation for mothers to welcome their baby with love, gratitude, and faith-based blessings."
-pubDate: 2026-12-10T12:00:00
+pubDate: 2027-12-23T12:00:00
 tags: ["meditation", "motherhood", "sound healing", "prayer"]
 image:
   url: "/MotherandBaby.jpg"
