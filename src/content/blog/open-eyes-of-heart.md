@@ -80,6 +80,10 @@ You can use this in a few different ways:
 
 I hope this meditation brings you peace and clarity. If it blesses you, I’d love to hear how God spoke to you through it. 
 
+<p style="text-align: center; margin: 16px 0;">
+  👉 Read more in my new book: <a href="https://books.brightlearn.ai/Days-of-Heaven-on-Earth-Walking-in-the-448c07ad8-en/index.html" target="_blank" rel="noopener noreferrer" style="color: #613920; font-weight: bold;">Days of Heaven on Earth: Walking in the Perfect Will of God</a>
+</p>
+
 <div style="max-width: 950px; margin: 2em auto; padding: 0 1em;">
   <hr style="border: 0; border-top: 1px solid #d4c4a8; margin: 20px 0;">
   <h3 style="color: #613920; font-size: 1.2em; text-align: left; margin: 16px 0;">More of "Days of Heaven on Earth"</h3>

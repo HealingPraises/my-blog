@@ -78,6 +78,8 @@ I'll be taking more classes from Warrior Notes and sharing what I learn.
   👉 Read more in my new book: <a href="https://books.brightlearn.ai/Days-of-Heaven-on-Earth-Walking-in-the-448c07ad8-en/index.html" target="_blank" rel="noopener noreferrer" style="color: #613920; font-weight: bold;">Days of Heaven on Earth: Walking in the Perfect Will of God</a>
 </p>
 
+<hr />
+
 <h3 style="color: #613920; font-size: 1.2em; text-align: left; margin: 16px 0;">More of "Days of Heaven on Earth"</h3>
 
 <ul style="list-style-type: none; padding: 0; margin: 0; color: #613920;">
