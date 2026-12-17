@@ -47,6 +47,7 @@ There is something truly special about baking your own bread. This whole-wheat r
 
 ## Notes
 
+- **Options:** Instead of forming all the bread into loaves, save out some dough to flatten and deep fry for Navajo Tacos or for Hot Scones served with butter and honey or jam.
 - **Yeast Care:** Keep your yeast in the freezer for longevity. Let it come to room temperature on the counter while you prepare the other ingredients.
 - **Mixing Dry Ingredients:** For the best results, mix your salt, dough enhancer, and gluten into the top portion of your freshly ground flour before adding it to the mixer.
 - **Measuring Sticky Honey:** If you use a scoopable honey container, put your oil in the measuring cup first. Dip your spoon into the oil, then use that oiled spoon to scoop the honey—it will slide right off!
