@@ -38,7 +38,7 @@ This is the best of both worlds. It has the moistness of ripe bananas and coconu
 
 ## Instructions
 
-1. Preheat your oven to 350 °F (175°C). Grease a 9x5” loaf pan.
+1. Preheat your oven to 350 °F (175°C). Grease a 4.5x12” loaf pan.
 2. In a large bowl, cream together the coconut oil and sucanat until smooth.
 3. Beat in the eggs one at a time, then mix in the mashed bananas and vanilla.
 4. In a separate bowl, whisk together the whole-wheat flour, baking soda, baking powder, and salt.
