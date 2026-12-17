@@ -68,8 +68,9 @@ a {
 	color: var(--accent);
 }
 a:hover {
-	color: var(--accent);
+  color: #3A1F0D !important;
 }
+
 p {
 	margin-bottom: 1em;
 }
@@ -140,19 +141,20 @@ hr {
 	white-space: nowrap;
 }
 
-/* Final Tag Fix */
-a.tag-link {
-  border: 1px solid #7A4A2E !important;
-  background-color: transparent !important;
-  color: #7A4A2E !important;
-  text-decoration: none !important;
-  padding: 0.25em 0.5em !important;
-  border-radius: 4px !important;
-  transition: all 0.2s ease !important;
+/* Tag Buttons - Fixed for BlogPost Layout */
+.tag-btn {
+  display: inline-block;
+  background-color: #F5EDE3;
+  color: #7A4A2E;
+  padding: 0.25em 0.6em;
+  border-radius: 4px;
+  font-size: 0.85em;
+  margin-right: 0.4em;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-a.tag-link:hover {
-  background-color: #7A4A2E !important;
-  color: #FDFBF9 !important;
-  border-color: #7A4A2E !important;
+.tag-btn:hover {
+  background-color: #7A4A2E;
+  color: #FDFBF9;
 }
