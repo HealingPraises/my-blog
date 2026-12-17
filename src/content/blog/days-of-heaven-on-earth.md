@@ -82,6 +82,7 @@ I'll be taking more classes from Warrior Notes and sharing what I learn.
 
 <ul style="list-style-type: none; padding: 0; margin: 0; color: #613920;">
     <li style="margin-bottom: 8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/days-of-heaven-on-earth-hymn/" style="color: #613920; font-weight: normal; text-decoration: underline;">"Days of Heaven on Earth" — Original Hymn</a></li>
+    <li style="margin-bottom: 8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/open-eyes-of-heart/" style="color: #613920; font-weight: normal; text-decoration: underline;">"Open the Eyes of My Heart" — A Guided Christian Meditation</a></li>
   <li style="margin-bottom: 8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/walking-in-heaven-on-earth/" style="color: #613920; font-weight: normal; text-decoration: underline;">Walking in the Secret Place: Reflections on Warrior Notes Class</a></li>
 </ul>
 

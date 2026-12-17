@@ -174,6 +174,7 @@ If this hymn blesses you, I’d love to hear how God speaks to you through it.
 
 <ul style="list-style-type: none; padding: 0; margin: 0; color: #613920;">
   <li style="margin-bottom: 8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/days-of-heaven-on-earth/" style="color: #613920; font-weight: normal; text-decoration: underline;">"Days of Heaven on Earth" — Warrior Notes Class</a></li>
+  <li style="margin-bottom: 8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/open-eyes-of-heart/" style="color: #613920; font-weight: normal; text-decoration: underline;">"Open the Eyes of My Heart" — A Guided Christian Meditation</a></li>
    <li style="margin-bottom: 8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/walking-in-heaven-on-earth/" style="color: #613920; font-weight: normal; text-decoration: underline;">Walking in the Secret Place: Reflections on Warrior Notes Class</a></li>
 </ul>
 

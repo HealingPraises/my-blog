@@ -80,6 +80,16 @@ You can use this in a few different ways:
 
 I hope this meditation brings you peace and clarity. If it blesses you, I’d love to hear how God spoke to you through it. 
 
+<div style="max-width: 950px; margin: 2em auto; padding: 0 1em;">
+  <hr style="border: 0; border-top: 1px solid #d4c4a8; margin: 20px 0;">
+  <h3 style="color: #613920; font-size: 1.2em; text-align: left; margin: 16px 0;">More of "Days of Heaven on Earth"</h3>
+  <ul style="list-style-type: none; padding: 0; margin: 0; color: #613920;">
+    <li style="margin-bottom: 8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/days-of-heaven-on-earth/" style="color: #613920; font-weight: normal; text-decoration: underline;">"Days of Heaven on Earth" — Warrior Notes Class</a></li>
+    <li style="margin-bottom: 8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/days-of-heaven-on-earth-hymn/" style="color: #613920; font-weight: normal; text-decoration: underline;">"Days of Heaven on Earth" — Original Hymn</a></li>
+    <li style="margin-bottom: 8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/walking-in-heaven-on-earth/" style="color: #613920; font-weight: normal; text-decoration: underline;">Walking in the Secret Place: Reflections on Warrior Notes Class</a></li>
+      </ul>
+</div>
+
 *by Healing Praises*
 
 <p style="font-size: 0.7em; color: #888; margin-top: 5px;">Photo by Dev Benjamin on Unsplash</p>
