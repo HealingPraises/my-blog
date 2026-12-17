@@ -33,4 +33,14 @@ Living in alignment with God’s will brings tangible blessings that extend beyo
   👉 Read more in my new book: <a href="https://books.brightlearn.ai/Days-of-Heaven-on-Earth-Walking-in-the-448c07ad8-en/index.html" target="_blank" rel="noopener noreferrer" style="color: #613920; font-weight: bold;">Days of Heaven on Earth: Walking in the Perfect Will of God</a>
 </p>
 
+<div style="max-width: 950px; margin: 2em auto; padding: 0 1em;">
+  <hr style="border: 0; border-top: 1px solid #d4c4a8; margin: 20px 0;">
+  <h3 style="color: #613920; font-size: 1.2em; text-align: center; margin: 16px 0;">More of "Days of Heaven on Earth"</h3>
+  <ul style="list-style-type: none; padding: 0; margin: 0; color: #613920;">
+    <li style="margin-bottom: 8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/days-of-heaven-on-earth/" style="color: #613920; font-weight: normal; text-decoration: underline;">"Days of Heaven on Earth" — Warrior Notes Class</a></li>
+    <li style="margin-bottom: 8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/days-of-heaven-on-earth-hymn/" style="color: #613920; font-weight: normal; text-decoration: underline;">"Days of Heaven on Earth" — Original Hymn</a></li>
+    <li style="margin-bottom: 8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/walking-in-heaven-on-earth/" style="color: #613920; font-weight: normal; text-decoration: underline;">Walking in the Secret Place: Reflections on Warrior Notes</a></li>
+  </ul>
+</div>
+
 *by Healing Praises*

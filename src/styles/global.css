@@ -139,3 +139,20 @@ hr {
 	/* added line to stop words getting smushed together (as they go onto separate lines and some screen readers do not understand line feeds as a space */
 	white-space: nowrap;
 }
+
+/* Final Tag Fix */
+a.tag-link {
+  border: 1px solid #7A4A2E !important;
+  background-color: transparent !important;
+  color: #7A4A2E !important;
+  text-decoration: none !important;
+  padding: 0.25em 0.5em !important;
+  border-radius: 4px !important;
+  transition: all 0.2s ease !important;
+}
+
+a.tag-link:hover {
+  background-color: #7A4A2E !important;
+  color: #FDFBF9 !important;
+  border-color: #7A4A2E !important;
+}
