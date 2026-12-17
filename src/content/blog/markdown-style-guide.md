@@ -2,6 +2,7 @@
 title: "Markdown Style Guide"
 description: "A quick reference for the Markdown syntax I use to write blog posts on this site."
 pubDate: 2026-12-01T12:00:00
+author: "Healing Praises"
 tags: ["tutorial"]   
 image:
   url: "/MarkdownLogo.svg"
@@ -206,5 +207,3 @@ For most posts, I only need:
 - A blank line between paragraphs (that's it — no extra tags needed)
 
 Everything else is for specific situations. When in doubt, keep it simple.  
-
-*by Healing Praises*

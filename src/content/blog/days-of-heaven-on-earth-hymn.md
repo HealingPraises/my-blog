@@ -2,6 +2,7 @@
 title: '"Days of Heaven on Earth" — Original Hymn'
 description: "My new tongue drum hymn 'Days of Heaven on Earth' based on my Warrior Notes class, using sound and Scripture for peace and renewal."
 pubDate: 2026-12-03T12:00:00
+author: "Healing Praises"
 tags: ["sound healing", "hymn", "warrior notes", "tongue drum", "prayer"]
 image:
   url: "/DaysofHeaven.png"
@@ -10,7 +11,7 @@ image:
 
 <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 20px;">
   <div style="text-align: center;">
-    <img src="/DaysofHeaven.png" alt="Heaven shining down on person" style="max-width: 300px; height: auto; display: block; margin: 0 auto; border-radius: 12px;" />
+    <img src="/DaysofHeaven.png" alt="Heaven shining down on person" style="max-width: 150px; height: auto; display: block; margin: 0 auto; border-radius: 12px;" />
   </div>
   <blockquote style="margin: 0; padding: 0 0 0 20px; border-left: 4px solid #613920; font-style: italic; color: #613920;">
     “Delight thyself also in the LORD; and he shall give thee the desires of thine heart. ⁠Commit thy way unto the LORD; trust also in him; and he shall bring it to pass." - Psalm 37:3-5 ⁠(KJV)
@@ -164,19 +165,16 @@ You can use this during your morning devotional time, before prayer, or whenever
 
 If this hymn blesses you, I’d love to hear how God speaks to you through it.
 
-<p style="text-align: center; margin: 16px 0;">
-  👉 Read more in my new book: <a href="https://books.brightlearn.ai/Days-of-Heaven-on-Earth-Walking-in-the-448c07ad8-en/index.html" target="_blank" rel="noopener noreferrer" style="color: #613920; font-weight: bold;">Days of Heaven on Earth: Walking in the Perfect Will of God</a>
-</p>
-
-<hr />
-
-<h3 style="color: #613920; font-size: 1.2em; text-align: left; margin: 16px 0;">More of "Days of Heaven on Earth"</h3>
-
-<ul style="list-style-type: none; padding: 0; margin: 0; color: #613920;">
-  <li style="margin-bottom: 8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/days-of-heaven-on-earth/" style="color: #613920; font-weight: normal; text-decoration: underline;">"Days of Heaven on Earth" — Warrior Notes Class</a></li>
-  <li style="margin-bottom: 8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/open-eyes-of-heart/" style="color: #613920; font-weight: normal; text-decoration: underline;">"Open the Eyes of My Heart" — A Guided Christian Meditation</a></li>
-   <li style="margin-bottom: 8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/walking-in-heaven-on-earth/" style="color: #613920; font-weight: normal; text-decoration: underline;">Walking in the Secret Place: Reflections on Warrior Notes Class</a></li>
-</ul>
-
-*by Healing Praises*
- 
+<div style="max-width: 950px; margin: 2em auto; padding: 1 1em;">
+  <hr style="border: none; border-top: 1px solid #613920; margin: 1em 0;">
+  <h3 style="color: #613920; font-size: 1.2em; text-align: left; margin: 16px 0;">More of "Days of Heaven on Earth"</h3>
+  <ul style="list-style-type: none; padding: 0; margin: 0; color: #613920;">
+    <li style="margin-bottom: 8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/days-of-heaven-on-earth/" style="color: #613920; font-weight: normal; text-decoration: underline;">"Days of Heaven on Earth" — Warrior Notes Class</a></li>
+    <li style="margin-bottom: 8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/open-eyes-of-heart/" style="color: #613920; font-weight: normal; text-decoration: underline;">"Open the Eyes of My Heart" — A Guided Christian Meditation</a></li>
+    <li style="margin-bottom: 8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/walking-in-heaven-on-earth/" style="color: #613920; font-weight: normal; text-decoration: underline;">Walking in the Secret Place: Reflections on Warrior Notes Class</a></li>
+  </ul>
+  <hr style="border: none; border-top: 1px solid #613920; margin: 1em 0;">
+  <p style="text-align: left; margin: 16px 0;">
+    👉 Read more in my new book: <a href="https://books.brightlearn.ai/Days-of-Heaven-on-Earth-Walking-in-the-448c07ad8-en/index.html" target="_blank" rel="noopener noreferrer" style="color: #613920; font-weight: normal;">Days of Heaven on Earth: Walking in the Perfect Will of God</a>
+  </p>
+</div>

@@ -2,6 +2,7 @@
 title: '"Days of Heaven on Earth" — Warrior Notes Class'
 description: "Notes and reflections from the Warrior Notes School of Ministry class on living in divine alignment here on earth."
 pubDate: 2026-12-02T12:00:00
+author: "Healing Praises"
 tags: ["prayer", "spiritual living", "warrior notes"]   
 image:
   url: "/WarriorNotes.png"
@@ -10,7 +11,7 @@ image:
 
 <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 20px;">
   <div style="text-align: center;">
-    <img src="/DaysofHeaven.png" alt="Heaven shining down on person" style="max-width: 300px; height: auto; display: block; margin: 0 auto; border-radius: 12px;" />
+    <img src="/DaysofHeaven.png" alt="Heaven shining down on person" style="max-width: 150px; height: auto; display: block; margin: 0 auto; border-radius: 12px;" />
   </div>
   <blockquote style="margin: 0; padding: 0 0 0 20px; border-left: 4px solid #613920; font-style: italic; color: #613920;">
     “All things are lawful for me, but all things are not expedient: all things are lawful for me, but all things edify not.” — 1 Corinthians 10:23 (KJV)
@@ -74,18 +75,16 @@ That's what this channel is about. Sound, Scripture, and the active pursuit of a
 
 I'll be taking more classes from Warrior Notes and sharing what I learn. 
 
-<p style="text-align: center; margin: 16px 0;">
-  👉 Read more in my new book: <a href="https://books.brightlearn.ai/Days-of-Heaven-on-Earth-Walking-in-the-448c07ad8-en/index.html" target="_blank" rel="noopener noreferrer" style="color: #613920; font-weight: bold;">Days of Heaven on Earth: Walking in the Perfect Will of God</a>
-</p>
-
-<hr />
-
-<h3 style="color: #613920; font-size: 1.2em; text-align: left; margin: 16px 0;">More of "Days of Heaven on Earth"</h3>
-
-<ul style="list-style-type: none; padding: 0; margin: 0; color: #613920;">
+<div style="max-width: 950px; margin: 2em auto; padding: 1 1em;">
+  <hr style="border: none; border-top: 1px solid #613920; margin: 1em 0;">
+  <h3 style="color: #613920; font-size: 1.2em; text-align: left; margin: 16px 0;">More of "Days of Heaven on Earth"</h3>
+  <ul style="list-style-type: none; padding: 0; margin: 0; color: #613920;">
     <li style="margin-bottom: 8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/days-of-heaven-on-earth-hymn/" style="color: #613920; font-weight: normal; text-decoration: underline;">"Days of Heaven on Earth" — Original Hymn</a></li>
     <li style="margin-bottom: 8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/open-eyes-of-heart/" style="color: #613920; font-weight: normal; text-decoration: underline;">"Open the Eyes of My Heart" — A Guided Christian Meditation</a></li>
-  <li style="margin-bottom: 8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/walking-in-heaven-on-earth/" style="color: #613920; font-weight: normal; text-decoration: underline;">Walking in the Secret Place: Reflections on Warrior Notes Class</a></li>
-</ul>
-
-*by Healing Praises*
+    <li style="margin-bottom: 8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/walking-in-heaven-on-earth/" style="color: #613920; font-weight: normal; text-decoration: underline;">Walking in the Secret Place: Reflections on Warrior Notes Class</a></li>
+  </ul>
+  <hr style="border: none; border-top: 1px solid #613920; margin: 1em 0;">
+  <p style="text-align: left; margin: 16px 0;">
+    👉 Read more in my new book: <a href="https://books.brightlearn.ai/Days-of-Heaven-on-Earth-Walking-in-the-448c07ad8-en/index.html" target="_blank" rel="noopener noreferrer" style="color: #613920; font-weight: normal;">Days of Heaven on Earth: Walking in the Perfect Will of God</a>
+  </p>
+</div>

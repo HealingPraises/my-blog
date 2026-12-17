@@ -2,6 +2,7 @@
 title: "Welcome to Earth: A Meditation for Mother and Baby"
 description: "A gentle guided meditation for mothers to welcome their baby with love, gratitude, and faith-based blessings."
 pubDate: 2027-12-23T12:00:00
+author: "Healing Praises"
 tags: ["meditation", "motherhood", "sound healing", "prayer"]
 image:
   url: "/MotherandBaby.jpg"
@@ -94,7 +95,5 @@ If tears come, let them come. If peace comes, rest in it. This meditation is a s
 This meditation is more than words. It is a promise—a mother's promise to love, to welcome, and to walk beside her child with faith and patience. Whether this is your first child or your fifth, whether the pregnancy was planned or unexpected, these words are for you.
 
 You are not alone. Your child is not alone. And the God who formed them in the womb is holding you both.
-
-*by Healing Praises*
 
 <p style="font-size: 0.8em; color: #999999; margin-top: 10px; text-align: left;">Photo by Jimmy Conover on Unsplash</p>

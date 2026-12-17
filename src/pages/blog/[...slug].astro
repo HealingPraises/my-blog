@@ -1,6 +1,10 @@
 ---
 import { type CollectionEntry, getCollection, render } from 'astro:content';
-import BlogPost from '../../layouts/BlogPost.astro';
+import { Image } from 'astro:assets';
+import BaseHead from '../../components/BaseHead.astro';
+import Footer from '../../components/Footer.astro';
+import FormattedDate from '../../components/FormattedDate.astro';
+import Header from '../../components/Header.astro';
 
 export async function getStaticPaths() {
 	const posts = await getCollection('blog');
@@ -16,6 +20,89 @@ const { Content } = await render(post);
 ---
 
 
-<BlogPost {...post.data}>
-	<Content />
-</BlogPost>
+<html lang="en">
+	<head>
+		<BaseHead title={post.data.title} description={post.data.description} />
+		<style>
+			main {
+				width: calc(100% - 2em);
+				max-width: 100%;
+				margin: 0;
+			}
+			.post-header {
+				display: flex;
+				flex-direction: column;
+				align-items: center;
+				gap: 0.5em;
+				margin-bottom: 1.5em;
+			}
+			.post-header .hero-image img {
+				width: 150px;
+				height: 150px;
+				object-fit: cover;
+				border-radius: 12px;
+				box-shadow: var(--box-shadow);
+			}
+			.post-header .title {
+				text-align: center;
+				line-height: 1;
+			}
+			.title h1 {
+				margin: 0 0 0.5em 0;
+			}
+			.date {
+				margin-bottom: 0.5em;
+				color: #333333;
+			}
+			.last-updated-on {
+				font-style: italic;
+			}
+			hr {
+  border: none;
+  border-top: 1px solid #613920;
+  margin: 0.5em 0;
+}
+			.prose {
+				width: 950px;
+				max-width: calc(100% - 2em);
+				margin: auto;
+				padding: 1em;
+				color: rgb(var(--gray-dark));
+			}
+		</style>
+	</head>
+
+	<body>
+		<Header />
+		<main>
+			<article data-pagefind-body>   
+				<div class="post-header">
+					{post.data.heroImage && (
+						<div class="hero-image">
+							<Image width={510} height={510} src={post.data.heroImage} alt="" />
+						</div>
+					)}
+					<div class="title">
+						<div class="date">
+							<FormattedDate date={post.data.pubDate} />
+						</div>
+						<h1>{post.data.title}</h1>
+						{post.data.author && <div class="byline"><em>by {post.data.author}</em></div>}
+						<hr />
+					</div>
+				</div>
+				<div class="prose">
+{post.data.tags && (
+  <div style="margin-bottom: 1em;">
+    {post.data.tags.map((tag) => (
+      <span style="display: inline-block; background-color: #F5EDE3; color: #613920; padding: 0.25em 0.6em; border-radius: 4px; font-size: 0.85em; margin-right: 0.4em; border: 1px solid #613920;">{tag}</span>
+    ))}
+  </div>
+)}
+					<Content />
+				</div>
+			</article>
+		</main>
+		<Footer />
+	</body>
+</html>

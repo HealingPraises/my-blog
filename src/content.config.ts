@@ -18,7 +18,8 @@ const blog = defineCollection({
       url: z.string(),
       alt: z.string().optional(),
     }).optional(),
-	tags: z.array(z.string()).optional(),   
+	tags: z.array(z.string()).optional(),
+	author: z.string().optional(),
 		}),
 });
 
@@ -35,8 +36,9 @@ const recipes = defineCollection({
         url: z.string(),
         alt: z.string().optional(),
       }).optional(),
-	  tags: z.array(z.string()).optional(),   
+	  tags: z.array(z.string()).optional(),
+	  author: z.string().optional(),
     }),
-});   
+});
 
 export const collections = { blog, recipes };
