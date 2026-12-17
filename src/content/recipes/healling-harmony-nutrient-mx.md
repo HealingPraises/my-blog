@@ -2,7 +2,7 @@
 title: "Healing Harmony Nutrient Mix"
 description: "A simple daily blend of healing nutrients for your smoothies, oatmeal, or baked goods."
 pubDate: 2026-12-17T12:00:00
-tags: ["supplement", "healing", "mix"]
+tags: ["supplement", "mix"]
 image:
   url: "/NutrientMix.jpg"
   alt: "Cup of Healing Harmony Nutrient Mix"

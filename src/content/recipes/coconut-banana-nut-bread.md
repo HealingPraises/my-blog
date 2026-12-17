@@ -1,7 +1,7 @@
 ---
 title: "Coconut Banana Nut Bread"
 description: "Moist, wholesome whole-wheat banana bread with coconut oil and shredded coconut."
-pubDate: 2026-12-8T12:00:00
+pubDate: 2026-12-23T12:00:00
 tags: ["bread", "whole-wheat"]
 image:
   url: "/CoconutBananaBread.jpg"
@@ -45,7 +45,7 @@ This is the best of both worlds. It has the moistness of ripe bananas and coconu
 5. Alternately add the dry ingredients and the buttermilk to the banana mixture, beginning and ending with the flour.
 6. Gently fold in the shredded coconut and nuts. Do not overmix.
 7. Pour the batter into the prepared loaf pan, filling it about two-thirds full.
-8. Bake for 55–60 minutes, or until a toothpick inserted in the center comes out clean.
+8. Bake for 60-65 minutes, or until a toothpick inserted in the center comes out clean.
 9. Let cool in the pan for 10 minutes, then transfer to a wire rack to cool completely.
 
 ## Notes

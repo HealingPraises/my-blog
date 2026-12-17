@@ -1,46 +1,34 @@
 ---
 title: "Morning Elixir"
-description: "A magnesium-rich morning drink with lemon, turmeric, and honey to support digestion, immunity, and energy."
-pubDate: 2027-12-02T12:00:00
-tags: ["drink", "detox", "immunity"]   
+description: "A simple morning drink with lemon, apple cider vinegar, and coconut oil to support digestion and energy."
+pubDate: 2026-12-18T12:00:00
+tags: ["drink"]
 image:
   url: "/RosemaryLemon.png"
-  alt: "Lemon Elixir Drink"
+  alt: "Glass of green morning elixir with lemon"
 ---
 
-<div style="display: flex; align-items: center; gap: 20px; margin-bottom: 20px;">
-  <div style="text-align: center;">
-    <img src="/RosemaryLemon.png" alt="Glass of green morning elixir with lemon" style="max-width: 150px; height: auto; border-radius: 12px;" />
-  </div>
-  <blockquote style="margin: 0; padding: 0 0 0 20px; border-left: 4px solid #613920; font-style: italic; color: #613920;">
-    "I praise you because I am fearfully and wonderfully made; your works are wonderful, I know that full well." — Psalm 139:14 (KJV)
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+  <img src="/RosemaryLemon.png" alt="Glass of green morning elixir with lemon" style="max-width: 150px; height: auto; display: block; margin: 0; border-radius: 12px;" />
+  <blockquote style="border-left: 4px solid #613920; padding: 0 0 0 60px; font-size: 1.25em; color: #613920; margin: 0;">
+    “Thy word is a lamp unto my feet, and a light unto my path.”
+    <br><strong>— Psalm 119:105 (KJV)</strong>
   </blockquote>
 </div>
 
-This Golden Lemon Immunity Elixir is a potent, anti-inflammatory drink packed with nutrients. It combines the cleansing power of lemon with turmeric, essential minerals, and healing herbs to support your body's natural defenses.
+This Morning Elixir is a simple, warming drink to kickstart your digestion and energy. It combines the cleansing power of lemon with apple cider vinegar and healing oils. Since you are now getting your minerals from your Healing Harmony Mix in your food, this elixir focuses on gentle cleansing and hydration.
 
 *by Healing Praises*
 
 ## Ingredients
 
-**Wet Ingredients:**
-- 12 oz water
+- 12 oz warm water
 - 1 lemon, including peel
 - 1 T apple cider vinegar
 - 1 T coconut oil
-- 1 tsp honey
-
-**Dry Ingredients:**
+- 1 tsp honey (or Sucanat)
 - 1 T sunflower lecithin
-- ½ tsp potassium bicarbonate
-- ½ tsp magnesium citrate
-- ½ tsp calcium citrate
-- ½ tsp cream of tartar
-- ½ tsp triphala powder
-- ½ tsp turmeric powder
-- 1/16 tsp cayenne pepper
-- Dash of sea salt
-- Dash of black pepper
+- 1/8 tsp cayenne pepper
 
 ## Instructions
 
@@ -54,19 +42,19 @@ This Golden Lemon Immunity Elixir is a potent, anti-inflammatory drink packed wi
 
 - **Best taken on an empty stomach** in the morning for maximum absorption.
 - **The cayenne and lemon** will give you a warm sensation — that's normal.
-- **Storage:** Store any leftover in the fridge for up to 24 hours. Shake well before drinking as ingredients separate naturally.
 - **Adjust the cayenne** to your tolerance. Start with less if you're new to it.
-- **Triphala:** If you are new to Triphala, start with ¼ tsp and work your way up to ½ tsp.
+- **Sweetness:** If you prefer it less sweet, you can skip the honey or Sucanat.
 
 ## Benefits
 
-- **Digestion & gut health** — apple cider vinegar, lemon, and triphala support bile production and gut motility
-- **Immune support** — vitamin C from lemon, antimicrobial honey, and anti-inflammatory turmeric
-- **Anti-inflammatory** — turmeric (with black pepper for absorption) and magnesium work together to reduce inflammation
-- **Electrolyte balance** — potassium, magnesium, and sea salt support nerve function and hydration
-- **Liver & kidney support** — lemon and herbal ingredients promote bile flow and reduce oxidative stress
-- **Cardiovascular health** — flavonoids in lemon and honey support circulation; sunflower lecithin supports healthy lipid metabolism
-- **Energy & metabolism** — honey provides sustained energy; coconut oil's MCTs fuel metabolism
-- **Antioxidant protection** — turmeric, lemon peel, and honey combat oxidative stress
+- **Digestion & gut health** — apple cider vinegar and lemon support bile production and gut motility
+- **Energy & metabolism** — coconut oil's MCTs fuel metabolism; honey provides sustained energy
+- **Cleansing** — lemon and warm water help flush toxins from the body
+- **Circulation** — cayenne pepper warms the body and supports healthy blood flow
+- **Liver support** — lemon and sunflower lecithin support healthy lipid metabolism and liver function
+- **Antioxidant protection** — lemon peel and honey combat oxidative stress
 - **Respiratory support** — cayenne and honey soothe the throat and act as natural antimicrobials
-- **Skin & cellular health** — vitamin C, magnesium, and fatty acids support collagen and cellular repair
+
+***
+
+<p style="font-size: 0.7em; color: #888; margin-top: 5px;">Photo by rosemary-lemon on Unsplash</p>
