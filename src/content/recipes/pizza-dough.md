@@ -48,4 +48,5 @@ A simple, homemade whole-wheat pizza dough recipe that  I got from my sister man
 - **Olive Oil** — Heart-healthy fats that help give the dough a rich flavor.
 - **Yeast** — A natural leavening agent that helps the dough rise and become light.
 
-<small style="color: #888; font-size: 0.8em;">Photo by Juan-Manuel Nunez Mendez on Unsplash</small>
+<hr style="border: none; border-top: 1px solid #613920; margin: 1.5em 0;">
+<small style="color: #B89880; font-size: 0.8em;">Photo by Juan-Manuel Nunez Mendez on Unsplash</small>

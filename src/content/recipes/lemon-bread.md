@@ -55,4 +55,5 @@ A bright, moist lemon bread with a simple glaze.
 - **Lighter Ingredients** — Made with olive oil, whole-wheat flour, and sucanat.
 - **Simple Glaze** — Just two ingredients for a sweet, tangy finish.
 
-<p style="font-size: 0.8em; color: #888; text-align: left;">Photo by The Design Lady on Unsplash</p>
+<hr style="border: none; border-top: 1px solid #613920; margin: 1.5em 0;">
+<p style="font-size: 0.8em; color: #B89880; text-align: left;">Photo by The Design Lady on Unsplash</p>

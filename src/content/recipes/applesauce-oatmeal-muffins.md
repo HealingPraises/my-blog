@@ -68,4 +68,5 @@ These hearty muffins are the best of both worlds. They are moist from applesauce
 - **Natural Sweetness** — Sucanat and applesauce provide natural sweetness without refined sugars.
 - **Digestion** — Applesauce and cinnamon aid digestion and add warmth to the body.
 
-<p style="font-size: 0.7em; color: #888; margin-top: 5px;">Photo by linda-roisum on Unsplash</p>
+<hr style="border: none; border-top: 1px solid #613920; margin: 1.5em 0;">
+<p style="font-size: 0.7em; color: #B89880; margin-top: 5px;">Photo by linda-roisum on Unsplash</p>

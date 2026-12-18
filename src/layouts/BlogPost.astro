@@ -46,8 +46,13 @@ const { title, description, pubDate, updatedDate, heroImage, author } = Astro.pr
 				color: #333333;
 			}
 			.last-updated-on {
-				font-style: italic;
-			}
+  font-style: italic;
+}
+hr {
+  border: none;
+  border-top: 1px solid #613920;
+  margin: 0.5em 0;
+}
 			.prose {
 				width: 950px;
 				max-width: calc(100% - 2em);
@@ -78,13 +83,6 @@ const { title, description, pubDate, updatedDate, heroImage, author } = Astro.pr
 					</div>
 				</div>
 				<div class="prose">
-{Astro.props.tags && (
-  <div style="margin-bottom: 1em;">
-    {Astro.props.tags.map((tag) => (
-      <a href={`/tags/${tag}/`} style="display: inline-block; background-color: #F5EDE3; color: #A06030; padding: 0.25em 0.6em; border-radius: 4px; font-size: 0.85em; margin-right: 0.4em; text-decoration: none; border: 1px solid #A06030;" on:mouseenter={(e) => { e.currentTarget.style.backgroundColor = '#7A4A2E'; e.currentTarget.style.color = '#FDFBF9'; }} on:mouseleave={(e) => { e.currentTarget.style.backgroundColor = '#F5EDE3'; e.currentTarget.style.color = '#A06030'; }}>{tag}</a>
-    ))}
-  </div>
-)}
 					<slot />
 				</div>
 			</article>

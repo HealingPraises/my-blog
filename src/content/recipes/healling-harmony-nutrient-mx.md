@@ -56,6 +56,5 @@ This Healing Harmony Nutrient Mix is my daily secret to steady energy, joint mob
 - **Anti-Inflammatory** — Turmeric and black pepper reduce systemic inflammation.
 - **Gentle Alkalinity** — The blend of bicarbonates and citrates helps support your body's natural pH balance.
 
-***
-
-<p style="font-size: 0.7em; color: #888; margin-top: 5px;">Photo by alex-saks on Unsplash</p>
+<hr style="border: none; border-top: 1px solid #613920; margin: 1.5em 0;">
+<p style="font-size: 0.7em; color: #B89880; margin-top: 5px;">Photo by alex-saks on Unsplash</p>

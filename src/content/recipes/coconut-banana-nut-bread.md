@@ -64,4 +64,5 @@ This is the best of both worlds. It has the moistness of ripe bananas and coconu
 - **Natural Sweetness** — Sucanat and bananas provide natural sweetness without refined sugars.
 - **Probiotics** — Buttermilk contains beneficial bacteria that support gut health.
 
-<p style="font-size: 0.7em; color: #888; margin-top: 5px;">Photo by Diego Arenas-de-Rodrigo- on Unsplash</p>
+<hr style="border: none; border-top: 1px solid #613920; margin: 1.5em 0;">
+<p style="font-size: 0.7em; color: #B89880; margin-top: 5px;">Photo by Diego Arenas-de-Rodrigo- on Unsplash</p>

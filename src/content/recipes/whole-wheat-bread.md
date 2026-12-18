@@ -60,4 +60,5 @@ There is something truly special about baking your own bread. This whole-wheat r
 - **Heart-Healthy —** Olive oil and whole grains are great for maintaining a healthy heart.
 - **Energy-Boosting —** As the psalm reminds us, bread strengthens the heart, providing steady energy for your day.
 
-<p style="font-size: 0.8em; color: #999999; margin-top: 20px; text-align: left;">Photo by Emma Miller on Unsplash</p>
+<hr style="border: none; border-top: 1px solid #613920; margin: 1.5em 0;">
+<p style="font-size: 0.8em; color: #B89880; margin-top: 20px; text-align: left;">Photo by Emma Miller on Unsplash</p>

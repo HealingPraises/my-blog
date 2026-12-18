@@ -61,4 +61,5 @@ A simple, moist cornbread that goes with everything.
 - **Simple Ingredients** — Most of these you probably already have on hand.
 - **Versatile Side** — Good with chili, soup, or just plain with butter.
 
-<p style="font-size: 0.8em; color: #888; text-align: left;">Photo by David Trinks on Unsplash</p>
+<hr style="border: none; border-top: 1px solid #613920; margin: 1.5em 0;">
+<p style="font-size: 0.8em; color: #B89880; text-align: left;">Photo by David Trinks on Unsplash</p>

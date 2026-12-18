@@ -72,4 +72,5 @@ These Cinnamon Streusel Muffins are a delightful, light breakfast treat with a c
 - **Probiotics** — Buttermilk contains beneficial bacteria that support gut health.
 - **Heart-Healthy** — Oats are rich in beta-glucan, a soluble fiber that supports heart health.
 
- <p style="font-size: 0.7em; color: #888; margin-top: 5px;">Photo by sixteen-miles-out on Unsplash</p>
+<hr style="border: none; border-top: 1px solid #613920; margin: 1.5em 0;">
+ <p style="font-size: 0.7em; color: #B89880; margin-top: 5px;">Photo by sixteen-miles-out on Unsplash</p>

@@ -1,7 +1,7 @@
 ---
 title: "Welcome to Earth: A Meditation for Mother and Baby"
 description: "A gentle guided meditation for mothers to welcome their baby with love, gratitude, and faith-based blessings."
-pubDate: 2027-12-23T12:00:00
+pubDate: 2026-12-30T12:00:00
 author: "Healing Praises"
 tags: ["meditation", "motherhood", "sound healing", "prayer"]
 image:
@@ -9,14 +9,14 @@ image:
   alt: "A mother holding her newborn on her chest"
 ---
 
-There are moments in a mother's journey that live quietly in the heart, waiting to be spoken into existence. This meditation is one of them. It is a gentle, intentional welcome for a new born baby—a collection of words, blessings, and prayers that a mother can speak over her child.
-
 <div style="display: flex; gap: 20px; align-items: center; margin: 20px 0;">
   <img src="/MotherandBaby.jpg" alt="A mother holding her newborn on her chest" style="max-width: 150px; height: auto; border-radius: 12px;" />
   <blockquote style="border-left: 4px solid #613920; color: #613920; padding-left: 15px; margin: 0; font-style: italic;">
     "Behold, children are an heritage of the Lord: and the fruit of the womb is his reward." — Psalm 127:3 (KJV)
   </blockquote>
 </div>
+
+There are moments in a mother's journey that live quietly in the heart, waiting to be spoken into existence. This meditation is one of them. It is a gentle, intentional welcome for a new born baby—a collection of words, blessings, and prayers that a mother can speak over her child.
 
 ## About This Meditation
 
@@ -96,4 +96,4 @@ This meditation is more than words. It is a promise—a mother's promise to love
 
 You are not alone. Your child is not alone. And the God who formed them in the womb is holding you both.
 
-<p style="font-size: 0.8em; color: #999999; margin-top: 10px; text-align: left;">Photo by Jimmy Conover on Unsplash</p>
+<p style="font-size: 0.8em; color: #B89880; margin-top: 10px; text-align: left;">Photo by Jimmy Conover on Unsplash</p>

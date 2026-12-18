@@ -55,6 +55,5 @@ This Morning Elixir is a simple, warming drink to kickstart your digestion and e
 - **Antioxidant protection** — lemon peel and honey combat oxidative stress
 - **Respiratory support** — cayenne and honey soothe the throat and act as natural antimicrobials
 
-***
-
-<p style="font-size: 0.7em; color: #888; margin-top: 5px;">Photo by rosemary-lemon on Unsplash</p>
+<hr style="border: none; border-top: 1px solid #613920; margin: 1.5em 0;">
+<p style="font-size: 0.7em; color: #B89880; margin-top: 5px;">Photo by rosemary-lemon on Unsplash</p>

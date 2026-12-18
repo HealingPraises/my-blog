@@ -69,4 +69,5 @@ This is the only muffin base recipe you’ll ever need. It’s moist, hearty, an
 - **Antioxidants** — Berries and apples are rich in antioxidants that support overall health.
 - **Versatility** — This base recipe allows you to use whatever seasonal fruits you have on hand.
 
-<p style="font-size: 0.7em; color: #888; margin-top: 5px;">Photo by Tayla Brand on Unsplash</p>
+<hr style="border: none; border-top: 1px solid #613920; margin: 1.5em 0;">
+<p style="font-size: 0.7em; color: #B89880; margin-top: 5px;">Photo by Tayla Brand on Unsplash</p>

@@ -59,4 +59,5 @@ These soft, buttery crescent rolls are so much better than anything from the sto
 - **Versatile** — use for turkey crescents, dinners, or sandwiches
 - **Freezer friendly** — always have homemade rolls ready
 
-<p style="font-size: 0.8em; color: #888; text-align: left;">Photo by mche-lee on Unsplash</p>
+<hr style="border: none; border-top: 1px solid #613920; margin: 1.5em 0;">
+<p style="font-size: 0.8em; color: #B89880; text-align: left;">Photo by mche-lee on Unsplash</p>

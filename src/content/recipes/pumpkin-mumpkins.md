@@ -73,4 +73,5 @@ These Pumpkin Mumpkins are my favorite way to use up canned pumpkin this time of
 - **Probiotics** — Buttermilk contains beneficial bacteria that support gut health.
 - **Seasonal Comfort** — Pumpkin is rich in vitamin A and beta-carotene, perfect for the fall season.
 
-<p style="font-size: 0.7em; color: #888; margin-top: 5px;">Photo by sixteen-miles-out on Unsplash</p>
+<hr style="border: none; border-top: 1px solid #613920; margin: 1.5em 0;">
+<p style="font-size: 0.7em; color: #B89880; margin-top: 5px;">Photo by sixteen-miles-out on Unsplash</p>

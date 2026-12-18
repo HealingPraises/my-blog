@@ -92,13 +92,7 @@ const { Content } = await render(post);
 					</div>
 				</div>
 				<div class="prose">
-{post.data.tags && (
-  <div style="margin-bottom: 1em;">
-    {post.data.tags.map((tag) => (
-      <span style="display: inline-block; background-color: #F5EDE3; color: #613920; padding: 0.25em 0.6em; border-radius: 4px; font-size: 0.85em; margin-right: 0.4em; border: 1px solid #613920;">{tag}</span>
-    ))}
-  </div>
-)}
+
 					<Content />
 				</div>
 			</article>

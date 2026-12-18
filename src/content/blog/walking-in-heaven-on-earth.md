@@ -30,16 +30,17 @@ To sustain this walk, we must feed our spirits daily through prayer, Bible study
 
 Living in alignment with God’s will brings tangible blessings that extend beyond the spiritual realm. When we walk in wisdom and obedience, we open the door to the "days multiplied"—a life filled with productivity, longevity, and peace for our households. This isn’t just about spiritual correctness; it’s about experiencing the healing, deliverance, and prosperity that come from trusting God’s plan. By feeding our spirits daily and maintaining our faith, we create a foundation where our bodies, minds, and spirits can thrive together.
 
-<div style="max-width: 950px; margin: 2em auto; padding: 1 1em;">
-  <hr style="border: none; border-top: 1px solid #613920; margin: 1em 0;">
+</div>
+<div style="max-width: 950px; margin: 1em auto 2em auto; padding: 0 1em;">
+  <hr style="border: none; border-top: 1px solid #613920; margin: 0.5em 0;">
   <h3 style="color: #613920; font-size: 1.2em; text-align: left; margin: 16px 0;">More of "Days of Heaven on Earth"</h3>
   <ul style="list-style-type: none; padding: 0; margin: 0; color: #613920;">
     <li style="margin-bottom: 8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/days-of-heaven-on-earth/" style="color: #613920; font-weight: normal; text-decoration: underline;">"Days of Heaven on Earth" — Warrior Notes Class</a></li>
     <li style="margin-bottom: 8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/days-of-heaven-on-earth-hymn/" style="color: #613920; font-weight: normal; text-decoration: underline;">"Days of Heaven on Earth" — Original Hymn</a></li>
     <li style="margin-bottom: 8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/open-eyes-of-heart/" style="color: #613920; font-weight: normal; text-decoration: underline;">"Open the Eyes of My Heart" — A Guided Christian Meditation</a></li>
   </ul>
-  <hr style="border: none; border-top: 1px solid #613920; margin: 1em 0;">
+  <hr style="border: none; border-top: 1px solid #613920; margin: 1.5em 0;">
   <p style="text-align: left; margin: 16px 0;">
-    👉 Read more in my new book: <a href="https://books.brightlearn.ai/Days-of-Heaven-on-Earth-Walking-in-the-448c07ad8-en/index.html" target="_blank" rel="noopener noreferrer" style="color: #613920; font-weight: normal;">Days of Heaven on Earth: Walking in the Perfect Will of God</a>
+    👉 Read more in my new book: <a href="https://books.brightlearn.ai/Days-of-Heaven-on-Earth-Walking-in-the-448c07ad8-en/index.html" target="_blank" rel="noopener noreferrer" style="color: #613920;">Days of Heaven on Earth: Walking in the Perfect Will of God</a>
   </p>
 </div>

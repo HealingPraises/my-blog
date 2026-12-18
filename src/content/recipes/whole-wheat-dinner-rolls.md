@@ -50,3 +50,6 @@ Soft, slightly sweet dinner rolls made with 100% whole-wheat flour. The honey an
 - Whole-wheat dough is denser than white flour dough. If it feels too sticky, add flour one tablespoon at a time — you may not need all 4 cups.
 - The honey and maple syrup also act as natural preservatives, so these stay soft for 2–3 days wrapped in a clean cloth.
 - Freeze extras after cooling. Thaw at room temperature and toast for a fresh-baked taste.   
+
+<hr style="border: none; border-top: 1px solid #613920; margin: 1.5em 0;">
+<p style="font-size: 0.8em; color: #B89880; margin-top: 20px; text-align: left;">Picture from Canva</p>

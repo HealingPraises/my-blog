@@ -70,6 +70,5 @@ This mild sourdough is perfect for those who want the digestive benefits of ferm
 ### 🥣 Want the Healing Harmony Nutrient Mix?
 Click here to get the full recipe: [Healing Harmony Nutrient Mix](https://my-blog.healingpraises.workers.dev/recipes/healling-harmony-nutrient-mx/).
 
-***
-
-<p style="font-size: 0.7em; color: #888; margin-top: 5px;">Photo by Vicky Ng on Unsplash</p>
+<hr style="border: none; border-top: 1px solid #613920; margin: 1.5em 0;">
+<p style="font-size: 0.7em; color: #B89880; margin-top: 5px;">Photo by Vicky Ng on Unsplash</p>

@@ -73,4 +73,5 @@ These muffins are a delicious, protein-packed way to start your day. They are na
 - **Natural Sweetness** — Bananas and honey provide natural sweetness without refined sugars.
 - **Antioxidants** — Dark chocolate and bananas are rich in antioxidants that support overall health.
 
-<p style="font-size: 0.7em; color: #888; margin-top: 5px;">Photo by Stephanie Monfette on Unsplash</p>
+<hr style="border: none; border-top: 1px solid #613920; margin: 1.5em 0;">
+<p style="font-size: 0.7em; color: #B89880; margin-top: 5px;">Photo by Stephanie Monfette on Unsplash</p>

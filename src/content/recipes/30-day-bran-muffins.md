@@ -61,4 +61,5 @@ These 30-Day Bran Muffins are a favorite from my childhood and are wonderful wit
 - **Natural Sweetness** — Dates and Craisins add natural sweetness and antioxidants.
 - **Convenient** — Making a month’s worth of batter saves time on busy mornings.
 
-<p style="font-size: 0.7em; color: #888; margin-top: 5px;">Photo by Alina Karpenko on Unsplash
+<hr style="border: none; border-top: 1px solid #613920; margin: 1.5em 0;">
+<p style="font-size: 0.7em; color: #B89880; margin-top: 5px;">Photo by Alina Karpenko on Unsplash

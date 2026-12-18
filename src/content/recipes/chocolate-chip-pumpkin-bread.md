@@ -52,4 +52,5 @@ This healthier version of chocolate chip pumpkin bread uses wholesome swaps like
 - **Antioxidants —** Dark chocolate chips offer more antioxidants than milk chocolate.
 - **Fiber-Rich —** Whole-wheat flour adds fiber to support digestion.
 
-<p style="font-size: 0.8em; color: #999999; margin-top: 20px; text-align: left;">Photo by Solange Brenis on Unsplash</p>
+<hr style="border: none; border-top: 1px solid #613920; margin: 1.5em 0;">
+<p style="font-size: 0.8em; color: #B89880; margin-top: 20px; text-align: left;">Photo by Solange Brenis on Unsplash</p>
