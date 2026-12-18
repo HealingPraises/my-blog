@@ -132,10 +132,13 @@ There is no need to hurry or to feel any particular way. Take the time you need 
   <hr style="border: none; border-top: 1px solid #613920; margin: 0.5em 0;">
   <h3 style="color: #613920; font-size: 1.2em; text-align: left; margin: 16px 0;">More of "Days of Heaven on Earth"</h3>
   <ul style="list-style-type: none; padding: 0; margin: 0; color: #613920;">
+    <ul style="list-style-type: none; padding: 0; margin: 0; color: #613920;">
+        <ul style="list-style-type: none; padding: 0; margin: 0; color: #613920;">
     <li style="margin-bottom: 8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/days-of-heaven-on-earth/" style="color: #613920; font-weight: normal; text-decoration: underline;">"Days of Heaven on Earth" — Warrior Notes Class</a></li>
     <li style="margin-bottom: 8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/days-of-heaven-on-earth-hymn/" style="color: #613920; font-weight: normal; text-decoration: underline;">"Days of Heaven on Earth" — Original Hymn</a></li>
     <li style="margin-bottom: 8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/open-eyes-of-heart/" style="color: #613920; font-weight: normal; text-decoration: underline;">"Open the Eyes of My Heart" — A Guided Christian Meditation</a></li>
     <li style="margin-bottom: 8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/walking-in-heaven-on-earth/" style="color: #613920; font-weight: normal; text-decoration: underline;">Walking in the Secret Place: Reflections on Warrior Notes Class</a></li>
+    <li style="margin-bottom: 8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/finding-rest-in-the-secret-place/" style="color: #613920; font-weight: normal; text-decoration: underline;">Finding Rest in the Secret Place of the Most High</a></li>
   </ul>
   <hr style="border: none; border-top: 1px solid #613920; margin: 1.5em 0;">
   <p style="text-align: left; margin: 16px 0;">

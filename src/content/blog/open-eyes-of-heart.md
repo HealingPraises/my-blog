@@ -109,6 +109,8 @@ I hope this meditation brings you peace and clarity. If it blesses you, I’d lo
   <h3 style="color: #613920; font-size: 1.2em; text-align: left; margin: 16px 0;">More of "Days of Heaven on Earth"</h3>
   <ul style="list-style-type: none; padding: 0; margin: 0; color: #613920;">
       <ul style="list-style-type: none; padding: 0; margin: 0; color: #613920;">
+    <ul style="list-style-type: none; padding: 0; margin: 0; color: #613920;">
+        <ul style="list-style-type: none; padding: 0; margin: 0; color: #613920;">
     <li style="margin-bottom: 8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/days-of-heaven-on-earth/" style="color: #613920; font-weight: normal; text-decoration: underline;">"Days of Heaven on Earth" — Warrior Notes Class</a></li>
     <li style="margin-bottom: 8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/days-of-heaven-on-earth-hymn/" style="color: #613920; font-weight: normal; text-decoration: underline;">"Days of Heaven on Earth" — Original Hymn</a></li>
     <li style="margin-bottom: 8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/open-eyes-of-heart/" style="color: #613920; font-weight: normal; text-decoration: underline;">"Open the Eyes of My Heart" — A Guided Christian Meditation</a></li>
