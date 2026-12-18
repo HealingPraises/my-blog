@@ -65,7 +65,7 @@ This mild sourdough is perfect for those who want the digestive benefits of ferm
 - **Joint Mobility** — The healing harmony nutrient mix adds silica and inositol for skin and joint support.
 - **Mild Flavor** — Perfect for those who dislike strong tangy breads.
 
-***
+<hr style="border: none; border-top: 1px solid #613920; margin: 1em 0;">
 
 ### 🥣 Want the Healing Harmony Nutrient Mix?
 Click here to get the full recipe: [Healing Harmony Nutrient Mix](https://my-blog.healingpraises.workers.dev/recipes/healling-harmony-nutrient-mx/).

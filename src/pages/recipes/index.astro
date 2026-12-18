@@ -11,7 +11,7 @@ const recipes = (await getCollection('recipes'))
   .sort(
     (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
   );
-const allTags = [...new Set(recipes.flatMap((r) => r.data.tags || []))].sort();   
+const allTags = [...new Set(recipes.flatMap((r) => r.data.tags || []))].sort();
 ---
 
 <!doctype html>
@@ -22,23 +22,28 @@ const allTags = [...new Set(recipes.flatMap((r) => r.data.tags || []))].sort();
   main {
     width: 960px;
   }
-  #search input {
-    color: #333333;
-    border: 2px solid #333333;
+ #search input {
+    color: #3A1F0D;
+    border: 2px solid #3A1F0D;
     border-radius: 8px;
     transition: border 0.2s ease;
 }
 #search input::placeholder {
-    color: #333333;
+    color: #3A1F0D;
+}
+
+#search input::placeholder {
+    color: #3A1F0D;
 }
 #search input:hover {
     border: 3px solid #613920;
 }
 #search input:focus {
+    background-color: #B89880;
     color: #3A1F0D;
-    border: 3px solid #3A1F0D;
+    border: 4px solid #3A1F0D;
     outline: none;
-}   
+}
   ul {
     display: flex;
     flex-wrap: wrap;
@@ -72,15 +77,15 @@ const allTags = [...new Set(recipes.flatMap((r) => r.data.tags || []))].sort();
   ul li a {
     display: block;
   }
-  .title {
+ .title {
     margin: 0;
     color: rgb(var(--black));
     line-height: 1;
-  }
-  .date {
+}
+.date {
     margin: 0;
-     color: #333333;
-  }
+    color: #333333;
+}
   ul li a:hover h4,
   ul li a:hover .date {
     color: rgb(var(--accent));
@@ -112,9 +117,9 @@ const allTags = [...new Set(recipes.flatMap((r) => r.data.tags || []))].sort();
     <input type="text" placeholder="Search recipes..." style="width: 100%; padding: 0.5em 1em; font-size: 1em;" />
   </div>
   <div id="tag-filters" style="display: flex; flex-wrap: wrap; gap: 0.5em; justify-content: center; margin-bottom: 2em;">
-    <button class="tag-btn active" data-tag="all" style="padding: 0.2em 0.5em; border: 1px solid #333333; border-radius: 4px; background: #333333; color: #fff; cursor: pointer; font-size: 0.65em;">All</button>
+    <button class="tag-btn active" data-tag="all" style="padding: 0.2em 0.5em; border: 1px solid #3A1F0D; border-radius: 4px; background: #3A1F0D; color: #FDFBF9; cursor: pointer; font-size: 0.65em;">All</button>
     {allTags.map((tag) => (
-      <button class="tag-btn" data-tag={tag} style="padding: 0.2em 0.5em; border: 1px solid #333333; border-radius: 4px; background: #fff; color: #333333; cursor: pointer; font-size: 0.65em;">{tag}</button>
+      <button class="tag-btn" data-tag={tag} style="padding: 0.2em 0.5em; border: 1px solid #3A1F0D; border-radius: 4px; background: #FDFBF9; color: #3A1F0D; cursor: pointer; font-size: 0.65em;">{tag}</button>
     ))}
   </div>
   <section>
@@ -152,12 +157,12 @@ const allTags = [...new Set(recipes.flatMap((r) => r.data.tags || []))].sort();
     btn.addEventListener('click', function() {
       const tag = this.getAttribute('data-tag');
       buttons.forEach(function(b) {
-        b.style.background = '#fff';
-        b.style.color = '#333333';
+        b.style.background = '#FDFBF9';
+        b.style.color = '#3A1F0D';
         b.classList.remove('active');
       });
-      this.style.background = '#333333';
-      this.style.color = '#fff';
+      this.style.background = '#613920';
+      this.style.color = '#FDFBF9';
       this.classList.add('active');
 
       document.querySelectorAll('ul li').forEach(function(item) {
@@ -169,7 +174,19 @@ const allTags = [...new Set(recipes.flatMap((r) => r.data.tags || []))].sort();
         }
       });
     });
+    btn.addEventListener('mouseover', function() {
+      if (!this.classList.contains('active')) {
+        this.style.background = '#B89880';
+        this.style.color = '#3A1F0D';
+      }
+    });
+    btn.addEventListener('mouseout', function() {
+      if (!this.classList.contains('active')) {
+        this.style.background = '#FDFBF9';
+        this.style.color = '#3A1F0D';
+      }
+    });
   });
 </script>   
   </body>
-</html>   
+</html>
