@@ -56,4 +56,4 @@ This Morning Elixir is a simple, warming drink to kickstart your digestion and e
 - **Respiratory support** — cayenne and honey soothe the throat and act as natural antimicrobials
 
 <hr style="border: none; border-top: 1px solid #613920; margin: 1.5em 0;">
-<p style="font-size: 0.7em; color: #B89880; margin-top: 5px;">Photo by rosemary-lemon on Unsplash</p>
+<p style="font-size: 0.7em; color: #B89880; margin-top: 5px;">Picture from Canva</p>
