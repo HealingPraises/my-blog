@@ -37,6 +37,8 @@ This meditation based on Ephesians 1:14-21 walks you through:
 
 - ### Come Before God
 
+  Let us pray through Ephesians 1, opening our hearts to the hope of His calling.
+  
   Lord, I come before Thee with gratitude for this quiet moment. I turn my attention toward Thee, bringing the cares of this day just as I am.
 
   Help me to settle in the remembrance of Thy kindness, with a heart open and ready for prayer.
@@ -69,14 +71,34 @@ This meditation based on Ephesians 1:14-21 walks you through:
 
 - ### Open the Eyes of the Heart
 
-  Lord, as I seek to know You more deeply, open the eyes of my heart. Help me to see the hope You
+  Lord, as I seek to know You more deeply, open the eyes of my heart. Help me to see the hope You have called me to, and to understand more of the riches of Your inheritance.
+
+  I bring You my questions about the path ahead: where to give my time, how to use my gifts, and what You are calling me to do. Help me to bring these questions honestly, without rushing toward an answer.
+
+  When Your purpose seems unclear, remind me that I can still love faithfully today. Help me notice the person I can encourage and the kindness I can offer. Let my hope rest in You as I learn to recognize the next step.
+
+- ### Praise and Respond
+
+  I praise You for the immeasurable greatness of Your power, which works in those who believe. Thank You for raising Christ from the dead and seating Him in the heavenly places. You are sovereign over all.
+
+  Lord, let the hope of Christ’s resurrection encourage me when my own strength feels small. Help me to trust Your faithfulness in the places where I am still waiting, still learning, and still growing.
+
+  Lord, I joyfully submit to Your will for my life. I offer You my plans, my responsibilities, and the conversations that lie ahead. Help me to reflect Your love and power in all that I do.
+
+  May that love be present in the way I listen, in the patience I offer, and in the care I give. As I leave this time of prayer, help me to carry gratitude and hope into the ordinary moments of my day.
+
+  In Jesus’ name, Amen.
+
+  May the God of our Lord Jesus Christ, the Father of glory, give you the Spirit of wisdom and revelation, as you open the eyes of your heart to know Him.
+
+  Take a moment to rest in this blessing. Feel the hope of His calling resting on you. When you're ready, take a deep breath and gently return to the present moment.
 
 ## How to Use This Meditation
 
 You can use this in a few different ways:
 
 1. **Read it slowly**: Take your time with each section. Let the words sink in.
-2. **Listen to the audio**: I’ve recorded this with gentle tongue drum tones to help you relax. You can find it on my YouTube channel.
+2. **Listen to the audio**: Once I get this recorded and uploaded, you will be able to find it on my YouTube channel. <a href="https://www.youtube.com/@HealingPraises-snd" target="_blank">Watch on YouTube</a>
 3. **Journal after**: After you finish, spend a few minutes writing down any thoughts or feelings that came up. God often speaks in the quiet moments after we pray.
 
 I hope this meditation brings you peace and clarity. If it blesses you, I’d love to hear how God spoke to you through it. 
