@@ -2,7 +2,7 @@
 title: "Mild Sourdough with Healing Harmony Nutrient Mix"
 description: "A gentle, lightly tangy sourdough bread infused with Healing Harmony Nutrient Mix for steady energy."
 pubDate: 2026-12-17T12:00:00
-tags: ["bread", "sourdough", "whole-wheat"]
+tags: ["bread", "whole-wheat"]
 image:
   url: "/Sourdough.jpg"
   alt: "Loaf of mild healing sourdough"
