@@ -3,13 +3,18 @@ title: "The Secret to Spiritual Growth: A 3-Tier Strategy for Bible Study"
 description: "Discover the 3-tier strategy for Bible study that moves you from maintaining your faith to excelling in God's truth."
 pubDate: 2026-12-18T12:30:00
 author: "Healing Praises"
-tags: ["spiritual living", "bible study", "warrior notes", "tutorial"]
+tags: ["spiritual living", "warrior notes", "tutorial"]
 image:
   url: "/BibleStudyStrategy.jpg"
   alt: "Open Bible with a cup of tea and a pen"
 ---
 
-<img src="/BibleStudyStrategy.jpg" alt="Open Bible with a cup of tea and a pen" style="max-width: 300px; height: auto; display: block; margin: 0 auto; border-radius: 12px;" />
+<div style="display: flex; gap: 20px; align-items: center; margin-bottom: 1.5em;">
+  <img src="/BibleStudyStrategy.jpg" alt="Open Bible with a cup of tea and a pen" style="max-width: 150px; height: auto; border-radius: 8px;" />
+  <blockquote style="font-size: 1.1em; color: #613920; border-left: 4px solid #613920; padding: 0.5em 1em; margin: 0;">
+    "Thy word is a lamp unto my feet, and a light unto my path." — Psalms 119:105 (KJV)
+  </blockquote>
+</div>
 
 Have you ever felt that reading the scriptures now and again is enough? Before taking the "Days of Heaven on Earth" class from Warrior Notes School of Ministry, I had allowed myself to fall out of the habit of reading my scriptures. I was reminded of the importance of feeding my spirit daily and am feeling the benefits of daily study of the Word of God.
 
