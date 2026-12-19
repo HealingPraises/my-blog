@@ -21,36 +21,44 @@ This healthier version of chocolate chip pumpkin bread uses wholesome swaps like
 
 ## Ingredients
 
-- 4 ½ cups whole-wheat flour
-- 2 tsp baking soda
-- 1 ½ tsp sea salt
-- 2 tsp cinnamon, ground
-- 2 cups sucanat
-- 1 ½ cups unsweetened applesauce
-- 1 ½ cups olive oil
-- 4 eggs
-- 1 large can pumpkin
-- 1 cup dark chocolate chips
+- 2 C Whole-Wheat Flour
+- 1½ tsp Baking Soda
+- 1 tsp Baking Powder
+- 1½ tsp Sea Salt
+- 1½ tsp Cinnamon, ground
+- ½ tsp Allspice, ground
+- 1½ C Sucanat
+- 1 C Pumpkin, canned
+- ⅔ C Applesauce
+- ⅔ C Olive Oil
+- 3 Eggs, slightly beaten
+- ¾ C Dark Chocolate Chips
 
 ## Instructions
 
-1. Mix flour, baking soda, sea salt, cinnamon, and sucanat in a large bowl.
-2. Add remaining ingredients.
-3. Pour into three greased loaf pans.
-4. Bake at 350 °F for 1 hour.
+1. Preheat your oven to 350 °F. Grease and flour two 9×5 inch loaf pans.
+2. In a large bowl, whisk together the flour, baking soda, baking powder, sea salt, cinnamon, and allspice.
+3. In a separate large bowl, combine the Sucanat, pumpkin, applesauce, olive oil, and eggs. Mix until smooth.
+4. Add the dry ingredients to the wet ingredients and stir until just combined. Do not overmix.
+5. Fold in the dark chocolate chips.
+6. Divide the batter evenly between the two prepared loaf pans.
+7. Bake for 50–60 minutes, or until a toothpick inserted into the center comes out clean.
+8. Let the loaves cool in the pans for 10 minutes, then transfer to a wire rack to cool completely.
 
 ## Notes
 
-- **Sucanat:** This is a less-processed, natural sugar that retains molasses. It has a richer flavor than white sugar.
-- **Applesauce & Oil:** Using unsweetened applesauce *and* olive oil reduces the total fat content while keeping the bread moist.
-- **Dark Chocolate:** Dark chocolate chips have less sugar than milk chocolate and are higher in antioxidants.
+- **Don't overmix:** Stir just until the flour is incorporated. Overmixing makes bread tough.
+- **Dark chocolate:** Dark chocolate chips have less sugar than milk chocolate and are higher in antioxidants.
+- **Storage:** This bread stays moist for up to 4 days in an airtight container. You can also freeze slices for later.
+- **Variations:** Try adding ½ C chopped walnuts, ½ C raisins, or ½ C rolled oats for extra texture.
 
 ## Benefits
 
-- **Lower Fat —** Applesauce replaces some of the oil, reducing the fat content without sacrificing moisture.
-- **Less Processed Sugar —** Sucanat is a less-processed sweetener that retains some nutrients from the molasses.
-- **Antioxidants —** Dark chocolate chips offer more antioxidants than milk chocolate.
-- **Fiber-Rich —** Whole-wheat flour adds fiber to support digestion.
+- **Whole-Wheat Flour** — Adds fiber and nutrients that refined flours lack, helping keep you satisfied longer.
+- **Applesauce** — Reduces the total fat content while keeping the bread moist without adding sugar.
+- **Less Processed Sugar** — Sucanat is a less-processed sweetener that retains some nutrients from the molasses.
+- **Antioxidants** — Dark chocolate chips offer more antioxidants than milk chocolate.
+- **Warm Spices** — Cinnamon and allspice add flavor without calories and may help support healthy blood sugar levels.
 
 <hr style="border: none; border-top: 1px solid #613920; margin: 1.5em 0;">
 <p style="font-size: 0.8em; color: #B89880; margin-top: 20px; text-align: left;">Photo by Solange Brenis on Unsplash</p>
