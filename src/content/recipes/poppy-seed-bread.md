@@ -10,10 +10,10 @@ image:
 
 <div style="display: flex; gap: 20px; align-items: center;">
   <img src="/PoppySeedBread.jpg" alt="Cut loaf of golden poppy seed bread with a glaze drizzle" style="max-width: 150px; height: auto; display: block; border-radius: 12px;" />
-  <blockquote style="border-left: 4px solid #613920; padding: 0 0 0 16px; color: #613920; font-size: 1.1em; margin: 0;">
-    "Which glads the heart and brain: the God that maketh the grass to grow upon the mountains."
-    <br /><em>— Psalm 104:14 (KJV)</em>
-  </blockquote>
+ <blockquote style="border-left: 4px solid #613920; padding: 0 0 0 16px; color: #613920; font-size: 1.1em; margin: 0; font-style: italic;">
+  "Which glads the heart and brain: the God that maketh the grass to grow upon the mountains."
+  <br />— Psalm 104:14 (KJV)
+</blockquote>
 </div>
 
 <div style="max-width: 950px; margin: 0 auto; padding: 0 1em;">

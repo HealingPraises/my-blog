@@ -10,7 +10,7 @@ image:
 
 <div style="display: flex; gap: 20px; align-items: flex-start;">
   <img src="/CrescentRolls.jpg" alt="Golden homemade crescent rolls on a baking sheet" style="max-width: 150px; height: auto; border-radius: 12px;" />
-  <blockquote style="border-left: 4px solid #613920; color: #613920; margin: 0; padding-left: 15px;">
+  <blockquote style="border-left: 4px solid #613920; color: #613920; margin: 0; font-style: italic; padding-left: 15px;">
     "Wherefore do ye spend money for that which is not bread? and your labour for that which satisfieth not? hearken diligently unto me, and eat ye that which is good, and let your soul delight itself in fatness." — Isaiah 55:2
   </blockquote>
 </div>

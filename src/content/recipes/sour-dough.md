@@ -10,10 +10,10 @@ image:
 
 <div style="display: flex; gap: 20px; align-items: flex-start;">
   <img src="/Sourdough.jpg" alt="Loaf of mild healing sourdough" style="max-width: 150px; height: auto; display: block; margin: 0; border-radius: 12px;" />
-  <blockquote style="border-left: 4px solid #613920; padding: 0 0 0 60px; font-size: 1.25em; color: #613920; margin: 0;">
-    “Finally, brethren, whatsoever things are true, whatsoever things are honest, whatsoever things are just, whatsoever things are pure, whatsoever things are lovely, whatsoever things are of good report; if there be any virtue, and if there be any praise, think on these things.”
-    <br><strong>— Philippians 4:8 (KJV)</strong>
-  </blockquote>
+  <blockquote style="border-left: 4px solid #613920; padding: 0 0 0 60px; font-size: 1.25em; color: #613920; margin: 0; font-style: italic;">
+  "Finally, brethren, whatsoever things are true, whatsoever things are honest, whatsoever things are just, whatsoever things are pure, whatsoever things are lovely, whatsoever things are of good report; if there be any virtue, and if there be any praise, think on these things."
+  <br />— Philippians 4:8 (KJV)
+</blockquote>
 </div>
 
 This mild sourdough is perfect for those who want the digestive benefits of fermentation without the strong tang. Infused with Healing Harmony Nutrient Mix, it brings silica, inositol, and turmeric to your table.

@@ -10,10 +10,10 @@ image:
 
 <div style="display: flex; gap: 20px; align-items: center;">
   <img src="/ZucchiniBread.jpg" alt="Slices of moist zucchini bread with pecans" style="max-width: 150px; height: auto; display: block; border-radius: 12px;" />
-  <blockquote style="border-left: 4px solid #613920; padding: 0 0 0 16px; color: #613920; font-size: 1.1em; margin: 0;">
-    "I can do all things through Christ which strengtheneth me."
-    <br /><em>— Philippians 4:13 (KJV)</em>
-  </blockquote>
+  <blockquote style="border-left: 4px solid #613920; padding: 0 0 0 16px; color: #613920; font-size: 1.1em; margin: 0; font-style: italic;">
+  "I can do all things through Christ which strengtheneth me."
+  <br />— Philippians 4:13 (KJV)
+</blockquote>
 </div>
 
 <div style="max-width: 950px; margin: 0 auto; padding: 0 1em;">

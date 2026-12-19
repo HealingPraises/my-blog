@@ -10,7 +10,7 @@ image:
 
 <div style="display: flex; gap: 20px; align-items: flex-start;">
   <img src="/LemonBread.jpg" alt="Freshly baked lemon bread drizzled with glaze" style="max-width: 150px; height: auto; border-radius: 12px;" />
-  <blockquote style="border-left: 4px solid #613920; color: #613920; margin: 0; padding-left: 15px;">
+  <blockquote style="border-left: 4px solid #613920; color: #613920; margin: 0; font-style: italic; padding-left: 15px;">
     "He maketh me to lie down in green pastures: he leadeth me beside the still waters." — Psalm 23:2
   </blockquote>
 </div>

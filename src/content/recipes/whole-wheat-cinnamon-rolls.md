@@ -11,7 +11,7 @@ image:
 <div style="display: flex; gap: 20px; align-items: center; margin: 20px 0;">
   <img src="/CinnamonRolls.jpg" alt="Freshly baked whole-wheat cinnamon rolls" style="max-width: 150px; height: auto; border-radius: 12px;" />
   <blockquote style="border-left: 4px solid #613920; color: #613920; padding-left: 15px; margin: 0; font-style: italic;">
-    "O taste, and see that the LORD is good: blessed is the man that trusteth in him." â€” Psalm 34:8 (KJV)
+    "O taste, and see that the LORD is good: blessed is the man that trusteth in him." — Psalm 34:8 (KJV)
   </blockquote>
 </div>
 
