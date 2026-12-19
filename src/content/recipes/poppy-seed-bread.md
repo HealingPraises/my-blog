@@ -33,8 +33,7 @@ A simple, nourishing poppy seed bread for your table. I've always loved poppy se
 - 1½ tsp Sea Salt
 - 1½ T Poppy Seed
 - 1½ tsp Almond Extract
-- 1 C sifted Whole-Wheat Flour
-- 1 C sifted All-Purpose Flour
+- 2 C sifted Soft White Wheat Flour
 - 1½ tsp Baking Powder
 - 1½ tsp Vanilla
 - ½ tsp Butter, melted
@@ -66,7 +65,6 @@ A simple, nourishing poppy seed bread for your table. I've always loved poppy se
 - **Don't skip the rest:** Letting the bread cool in the pan for 10 minutes helps it set so it doesn't fall apart when you move it.
 - **Fresh orange zest makes a difference:** It adds a bright, natural flavor that complements the poppy seeds beautifully.
 - **Storage:** This bread stays moist for up to 4 days in an airtight container. You can also freeze slices for later.
-- **All-purpose flour:** I keep 1 C as all-purpose to ensure the bread stays light. The whole-wheat flour does the heavy lifting for nutrition, but too much can make bread dense.
 
 ## Benefits
 
