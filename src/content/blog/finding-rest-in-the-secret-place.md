@@ -3,7 +3,7 @@ title: "Finding Rest in the Secret Place of the Most High"
 description: "A guided meditation to help you rest in God's presence, release your worries, and find peace in the Secret Place of the Most High."
 pubDate: 2026-12-18T12:00:00
 author: "Healing Praises"
-tags: ["meditation", "prayer", "rest", "secret place", "spiritual warfare"]
+tags: ["meditation", "prayer", "spiritual living", "warrior notes", "sound healing"]
 image:
   url: "/SecretPlace.jpg"
   alt: "A peaceful scene representing the Secret Place of the Most High"

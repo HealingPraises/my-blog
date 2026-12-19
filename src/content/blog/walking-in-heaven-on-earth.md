@@ -3,7 +3,7 @@ title: "Walking in Heaven on Earth: Reflections on Warrior Notes Class"
 description: "A personal reflection on walking in spiritual authority, renewing the soul, and experiencing the promise of healing and prosperity."
 pubDate: 2026-12-16T12:00:00
 author: "Healing Praises"
-tags: ["spiritual living", "warrior notes", "prayer"]
+tags: ["spiritual living", "warrior notes"]
 image:
   url: "/DaysofHeaven.png"
   alt: "Heaven shining down on person"
