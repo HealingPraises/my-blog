@@ -26,26 +26,26 @@ A simple, nourishing poppy seed bread for your table. I've always loved poppy se
 
 **For the Bread:**
 
-- 3 Eggs
-- ¾ C Olive Oil
-- 1½ C Sucanat
-- 1½ C Milk
-- 1½ tsp Sea Salt
-- 1½ T Poppy Seed
-- 1½ tsp Almond Extract
-- 2 C sifted Soft White Wheat Flour
-- 1½ tsp Baking Powder
-- 1½ tsp Vanilla
-- ½ tsp Butter, melted
+- 3 eggs
+- ¾ C olive oil
+- 1½ C sucanat
+- 1½ C milk
+- 1½ tsp sea salt
+- 1½ T poppy seed
+- 1½ tsp almond extract
+- 2 C sifted soft white wheat flour
+- 1½ tsp baking powder
+- 1½ tsp vanilla
+- ½ tsp butter, melted
 
 **For the Glaze:**
 
-- ¼ C Orange Juice (fresh squeezed)
-- ½ C Sucanat
-- ½ tsp Vanilla
-- ½ tsp Almond Extract
-- ½ tsp Butter, melted
-- Zest of 1 Orange
+- ¼ C orange juice (fresh squeezed)
+- ½ C sucanat
+- ½ tsp vanilla
+- ½ tsp almond extract
+- ½ tsp butter, melted
+- zest of 1 orange
 
 ## Instructions
 

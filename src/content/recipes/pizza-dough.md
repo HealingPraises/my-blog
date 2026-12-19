@@ -20,13 +20,13 @@ A simple, homemade whole-wheat pizza dough recipe that  I got from my sister man
 *by Healing Praises*
 
 ## Ingredients
-- 1 T Yeast
-- 1 C Water
-- 1 T Olive Oil
-- 2 ½-3 C Whole-Wheat Flour
-- ¼ tsp Sea Salt
-- ¼ tsp Oregano
-- ¼ tsp Garlic Salt
+- 1 T yeast
+- 1 C water
+- 1 T olive oil
+- 2 ½-3 C whole-wheat flour
+- ¼ tsp sea salt
+- ¼ tsp oregano
+- ¼ tsp garlic salt
 
 ## Instructions
 1. Mix the yeast, water, and olive oil in a bowl.

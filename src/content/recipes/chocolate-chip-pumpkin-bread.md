@@ -21,24 +21,24 @@ This healthier version of chocolate chip pumpkin bread uses wholesome swaps like
 
 ## Ingredients
 
-- 2 C Whole-Wheat Flour
-- 1½ tsp Baking Soda
-- 1 tsp Baking Powder
-- 1½ tsp Sea Salt
-- 1½ tsp Cinnamon, ground
-- ½ tsp Allspice, ground
-- 1½ C Sucanat
-- 1 C Pumpkin, canned
-- ⅔ C Applesauce
-- ⅔ C Olive Oil
-- 3 Eggs, slightly beaten
-- ¾ C Dark Chocolate Chips
+- 2 C whole-wheat flour
+- 1½ tsp baking soda
+- 1 tsp baking powder
+- 1½ tsp sea salt
+- 1½ tsp cinnamon, ground
+- ½ tsp allspice, ground
+- 1½ C sucanat
+- 1 C pumpkin, canned
+- ⅔ C applesauce
+- ⅔ C olive oil
+- 3 eggs, slightly beaten
+- ¾ C dark chocolate chips
 
 ## Instructions
 
 1. Preheat your oven to 350 °F. Grease and flour two 9×5 inch loaf pans.
 2. In a large bowl, whisk together the flour, baking soda, baking powder, sea salt, cinnamon, and allspice.
-3. In a separate large bowl, combine the Sucanat, pumpkin, applesauce, olive oil, and eggs. Mix until smooth.
+3. In a separate large bowl, combine the sucanat, pumpkin, applesauce, olive oil, and eggs. Mix until smooth.
 4. Add the dry ingredients to the wet ingredients and stir until just combined. Do not overmix.
 5. Fold in the dark chocolate chips.
 6. Divide the batter evenly between the two prepared loaf pans.

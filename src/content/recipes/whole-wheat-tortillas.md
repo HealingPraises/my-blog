@@ -2,7 +2,7 @@
 title: "Whole-Wheat Tortillas"
 description: "Simple, soft whole-wheat tortillas made with wholesome ingredients. Perfect for tacos, burritos, or warm wraps."
 pubDate: 2026-12-19T12:30:00
-tags: ["bread", "tortillas", "whole-wheat", "healthy baking"]
+tags: ["bread","whole-wheat"]
 image:
   url: "/Tortillas.jpg"
   alt: "Stack of warm whole-wheat tortillas"
@@ -24,11 +24,11 @@ A simple, wholesome tortilla recipe for your table.
 
 ## Ingredients
 
-- 2 C Whole-Wheat Flour
-- 1½ tsp Baking Powder
-- 1 tsp Sea Salt
-- 2 tsp Olive Oil
-- ¾ C Lukewarm Water
+- 2 C whole-wheat flour
+- 1½ tsp baking powder
+- 1 tsp sea salt
+- 2 tsp olive oil
+- ¾ C lukewarm water
 
 ## Instructions
 
