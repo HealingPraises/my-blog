@@ -1,28 +1,24 @@
 ---
-title: "Healthier Poppy Seed Bread"
+title: "Poppy Seed Bread"
 description: "A moist, delicious poppy seed bread made with whole-wheat flour, less sugar, and less oil. Perfect for breakfast or snacking."
-pubDate: 2026-12-20T12:00:00
-tags: ["bread", "breakfast", "whole-wheat", "poppy seed", "healthy baking"]
+pubDate: 2026-12-19T12:00:00
+tags: ["bread", "breakfast", "whole-wheat"]
 image:
   url: "/PoppySeedBread.jpg"
-  alt: "Two loaves of golden poppy seed bread with a glaze drizzle"
+  alt: " Cut loaf of golden poppy seed bread with a glaze drizzle"
 ---
 
-<div style="display: flex; gap: 20px; align-items: flex-start;">
-  <img src="/PoppySeedBread.jpg" alt="Two loaves of golden poppy seed bread with a glaze drizzle" style="max-width: 150px; height: auto; display: block; border-radius: 12px;" />
+<div style="display: flex; gap: 20px; align-items: center;">
+  <img src="/PoppySeedBread.jpg" alt="Cut loaf of golden poppy seed bread with a glaze drizzle" style="max-width: 150px; height: auto; display: block; border-radius: 12px;" />
   <blockquote style="border-left: 4px solid #613920; padding: 0 0 0 16px; color: #613920; font-size: 1.1em; margin: 0;">
     "Which glads the heart and brain: the God that maketh the grass to grow upon the mountains."
     <br /><em>— Psalm 104:14 (KJV)</em>
   </blockquote>
 </div>
 
-<div style="max-width: 950px; margin: 1em auto 2em auto; padding: 0 1em;">
-   <p style="font-size: 0.7em; color: #B89880; text-align: left; padding-left: 16px;">Photo by Gaby Yerden on Unsplash</p>
-</div>
-
 <div style="max-width: 950px; margin: 0 auto; padding: 0 1em;">
 
-I've always loved poppy seed bread, but I wanted a version that felt a little more nourishing without sacrificing that moist, sweet taste my family knows and loves. This version uses whole-wheat flour, less oil, and less sugar, but it still turns out incredibly tender and flavorful.
+A simple, nourishing poppy seed bread for your table. I've always loved poppy seed bread, but I wanted a version that felt a little more nourishing without sacrificing that moist, sweet taste. This version uses whole-wheat flour, less oil, and less sugar, but it still turns out incredibly tender and flavorful.
 
 *by Healing Praises*
 
@@ -74,18 +70,13 @@ I've always loved poppy seed bread, but I wanted a version that felt a little mo
 
 ## Benefits
 
-- **Whole-Wheat Flour** — Adds fiber and nutrients that refine flours lack, helping keep you satisfied longer.
+- **Whole-Wheat Flour** — Adds fiber and nutrients that refined flours lack, helping keep you satisfied longer.
 - **Less Sugar** — Cutting back on sugar reduces empty calories while still allowing the natural sweetness of the bread and glaze to shine.
 - **Olive Oil** — A heart-healthy fat that keeps the bread moist and adds antioxidants compared to butter or shortening.
 - **Orange Zest** — Adds flavor without calories, and contains vitamin C and compounds that support immunity.
 
 </div>
 
-<div style="max-width: 950px; margin:1em auto 2em; padding:0 1em;">
-  <hr style="border:none; border-top:1px solid #613920; margin:0.5em 0;">
-  <h3 style="color:#613920; font-size:1.2em; text-align:left; margin:16px 0;">More Recipes</h3>
-  <ul style="list-style:none; padding:0; margin:0; color:#613920;">
-    <li style="margin-bottom:8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/healing-recipes/" style="color:#613920; font-weight:normal; text-decoration:underline;">All Healing Recipes</a></li>
-  </ul>
+<div style="max-width: 950px; margin: 1em auto 2em auto; padding: 0 1em;">
+   <p style="font-size: 0.7em; color: #B89880; text-align: left; padding-left: 16px;">Photo by Gaby Yerden on Unsplash</p>
 </div>
-
