@@ -8,17 +8,16 @@ image:
   alt: "Golden cornbread in a cast iron skillet"
 ---
 
-<div style="display: inline-block; vertical-align: top;">
-  <img src="/Cornbread.jpg" alt="Golden cornbread in a cast iron skillet" style="max-width: 150px; height: auto; border-radius: 12px;" />
-</div>
-
-<div style="display: inline-block; vertical-align: top; margin-left: 20px; max-width: 700px;">
-  <div style="border-left: 4px solid #613920; padding-left: 15px; color: #613920; font-style: italic; font-size: 1.1em; line-height: 1.4;">
-    "The LORD will give strength unto his people; the LORD will bless his people with peace." — Psalm 29:11
+<div style="display: flex; align-items: center; gap: 20px; margin-bottom: 20px;">
+  <div style="text-align: center;">
+    <img src="/Cornbread.jpg" alt="Golden cornbread in a cast iron skillet" style="max-width: 150px; height: auto; border-radius: 12px;" />
   </div>
+  <blockquote style="margin: 0; padding: 0 0 0 20px; border-left: 4px solid #613920; font-style: italic; color: #613920;">
+    "The LORD will give strength unto his people; the LORD will bless his people with peace." — Psalm 29:11 (KJV)
+  </blockquote>
 </div>
 
-<div style="clear: both;"></div>
+<div style="max-width: 950px; margin: 0 auto; padding: 0 1em;">
 
 A simple, moist cornbread that goes with everything.
 
@@ -62,4 +61,4 @@ A simple, moist cornbread that goes with everything.
 - **Versatile Side** — Good with chili, soup, or just plain with butter.
 
 <hr style="border: none; border-top: 1px solid #613920; margin: 1.5em 0;">
-<p style="font-size: 0.8em; color: #B89880; text-align: left;">Photo by David Trinks on Unsplash</p>
+<p style="font-size: 0.7em; color: #B89880; text-align: left;">Photo by David Trinks on Unsplash</p>

@@ -10,7 +10,7 @@ image:
 
 <div style="display: flex; gap: 20px; align-items: center; margin: 20px 0;">
   <img src="/ChocolateChipPumpkinBread.jpg" alt="Freshly baked chocolate chip pumpkin bread" style="max-width: 150px; height: auto; border-radius: 12px;" />
-  <blockquote style="border-left: 4px solid #613920; color: #613920; padding-left: 15px; margin: 0; font-style: italic;">
+ <blockquote style="margin: 0; padding: 0 0 0 20px; border-left: 4px solid #613920; font-style: italic; color: #613920;">
     "And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God." — Romans 12:2 (KJV)
   </blockquote>
 </div>

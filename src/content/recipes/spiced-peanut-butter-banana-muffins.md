@@ -13,7 +13,7 @@ image:
     <img src="/BananaMuffins.jpg" alt="Golden brown peanut butter banana muffins" style="max-width: 150px; height: auto; border-radius: 12px;" />
   </div>
   <blockquote style="margin: 0; padding: 0 0 0 20px; border-left: 4px solid #613920; font-style: italic; color: #613920;">
-    "For thou shalt eat the labour of thine hands: happy shalt thou be, and it shall be well with thee." — Psalm 128:2 (KJV)
+    "A merry heart doeth good like a medicine: but a broken spirit drieth the bones." — Proverbs 17:22 (KJV)
   </blockquote>
 </div>
 

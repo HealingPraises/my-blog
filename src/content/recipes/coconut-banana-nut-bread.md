@@ -11,8 +11,7 @@ image:
 <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 20px;">
   <div style="text-align: center;">
     <img src="/CoconutBananaBread.jpg" alt="Sliced whole-wheat banana bread with coconut and nuts" style="max-width: 150px; height: auto; border-radius: 12px;" />
-  </div>
-  <blockquote style="margin: 0; padding: 0 0 0 20px; border-left: 4px solid #613920; font-style: italic; color: #613920;">
+ <blockquote style="margin: 0; padding: 0 0 0 20px; border-left: 4px solid #613920; font-style: italic; color: #613920;">
     "And the beauty of the Lord our God be upon us: and establish thou the work of our hands upon us; yea, the work of our hands establish thou it." — Psalm 90:17 (KJV)
   </blockquote>
 </div>
