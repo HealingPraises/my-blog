@@ -10,7 +10,7 @@ image:
 
 <div style="display: flex; gap: 20px; align-items: center;">
   <img src="/RosemaryLemon.png" alt="Glass of green morning elixir with lemon" style="max-width: 150px; height: auto; display: block; margin: 0; border-radius: 12px;" />
- <blockquote style="border-left: 4px solid #613920; padding: 0 0 0 60px; font-size: 1.25em; color: #613920; margin: 0; font-style: italic;">
+ <blockquote style="border-left: 4px solid #613920; padding: 0 0 0 40px; font-size: 1.25em; color: #613920; margin: 0; font-style: italic;">
   "Thy word is a lamp unto my feet, and a light unto my path."
   <br />— Psalm 119:105 (KJV)
 </blockquote>

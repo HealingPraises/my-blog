@@ -12,7 +12,7 @@ image:
 <div style="display: flex; gap: 20px; align-items: center; margin-bottom: 1.5em;">
   <img src="/BibleStudyStrategy.jpg" alt="Open Bible with a cup of tea and a pen" style="max-width: 150px; height: auto; border-radius: 8px;" />
   <blockquote style="font-size: 1.1em; color: #613920; border-left: 4px solid #613920; padding: 0.5em 1em; margin: 0;">
-    "Thy word is a lamp unto my feet, and a light unto my path." — Psalms 119:105 (KJV)
+    "Thy word is a lamp unto my feet, and a light unto my path." — <br> Psalms 119:105 (KJV)
   </blockquote>
 </div>
 

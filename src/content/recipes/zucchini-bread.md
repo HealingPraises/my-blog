@@ -11,7 +11,7 @@ image:
 <div style="display: flex; gap: 20px; align-items: center;">
   <img src="/ZucchiniBread.jpg" alt="Slices of moist zucchini bread with pecans" style="max-width: 150px; height: auto; display: block; border-radius: 12px;" />
   <blockquote style="border-left: 4px solid #613920; padding: 0 0 0 16px; color: #613920; font-size: 1.1em; margin: 0; font-style: italic;">
-  "I can do all things through Christ which strengtheneth me." <br> — Philippians 4:13 (KJV)
+  "I can do all things through Christ which strengtheneth me." — <br> Philippians 4:13 (KJV)
 </blockquote>
 </div>
 

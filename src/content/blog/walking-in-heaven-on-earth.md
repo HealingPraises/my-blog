@@ -9,7 +9,7 @@ image:
   alt: "Heaven shining down on person"
 ---
 
-<div style="display: flex; gap: 20px; align-items: flex-start;">
+<div style="display: flex; gap: 20px; align-items: center;">
   <img src="/DaysofHeaven.png" alt="Heaven shining down on person" style="max-width: 150px; height: auto; border-radius: 12px;" />
   <blockquote style="border-left: 4px solid #613920; padding-left: 1em; color: #613920; font-style: italic; margin: 0;">
     Thou wilt keep him in perfect peace, whose mind is stayed on thee: because he trusteth in thee. — Isaiah 26:3 (KJV)

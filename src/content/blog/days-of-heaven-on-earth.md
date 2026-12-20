@@ -13,14 +13,10 @@ image:
   <div style="text-align: center;">
     <img src="/DaysofHeaven.png" alt="Heaven shining down on person" style="max-width: 150px; height: auto; display: block; margin: 0 auto; border-radius: 12px;" />
   </div>
-  <blockquote style="margin: 0; padding: 0 0 0 20px; border-left: 4px solid #613920; font-style: italic; color: #613920;">
-    “All things are lawful for me, but all things are not expedient: all things are lawful for me, but all things edify not.” — 1 Corinthians 10:23 (KJV)
+  <blockquote style="margin: 0; padding: 0 0 0 20px; border-left: 4px solid #613920; font-style: italic; color: #613920; font-size: 1.25em;">
+    "All things are lawful for me, but all things are not expedient: all things are lawful for me, but all things edify not." — 1 Corinthians 10:23 (KJV)
   </blockquote>
 </div>
-
-
-
-
 I recently completed Level 1 of the **Warrior Notes School of Ministry** class entitled *Days of Heaven on Earth*. Here's what stood out to me.
 
 ## The Core Teaching
