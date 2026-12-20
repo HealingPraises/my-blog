@@ -2,7 +2,7 @@
 title: "Southern-Style Cornbread"
 description: "A moist, slightly sweet cornbread made with cornmeal, sour cream, and butter."
 pubDate: 2026-12-19T12:59:00
-tags: ["bread", "cornbread", "baked goods", "side dish"]
+tags: ["bread", "side dish", "whole-wheat"]
 image:
   url: "/Cornbread.jpg"
   alt: "Golden square of moist cornbread with a buttery crust"
