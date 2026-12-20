@@ -8,7 +8,7 @@ image:
   alt: "Rolling out homemade pizza dough on a floured surface"
 ---
 
-<div style="display: flex; gap: 20px; margin-top: 20px; align-items: flex-start;">
+<div style="display: flex; gap: 20px; margin-top: 20px; align-items: center;">
   <img src="/PizzaDough.jpg" alt="Rolling out homemade pizza dough on a floured surface" style="max-width: 150px; height: auto; border-radius: 12px;" />
   <blockquote style="border-left: 4px solid #613920; padding: 0 0 0 20px; margin: 0; font-size: 1.1em; color: #613920; font-style: italic;">
     "Who giveth food unto all flesh: for his mercy endureth for ever." — Psalm 136:25 (KJV)

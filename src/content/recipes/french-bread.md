@@ -11,8 +11,7 @@ image:
 <div style="display: flex; gap: 20px; align-items: center;">
   <img src="/FrenchBread.jpg" alt="Four loaves of golden whole-wheat french bread" style="max-width: 150px; height: auto; display: block; border-radius: 12px;" />
   <blockquote style="border-left: 4px solid #613920; padding: 0 0 0 16px; color: #613920; font-size: 1.1em; margin: 0;">
-    "The LORD is my shepherd; I shall not want."
-    <br /><em>— Psalm 23:1 (KJV)</em>
+    "The LORD is my shepherd; I shall not want." — Psalm 23:1 (KJV)
   </blockquote>
 </div>
 

@@ -11,8 +11,7 @@ image:
 <div style="display: flex; gap: 20px; align-items: center;">
   <img src="/Cornbread.jpg" alt="Golden square of moist cornbread with a buttery crust" style="max-width: 150px; height: auto; display: block; border-radius: 12px;" />
   <blockquote style="border-left: 4px solid #613920; padding: 0 0 0 16px; color: #613920; font-size: 1.1em; margin: 0; font-style: italic;">
-    "The LORD is my strength and my shield; my heart trusted in him, and I am helped: therefore my heart greatly rejoiceth; and with my song will I praise him."
-    <br />—  Psalm 28:7 (KJV)
+    "The LORD is my strength and my shield; my heart trusted in him, and I am helped: therefore my heart greatly rejoiceth; and with my song will I praise him." —  Psalm 28:7 (KJV)
   </blockquote>
 </div>
 

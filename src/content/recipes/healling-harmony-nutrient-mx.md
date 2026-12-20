@@ -10,9 +10,8 @@ image:
 
 <div style="display: flex; gap: 20px; align-items: flex-start;">
   <img src="/NutrientMix.jpg" alt="Cup of Healing Harmony Nutrient Mix" style="max-width: 150px; height: auto; display: block; margin: 0; border-radius: 12px;" />
-  <<blockquote style="border-left: 4px solid #613920; padding: 0 0 0 60px; font-size: 1.25em; color: #613920; margin: 0; font-style: italic;">
-  "Fear thou not; for I am with thee: be not dismayed; for I am thy God: I will strengthen thee; yea, I will help thee; yea, I will uphold thee with the right hand of my righteousness."
-  <br />— Isaiah 41:10 (KJV)
+  <blockquote style="border-left: 4px solid #613920; padding: 0 0 0 40px; font-size: 1.25em; color: #613920; margin: 0; font-style: italic;">
+  "Fear thou not; for I am with thee: be not dismayed; for I am thy God: I will strengthen thee; yea, I will help thee; yea, I will uphold thee with the right hand of my righteousness." — Isaiah 41:10 (KJV)
 </blockquote>
 </div>
 

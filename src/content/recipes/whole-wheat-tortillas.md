@@ -11,8 +11,7 @@ image:
 <div style="display: flex; gap: 20px; align-items: center;">
   <img src="/Tortillas.jpg" alt="Stack of warm whole-wheat tortillas" style="max-width: 150px; height: auto; display: block; border-radius: 12px;" />
  <blockquote style="border-left: 4px solid #613920; padding: 0 0 0 16px; color: #613920; font-size: 1.1em; margin: 0; font-style: italic;">
- "Behold, I send you grain, and wine, and oil, and ye shall be satisfied with the fruit of the land."
-  <br />— Jeremiah 31:12 (KJV)
+ "Behold, I send you grain, and wine, and oil, and ye shall be satisfied with the fruit of the land." — Jeremiah 31:12 (KJV)
 </blockquote>
 </div>
 

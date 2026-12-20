@@ -10,7 +10,7 @@ image:
 
 <div style="display: flex; gap: 20px; align-items: center; margin: 20px 0;">
   <img src="/WholeWheatBread.jpg" alt="Freshly baked whole-wheat bread loaf" style="max-width: 150px; height: auto; border-radius: 12px;" />
-  <blockquote style="border-left: 4px solid #613920; color: #613920; padding-left: 15px; margin: 0; font-style: italic;">
+  <blockquote style="border-left: 4px solid #613920; color: #613920; padding-left: 25px; padding-right: 15px; max-width: 750px; margin: 0; font-style: italic;">
     "And God said, Behold, I have given you every herb bearing seed, which is upon the face of all the earth, and every tree, in the which is the fruit of a tree yielding seed; to you it shall be for meat." — Genesis 1:29 (KJV)
   </blockquote>
 </div>
