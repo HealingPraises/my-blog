@@ -111,8 +111,8 @@ blockquote {
 	font-size: 1.25em;
 }
 hr {
-	border: none;
-	border-top: 1px solid rgb(var(--gray-light));
+  border: none;
+  border-top: 1px solid #613920;
 }
 @media (max-width: 720px) {
 	body {

@@ -27,13 +27,7 @@ const { title, description, pubDate, updatedDate, heroImage, author } = Astro.pr
     gap: 0.5em;
     margin-bottom: 1.5em;
 			}
-			.post-header .hero-image img {
-				width: 150px;
-				height: 150px;
-				object-fit: cover;
-				border-radius: 12px;
-				box-shadow: var(--box-shadow);
-			}
+			
 			.post-header .title {
 				text-align: center;
 				line-height: 1;
@@ -46,14 +40,19 @@ const { title, description, pubDate, updatedDate, heroImage, author } = Astro.pr
 				margin-bottom: 0.5em;
 				color: #3A1F0D;
 			}
+			.byline {
+				color: #3A1F0D;
+				font-size: 1em;
+				margin: 0.5em 0;
+			}
 			.last-updated-on {
 				font-style: italic;
 			}
 			hr {
-  border: none;
-  border-top: 1px solid #613920;
-  margin: 0.5em 0;
-}
+				border: none;
+				border-top: 2px solid #613920 !important;
+				margin: 0.5em 0;
+			}
 			.prose {
 				width: 950px;
 				max-width: calc(100% - 2em);
@@ -69,17 +68,13 @@ const { title, description, pubDate, updatedDate, heroImage, author } = Astro.pr
 		<main>
 			<article data-pagefind-body>   
 				<div class="post-header">
-					{heroImage && (
-						<div class="hero-image">
-							<Image width={510} height={510} src={heroImage} alt="" />
-						</div>
-					)}
-					<div class="title">
+					
+										<div class="title">
 						<div class="date">
 							<FormattedDate date={pubDate} />
-							{author && <> — {author}</>}
 						</div>
 						<h1>{title}</h1>
+						<p class="byline" style="color: #3A1F0D; font-size: 0.9em; margin: 0.5em 0;">by {author}</p>
 						<hr />
 					</div>
 				</div>

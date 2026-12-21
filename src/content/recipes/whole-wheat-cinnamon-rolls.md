@@ -36,7 +36,7 @@ These whole-wheat cinnamon rolls are warm, soft, and perfect for a peaceful morn
 - ½ C sugar
 - ½ C butter, melted
 - ¼ C flour
-- 1½ T cinnamon, ground
+- 2 T cinnamon, ground
 
 **Caramel Glaze**
 - ½ C evaporated milk

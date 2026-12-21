@@ -1,0 +1,153 @@
+---
+import BaseHead from '../../components/BaseHead.astro';
+import Footer from '../../components/Footer.astro';
+import Header from '../../components/Header.astro';
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <BaseHead title="About | Healing Praises" description="Learn about Healing Praises — Christian sound healing songs, meditations, and wellness resources." />
+    <style>
+      main {
+        width: 960px;
+      }
+      .about-content {
+        max-width: 950px;
+        margin: 0 auto;
+        padding: 2em 1em;
+      }
+      .about-content h1 {
+        color: #613920;
+        font-size: 2.5em;
+        margin-bottom: 0.5em;
+        text-align: center;
+      }
+      .about-content p {
+        margin-bottom: 1.5em;
+        line-height: 1.8;
+      }
+      .about-content h2 {
+        color: #613920;
+        font-size: 1.8em;
+        margin-top: 2em;
+        margin-bottom: 0.5em;
+      }
+      .about-content a {
+        color: #613920;
+        text-decoration: underline;
+      }
+      .about-content a:hover {
+        color: #3A1F0D;
+      }
+      .about-image {
+        text-align: center;
+        margin: 2em 0;
+      }
+      .about-image img {
+        max-width: 300px;
+        height: auto;
+        border-radius: 12px;
+        box-shadow: var(--box-shadow);
+      }
+      blockquote {
+        border-left: 4px solid #613920;
+        padding: 0 0 0 60px;
+        margin: 2em 0;
+        font-size: 1.25em;
+        color: #613920;
+        font-style: italic;
+      }
+      @media (max-width: 720px) {
+        main {
+          padding: 1em;
+        }
+        .about-content h1 {
+          font-size: 2em;
+        }
+        blockquote {
+          padding-left: 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <Header />
+    <main>
+      <div class="about-content">
+
+        <h1>About Healing Praises</h1>
+
+        <div class="about-image">
+          <img src="/ProfilePicture.png" alt="Healing Praises sound healing music and meditation" />
+        </div>
+
+        <p>
+          Welcome to Healing Praises!
+          I create Christian sound healing music and meditations for the Healing Praises YouTube channel.
+          I am so glad you are here.
+        </p>
+
+        <p>
+          I believe that God speaks to us in many beautiful ways — through His Word, through prayer, and yes, even through sound.
+        </p>
+
+        <p>
+          I am working on a collection of music and meditations that are rooted in Scripture.
+          I believe they can help create an atmosphere where God's presence can be felt deeply.
+        </p>
+
+        <h2>What You'll Find Here</h2>
+
+        <p>
+          This <a href="/blog/">blog section</a> is a companion to my YouTube channel.
+          Here, I share deeper thoughts about the topics explored in my videos — faith, prayer, spiritual growth, and the beautiful intersection of God's healing power with the wellness practices used in my music.
+        </p>
+
+        <p>
+          My <a href="/recipes/">recipes section</a> includes wholesome, faith-inspired recipes and wellness remedies.
+        </p>
+
+        <p>
+          My <a href="/resources/">resources section</a> contains compiled scriptures, definitions from my ministry studies, and other things that will follow over time to support your walk in faith.
+        </p>
+
+        <h2>My Journey with Warrior Notes</h2>
+
+        <p>
+          I am currently studying at the <a href="https://www.warriornotesschool.com" target="_blank">Warrior Notes School of Ministry</a>, where I'm deepening my understanding of Scripture and spiritual warfare.
+          Much of my blog content comes from what I'm learning in these courses — I love sharing these insights with you because they've transformed my own walk with the Lord.
+        </p>
+
+        <h2>A Prayer for You</h2>
+
+        <p>
+          Whatever you're facing today — anxiety, sickness, restlessness, or just the weariness of life — I pray that the music, words, and recipes here bring you a measure of the peace that surpasses all understanding.
+          May you feel God's loving presence wrapping around you like a warm blanket, just as the gentle tones of these instruments can wrap around your mind and soul.
+        </p>
+
+        <blockquote>
+          "The LORD thy God in the midst of thee is mighty; he will save, he will rejoice over thee with joy; he will rest in his love, he will joy over thee with singing." — Zephaniah 3:17
+        </blockquote>
+
+        <p>
+          Thank you for being here.
+          I'm so glad our paths crossed.
+        </p>
+
+        <p style="text-align: center; margin-top: 2em;">
+          — Healing Praises
+        </p>
+
+        <hr style="border: none; border-top: 1px solid #613920; margin: 2em 0;" />
+
+        <p style="text-align: center; font-size: 0.9em;">
+          Get in touch:
+          <a href="mailto:HealingPraises@proton.me">HealingPraises@proton.me</a>
+        </p>
+
+      </div>
+    </main>
+    <Footer />
+  </body>
+</html>
