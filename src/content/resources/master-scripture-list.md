@@ -1,5 +1,5 @@
 ---
-title: "Master Scripture List"
+title: "Master Scripture List (KJV)"
 description: "A comprehensive compilation of foundational scriptures based on the Warrior Notes School of Ministry classes I have taken."
 pubDate: 2026-12-20T12:00:00
 author: "Healing Praises"
@@ -28,13 +28,13 @@ image:
 
 **1 Corinthians 2:9–10** — *"But as it is written, Eye hath not seen, nor ear heard, neither have entered into the heart of man, the things which God hath prepared for them that love him. But God hath revealed them unto us by his Spirit: for the Spirit searcheth all things, yea, the deep things of God."*
 
-**1 Corinthians 2:10–16** — *"But God hath revealed them unto us by his Spirit: for the Spirit searcheth all things, yea, the deep things of God. For what man knoweth the things of a man, save the spirit of man which is in him? even so the things of God knoweth no man, but the Spirit of God. Now we have received, not the spirit of the world, but the spirit which is of God; that we might know the things that are freely given to us of God. Which things also we speak, not in the words which man's wisdom teacheth, but which the Holy Ghost teacheth; comparing spiritual things with spiritual. But the natural man receiveth not the things of the Spirit of God: for they are foolishness unto him: neither can he know them, because they are spiritually discerned. But he that is spiritual judgeth all things, yet he himself is judged of no man. For who hath known the mind of the Lord, that he may instruct him? But we have the mind of Christ."*
-
-**1 Corinthians 2:11–12** — *"For what man knoweth the things of a man, save the spirit of man which is in him? even so the things of God knoweth no man, but the Spirit of God. Now we have received, not the spirit of the world, but the Spirit which is of God; that we might know the things that are freely given to us of God."*
+**1 Corinthians 2:11–12** — *"For what man knoweth the things of a man, save the spirit of man which is in him? even so the things of God knoweth no man, but the Spirit of God. Now we have received, not the spirit of the world, but the spirit which is of God; that we might know the things that are freely given to us of God."*
 
 **1 Corinthians 2:16** — *"For who hath known the mind of the Lord, that he may instruct him? But we have the mind of Christ."*
 
 **1 Corinthians 10:13** — *"There hath no temptation taken you but such as is common to man: but God is faithful, who will not suffer you to be tempted above that ye are able; but will with the temptation also make a way to escape, that ye may be able to bear it."*
+
+**1 Corinthians 12:4–7** — *"Now there are diversities of gifts, but the same Spirit. And there are differences of administrations, but the same Lord. And there are diversities of operations, but it is the same God which worketh all in all. But the manifestation of the Spirit is given to every man to profit withal."*
 
 **1 Corinthians 15:33** — *"Be not deceived: evil communications corrupt good manners."*
 
@@ -48,13 +48,15 @@ image:
 
 **1 John 3:8** — *"For this purpose the Son of God was manifested, that he might destroy the works of the devil."*
 
-**1 John 5:14–15** — *"And this is the confidence that we have in him, that, if any thing we ask according to his will, he heareth us: And if we know that he hear us, whatsoever we ask, we know that we have the petitions that we desired of him."*
-
 **1 John 5:4–5** — *"For whatsoever is born of God overcometh the world: and this is the victory that overcometh the world, even our faith. Who is he that overcometh the world, but he that believeth that Jesus is the Son of God?"*
+
+**1 John 5:14–15** — *"And this is the confidence that we have in him, that, if any thing we ask according to his will, he heareth us: And if we know that he hear us, whatsoever we ask, we know that we have the petitions that we desired of him."*
 
 ---
 
 ## 1 Peter
+
+**1 Peter 2:9** — *"But ye are a chosen generation, a royal priesthood, an holy nation, a peculiar people; that ye should shew forth the praises of him who hath called you out of darkness into his marvellous light:"*
 
 **1 Peter 3:12** — *"For the eyes of the Lord are over the righteous, and his ears are open unto their prayers: but the face of the Lord is against them that do evilly."*
 
@@ -80,9 +82,9 @@ image:
 
 ## 2 Corinthians
 
-**2 Corinthians 4:8–10** — *"We are troubled on every side, yet not distressed; we are perplexed, but not in despair; Persecuted, but not forsaken; cast down, but not destroyed; Always carrying about in the body the dying of the Lord Jesus, that the life also of Jesus might be made manifest in our body."*
-
 **2 Corinthians 4:4** — *"In whom the god of this world hath blinded the minds of them which believe not, lest the light of the glorious gospel of Christ, who is the image of God, should shine unto them."*
+
+**2 Corinthians 4:8–10** — *"We are troubled on every side, yet not distressed; we are perplexed, but not in despair; Persecuted, but not forsaken; cast down, but not destroyed; Always carrying about in the body the dying of the Lord Jesus, that the life also of Jesus might be made manifest in our body."*
 
 **2 Corinthians 5:1** — *"For we know that if our earthly house of this tabernacle were dissolved, we have a building of God, an house not made with hands, eternal in the heavens."*
 
@@ -110,13 +112,23 @@ image:
 
 ## 2 Timothy
 
+**2 Timothy 1:6** — *"Wherefore I put thee in remembrance that thou stir up the gift of God, which is in thee by the putting on of my hands."*
+
+**2 Timothy 1:9** — *"Who hath saved us, and called us with an holy calling, not according to our works, but according to his own purpose and grace, which was given us in Christ Jesus before the world began."*
+
 **2 Timothy 2:3** — *"Thou therefore endure hardness, as a good soldier of Jesus Christ."*
 
 ---
 
 ## Acts
 
+**Acts 2:3–4** — *"And divided tongues as of fire appeared to them and rested on each one of them. And they were all filled with the Holy Ghost, and began to speak with other tongues, as the Spirit gave them utterance."*
+
+**Acts 2:17–18** — *"And it shall come to pass in the last days, saith God, I will pour out of my Spirit upon all flesh: and your sons and your daughters shall prophesy, and your young men shall see visions, and your old men shall dream dreams: And on my servants and on my handmaidens I will pour out in those days of my Spirit; and they shall prophesy."*
+
 **Acts 10:38** — *"How God anointed Jesus of Nazareth with the Holy Ghost and with power: who went about doing good, and healing all that were oppressed of the devil; for God was with him."*
+
+**Acts 13:2** — *"As they ministered to the Lord, and fasted, the Holy Ghost said, Separate me Barnabas and Saul for the work whereunto I have called them."*
 
 ---
 
@@ -127,6 +139,8 @@ image:
 **Colossians 3:3** — *"For ye are dead, and your life is hid with Christ in God."*
 
 **Colossians 3:12–15** — *"Put on therefore, as the elect of God, holy and beloved, bowels of mercies, kindness, humbleness of mind, meekness, longsuffering; Forbearing one another, and forgiving one another, if any man have a quarrel against any: even as Christ forgave you, so also do ye. And above all these things put on charity, which is the bond of perfectness. And let the peace of God rule in your hearts, to the which also ye are called in one body; and be ye thankful."*
+
+**Colossians 3:23–24** — *"And whatsoever ye do, do it heartily, as to the Lord, and not unto men; Knowing that of the Lord ye shall receive the reward of the inheritance: for ye serve the Lord Christ."*
 
 ---
 
@@ -166,6 +180,8 @@ image:
 
 ## Galatians
 
+**Galatians 1:15** — *"But when it pleased God, who separated me from my mother's womb, and called me by his grace,"*
+
 **Galatians 5:22–23** — *"But the fruit of the Spirit is love, joy, peace, longsuffering, gentleness, goodness, faith, Meekness, temperance: against such there is no law."*
 
 ---
@@ -180,6 +196,8 @@ image:
 
 ## Hebrews
 
+**Hebrews 3:1** — *"Wherefore, holy brethren, partakers of the heavenly calling, consider the Apostle and High Priest of our profession, Christ Jesus;"*
+
 **Hebrews 3:15** — *"(As he saith in a certain place, To day if ye will hear his voice, harden not your hearts.)"*
 
 **Hebrews 4:16** — *"Let us therefore come boldly unto the throne of grace, that we may obtain mercy, and find grace to help in time of need."*
@@ -189,6 +207,10 @@ image:
 ---
 
 ## Isaiah
+
+**Isaiah 6:6–8** — *"Also I saw the Lord sitting upon a throne, high and lifted up, and his train filled the temple. Above it stood the seraphims: each one had six wings; with twain he covered his face, and with twain he covered his feet, and with twain he did fly. And one cried unto another, and said, Holy, holy, holy, is the LORD of hosts: the whole earth is full of his glory. Then said I, Woe is me! for I am undone; because I am a man of unclean lips, and I dwell in the midst of a people of unclean lips: for mine eyes have seen the King, the LORD of hosts. Then flew one of the seraphims unto me, having a live coal in his hand, which he had taken with the tongs from off the altar: And he laid it upon my mouth, and said, Lo, this hath touched thy lips; and thine iniquity is taken away, and thy sin is pardoned. Also I heard the voice of the Lord, saying, Whom shall I send, and who will go for us? Then said I, Here am I; send me."*
+
+**Isaiah 6:8** — *"Also I heard the voice of the Lord, saying, Whom shall I send, and who will go for us? Then said I, Here am I; send me."*
 
 **Isaiah 9:6** — *"For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counselor, The mighty God, The everlasting Father, The Prince of Peace."*
 
@@ -222,7 +244,15 @@ image:
 
 **Jeremiah 1:5** — *"Before I formed thee in the belly I knew thee; and before thou camest forth out of the womb I sanctified thee, and I ordained thee a prophet unto the nations."*
 
-**Jeremiah 29:11** — *"For I know the thoughts that I think toward you, saith the Lord, thoughts of peace, and not of evil, to give you an expected end."*
+**Jeremiah 23:29** — *"Is not my word like as a fire? saith the LORD; and like a hammer that breaketh the rock in pieces?"*
+
+**Jeremiah 29:11** — *"For I know the thoughts that I think toward you, saith the LORD, thoughts of peace, and not of evil, to give you an expected end."*
+
+---
+
+## Joel
+
+**Joel 2:28–29** — *"And it shall come to pass afterward, that I will pour out my spirit upon all flesh; and your sons and your daughters shall prophesy, your old men shall dream dreams, your young men shall see visions: And also upon the servants and upon the handmaidens in those days will I pour out my spirit."*
 
 ---
 
@@ -242,11 +272,15 @@ image:
 
 **John 15:7** — *"If ye abide in me, and my words abide in you, ye shall ask what ye will, and it shall be done unto you."*
 
+**John 15:16** — *"Ye have not chosen me, but I have chosen you, and ordained you, that ye should go and bring forth fruit, and that your fruit should remain: that whatsoever ye shall ask of the Father in my name he may give you."*
+
 **John 16:33** — *"These things have I spoken unto you, that in me ye might have peace. In the world ye shall have tribulation: but be of good cheer; I have overcome the world."*
 
 ---
 
 ## Luke
+
+**Luke 3:16** — *"John answered, saying unto them all, I indeed baptize you with water; but one mightier than I cometh, the latchet of whose shoes I am not worthy to unloose: he shall baptize you with the Holy Ghost, and with fire:"*
 
 **Luke 18:1** — *"And he spake a parable unto them to this end, that men ought always to pray, and not to faint;"*
 
@@ -260,6 +294,8 @@ image:
 
 ## Matthew
 
+**Matthew 3:11** — *"I indeed baptize you with water unto repentance: but he that cometh after me is mightier than I, whose shoes I am not worthy to bear: he shall baptize you with the Holy Ghost, and with fire:"*
+
 **Matthew 6:6** — *"But thou, when thou prayest, enter into thy closet, and when thou hast shut thy door, pray to thy Father which is in secret; and thy Father which seeth in secret shall reward thee openly."*
 
 **Matthew 7:24** — *"Therefore whosoever heareth these sayings of mine, and doeth them, I will liken him unto a wise man, which built his house upon a rock:"*
@@ -268,13 +304,19 @@ image:
 
 ---
 
+## Numbers
+
+**Numbers 11:25** — *"And the LORD came down in a cloud, and spake unto him, and took of the spirit that was upon him, and put it upon the seventy elders: and the spirit rested upon them; and they prophesied, and did not cease."*
+
+---
+
 ## Philippians
 
 **Philippians 1:6** — *"Being confident of this very thing, that he which hath begun a good work in you will perform it until the day of Jesus Christ:"*
 
-**Philippians 4:6–7** — *"Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God. And the peace of God, which passeth all understanding, shall keep your hearts and minds through Christ Jesus."*
+**Philippians 3:14** — *"I press toward the mark for the prize of the high calling of God in Christ Jesus."*
 
-**Philippians 4:7** — *"And the peace of God, which passeth all understanding, shall keep your hearts and minds through Christ Jesus."*
+**Philippians 4:6–7** — *"Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God. And the peace of God, which passeth all understanding, shall keep your hearts and minds through Christ Jesus."*
 
 **Philippians 4:12–13** — *"I know both how to be abased, and I know how to abound: every where in all things I am instructed both to be full and to be hungry, both to abound and to suffer need. I can do all things through Christ which strengtheneth me."*
 
@@ -282,7 +324,7 @@ image:
 
 ## Proverbs
 
-**Proverbs 3:5–6** — *"Trust in the Lord with all thine heart; and lean not unto thine own understanding. In all thy ways acknowledge him, and he shall direct thy paths."*
+**Proverbs 3:5–6** — *"Trust in the LORD with all thine heart; and lean not unto thine own understanding. In all thy ways acknowledge him, and he shall direct thy paths."*
 
 **Proverbs 4:20–22** — *"My son, attend to my words; incline thine ear unto my sayings. Let them not depart from thine eyes; keep them in the midst of thine heart. For they are life unto those that find them, and health to all thy flesh. Keep thy heart with all diligence; for out of it are the issues of life."*
 
@@ -290,13 +332,13 @@ image:
 
 **Proverbs 15:22** — *"Without counsel purposes are disappointed: but in the multitude of counsellors they are established."*
 
-**Proverbs 16:3** — *"Commit thy works unto the Lord, and thy thoughts shall be established."*
+**Proverbs 16:3** — *"Commit thy works unto the LORD, and thy thoughts shall be established."*
 
-**Proverbs 16:9** — *"A man's heart deviseth his way: but the Lord directeth his steps."*
+**Proverbs 16:9** — *"A man's heart deviseth his way: but the LORD directeth his steps."*
 
 **Proverbs 18:10** — *"The name of the LORD is a strong tower: the righteous runneth into it, and is safe."*
 
-**Proverbs 19:21** — *"There are many devices in a man's heart; nevertheless the counsel of the Lord, that shall stand."*
+**Proverbs 19:21** — *"There are many devices in a man's heart; nevertheless the counsel of the LORD, that shall stand."*
 
 **Proverbs 27:17** — *"Iron sharpeneth iron; so a man sharpeneth the countenance of his friend."*
 
@@ -358,6 +400,8 @@ image:
 
 **Psalms 139:14** — *"I will praise thee; for I am fearfully and wonderfully made: marvellous are thy works; and that my soul knoweth right well."*
 
+**Psalm 139:16** — *"Thine eyes did see my substance, yet being unperfect; and in thy book all my members were written, which in continuance were fashioned, when as yet there was none of them."*
+
 ---
 
 ## Revelation
@@ -365,6 +409,8 @@ image:
 **Revelation 3:12** — *"Him that overcometh will I make a pillar in the temple of my God, and he shall go no more out: and I will write upon him the name of my God, and the name of the city of my God, which is new Jerusalem, which cometh down out of heaven from my God: and I will write upon me my new name."*
 
 **Revelation 12:10** — *"And I heard a loud voice saying in heaven, Now is come salvation, and strength, and the kingdom of our God, and the power of his Christ: for the accuser of our brethren is cast down, which accused them before our God day and night."*
+
+**Revelation 19:10** — *"And I fell at his feet to worship him. And he said unto me, See thou do it not: I am thy fellowservant, and of thy brethren that have the testimony of Jesus: worship God: for the testimony of Jesus is the spirit of prophecy."*
 
 ---
 
@@ -378,17 +424,17 @@ image:
 
 **Romans 8:14–17** — *"For as many as are led by the Spirit of God, they are the sons of God. For ye have not received the spirit of bondage again to fear; but ye have received the Spirit of adoption, whereby we cry, Abba, Father. The Spirit itself beareth witness with our spirit, that we are the children of God: And if children, then heirs; heirs of God, and joint-heirs with Christ; if so be we suffer with him, that we may be also glorified together."*
 
-**Romans 8:15** — *"For ye have not received the spirit of bondage again to fear; but ye have received the Spirit of adoption, whereby we cry, Abba, Father."*
-
 **Romans 8:18** — *"For I reckon that the sufferings of this present time are not worthy to be compared with the glory which shall be revealed in us."*
-
-**Romans 8:26** — *"Likewise the Spirit also helpeth our infirmities: for we know not what we should pray for as we ought: but the Spirit itself maketh intercession for us with groanings which cannot be uttered."*
 
 **Romans 8:26–27** — *"Likewise the Spirit also helpeth our infirmities: for we know not what we should pray for as we ought: but the Spirit itself maketh intercession for us with groanings which cannot be uttered. And he that searcheth the hearts knoweth what is the mind of the Spirit, because he maketh intercession for the saints according to the will of God."*
 
-**Romans 8:28** — *"And we know that all things work together for good to them that love God, to them who are the called according to his purpose."*
+**Romans 8:28-30** — *"And we know that all things work together for good to them that love God, to them who are the called according to his purpose. For whom he did foreknow, he also did predestinate to be conformed to the image of his Son, that he might be the firstborn among many brethren. Moreover whom he did predestinate, them he also called: and whom he called, them he also justified: and whom he justified, them he also glorified."*
+
+**Romans 11:29** — *"For the gifts and calling of God are without repentance."*
 
 **Romans 12:2** — *"And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God."*
+
+**Romans 15:4** — *"For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope."*
 
 ---
 
