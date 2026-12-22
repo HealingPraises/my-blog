@@ -158,3 +158,17 @@ hr {
   background-color: #7A4A2E;
   color: #FDFBF9;
 }
+
+/* Prevent image layout shift by reserving space */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Specifically for your recipe flex block images */
+.recipe-image-block img,
+img[src^="/"] {
+  /* This tells the browser to reserve space based on the aspect ratio */
+  contain: layout;
+}

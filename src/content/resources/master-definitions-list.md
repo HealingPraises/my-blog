@@ -2,7 +2,7 @@
 title: "Master Definitions List"
 description: "173 alphabetized spiritual definitions from The Shadow of El Shaddai course, Levels 1 through 9."
 pubDate: 2026-12-21T12:00:00
-tags: ["warrior-notes", "study", "foundational", "definitions"]
+tags: ["warrior notes", "study", "foundational", "definitions"]
 image:
   url: "/Definitions.jpg"
   alt: "Picture of definitions in a dictionary"
