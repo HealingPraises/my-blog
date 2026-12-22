@@ -31,10 +31,6 @@ const allTags = [...new Set(recipes.flatMap((r) => r.data.tags || []))].sort();
 #search input::placeholder {
     color: #3A1F0D;
 }
-
-#search input::placeholder {
-    color: #3A1F0D;
-}
 #search input:hover {
     border: 3px solid #613920;
 }
@@ -54,38 +50,56 @@ const allTags = [...new Set(recipes.flatMap((r) => r.data.tags || []))].sort();
   }
   ul li {
     width: calc(25% - 1.5rem);
+    text-align: left;
   }
   ul li * {
     text-decoration: none;
     transition: 0.2s ease;
+    text-align: left;
   }
   ul li:first-child {
     width: 100%;
     margin-bottom: 1rem;
     text-align: center;
   }
- ul li:first-child img {
+  ul li:first-child img {
     width: 100%;
+    max-height: 300px;
+    object-fit: cover;
   }
   ul li:first-child .title {
     font-size: 2.369rem;
+    text-align: center;
   }
-  ul li img {
-    margin-bottom: 0.5rem;
-    border-radius: 12px;
+  ul li:first-child .date {
+    text-align: center;
   }
-  ul li a {
+  ul li:first-child .recipe-image-wrapper {
+    margin: 0 auto 0.5rem;
+  }
+  ul li .recipe-image-wrapper {
+    width: 100px;
+    height: 100px;
+    background-color: #FDFBF9;
+    contain: layout style paint;
+  }
+  ul li .recipe-image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
     display: block;
   }
- .title {
+  ul li .title {
     margin: 0;
     color: rgb(var(--black));
     line-height: 1;
-}
-.date {
+    text-align: left;
+  }
+  .date {
     margin: 0;
     color: #333333;
-}
+    text-align: left;
+  }
   ul li a:hover h4,
   ul li a:hover .date {
     color: rgb(var(--accent));
@@ -128,7 +142,9 @@ const allTags = [...new Set(recipes.flatMap((r) => r.data.tags || []))].sort();
         <li data-tags={(recipe.data.tags || []).join(",")}>
           <a href={`/recipes/${recipe.id}/`}>
             {recipe.data.image && (
-              <img src={recipe.data.image.url} alt={recipe.data.image.alt || recipe.data.title} style="width: 100px; height: 100px; border-radius: 12px; margin-bottom: 0.5em; object-fit: cover;" />
+              <div class="recipe-image-wrapper">
+                <img src={recipe.data.image.url} alt={recipe.data.image.alt} class="recipe-thumbnail" />
+              </div>
             )}
             <h4 class="title">{recipe.data.title}</h4>
             <p class="date">
@@ -156,35 +172,21 @@ const allTags = [...new Set(recipes.flatMap((r) => r.data.tags || []))].sort();
   buttons.forEach(function(btn) {
     btn.addEventListener('click', function() {
       const tag = this.getAttribute('data-tag');
+      const items = document.querySelectorAll('ul li');
       buttons.forEach(function(b) {
         b.style.background = '#FDFBF9';
         b.style.color = '#3A1F0D';
-        b.classList.remove('active');
       });
-      this.style.background = '#613920';
+      this.style.background = '#3A1F0D';
       this.style.color = '#FDFBF9';
-      this.classList.add('active');
-
-      document.querySelectorAll('ul li').forEach(function(item) {
+      items.forEach(function(item) {
         if (tag === 'all') {
           item.style.display = '';
         } else {
-          const itemTags = (item.getAttribute('data-tags') || '').split(',');
-          item.style.display = itemTags.includes(tag) ? '' : 'none';
+          const tags = item.getAttribute('data-tags').split(',');
+          item.style.display = tags.includes(tag) ? '' : 'none';
         }
       });
-    });
-    btn.addEventListener('mouseover', function() {
-      if (!this.classList.contains('active')) {
-        this.style.background = '#B89880';
-        this.style.color = '#3A1F0D';
-      }
-    });
-    btn.addEventListener('mouseout', function() {
-      if (!this.classList.contains('active')) {
-        this.style.background = '#FDFBF9';
-        this.style.color = '#3A1F0D';
-      }
     });
   });
 </script>   
