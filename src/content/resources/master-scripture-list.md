@@ -18,9 +18,83 @@ image:
   </blockquote>
 </div>
 
+<div style="text-align: center; margin-bottom: 2em;">
+  <div style="margin-bottom: 10px; font-weight: bold; color: #613920;">Old Testament</div>
+  <a href="#genesis" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Gen</a>
+  <a href="#exodus" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Exo</a>
+  <a href="#leviticus" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Lev</a>
+  <a href="#numbers" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Num</a>
+  <a href="#deuteronomy" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Deu</a>
+  <a href="#joshua" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Jos</a>
+  <a href="#judges" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Jdg</a>
+  <a href="#ruth" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Rut</a>
+  <a href="#1-samuel" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">1Sa</a>
+  <a href="#2-samuel" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">2Sa</a>
+  <a href="#1-kings" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">1Ki</a>
+  <a href="#2-kings" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">2Ki</a>
+  <a href="#1-chronicles" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">1Ch</a>
+  <a href="#2-chronicles" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">2Ch</a>
+  <a href="#ezra" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Ezr</a>
+  <a href="#nehemiah" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Neh</a>
+  <a href="#esther" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Est</a>
+  <a href="#job" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Job</a>
+  <a href="#psalms" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Psa</a>
+  <a href="#proverbs" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Pro</a>
+  <a href="#ecclesiastes" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Ecc</a>
+  <a href="#song-of-solomon" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Sng</a>
+  <a href="#isaiah" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Isa</a>
+  <a href="#jeremiah" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Jer</a>
+  <a href="#lamentations" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Lam</a>
+  <a href="#ezekiel" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Eze</a>
+  <a href="#daniel" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Dan</a>
+  <a href="#hosea" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Hos</a>
+  <a href="#joel" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Joe</a>
+  <a href="#amos" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Amo</a>
+  <a href="#obadiah" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Oba</a>
+  <a href="#jonah" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Jon</a>
+  <a href="#micah" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Mic</a>
+  <a href="#nahum" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Nah</a>
+  <a href="#habakkuk" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Hab</a>
+  <a href="#zephaniah" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Zep</a>
+  <a href="#haggai" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Hag</a>
+  <a href="#zechariah" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Zec</a>
+  <a href="#malachi" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Mal</a>
+  
+  <div style="margin: 15px 0 10px 0; font-weight: bold; color: #613920;">New Testament</div>
+  <a href="#matthew" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Mat</a>
+  <a href="#mark" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Mar</a>
+  <a href="#luke" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Luk</a>
+  <a href="#john" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Jhn</a>
+  <a href="#acts" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Act</a>
+  <a href="#romans" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Rom</a>
+  <a href="#1-corinthians" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">1Co</a>
+  <a href="#2-corinthians" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">2Co</a>
+  <a href="#galatians" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Gal</a>
+  <a href="#ephesians" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Eph</a>
+  <a href="#philippians" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Phi</a>
+  <a href="#colossians" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Col</a>
+  <a href="#1-thessalonians" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">1Th</a>
+  <a href="#2-thessalonians" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">2Th</a>
+  <a href="#1-timothy" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">1Ti</a>
+  <a href="#2-timothy" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">2Ti</a>
+  <a href="#titus" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Tit</a>
+  <a href="#philemon" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Phm</a>
+  <a href="#hebrews" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Heb</a>
+  <a href="#james" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Jam</a>
+  <a href="#1-peter" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">1Pe</a>
+  <a href="#2-peter" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">2Pe</a>
+  <a href="#1-john" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">1Jn</a>
+  <a href="#2-john" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">2Jn</a>
+  <a href="#3-john" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">3Jn</a>
+  <a href="#jude" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Jud</a>
+  <a href="#revelation" style="margin: 0 2px; padding: 2px 6px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.7em;">Rev</a>
+</div>
+
 <div style="max-width: 950px; margin: 0 auto; padding: 0 1em;">
 
-## 1 Corinthians
+<a name="1-chronicles"></a>## 1 Chronicles
+
+<a name="1-corinthians"></a>## 1 Corinthians
 
 **1 Corinthians 2:2** — *"For I determined not to know any thing among you, but Jesus Christ, and him crucified."*
 
@@ -38,9 +112,7 @@ image:
 
 **1 Corinthians 15:33** — *"Be not deceived: evil communications corrupt good manners."*
 
----
-
-## 1 John
+<a name="1-john"></a>## 1 John
 
 **1 John 2:1–2** — *"My little children, these things write I unto you, that ye sin not. And if any man sin, we have an advocate with the Father, Jesus Christ the righteous: And he is the propitiation for our sins: and not for ours only, but also for the sins of the whole world."*
 
@@ -52,9 +124,9 @@ image:
 
 **1 John 5:14–15** — *"And this is the confidence that we have in him, that, if any thing we ask according to his will, he heareth us: And if we know that he hear us, whatsoever we ask, we know that we have the petitions that we desired of him."*
 
----
+<a name="1-kings"></a>## 1 Kings
 
-## 1 Peter
+<a name="1-peter"></a>## 1 Peter
 
 **1 Peter 2:9** — *"But ye are a chosen generation, a royal priesthood, an holy nation, a peculiar people; that ye should shew forth the praises of him who hath called you out of darkness into his marvellous light:"*
 
@@ -66,21 +138,19 @@ image:
 
 **1 Peter 5:8** — *"Be sober, be watchful. Your adversary the devil, as a roaring lion, walketh about, seeking whom he may devour:"*
 
----
+<a name="1-samuel"></a>## 1 Samuel
 
-## 1 Thessalonians
+<a name="1-thessalonians"></a>## 1 Thessalonians
 
 **1 Thessalonians 5:23–24** — *"And the very God of peace sanctify you wholly; and I pray God your whole spirit and soul and body be preserved blameless unto the coming of our Lord Jesus Christ. Faithful is he that calleth you, who also will do it."*
 
----
-
-## 1 Timothy
+<a name="1-timothy"></a>## 1 Timothy
 
 **1 Timothy 4:7–8** — *"But refuse profane and old wives' fables, and exercise thyself rather unto godliness. For bodily profit is little: but godliness is profitable unto all things, having promise of the life that now is, and of that which is to come."*
 
----
+<a name="2-chronicles"></a>## 2 Chronicles
 
-## 2 Corinthians
+<a name="2-corinthians"></a>## 2 Corinthians
 
 **2 Corinthians 4:4** — *"In whom the god of this world hath blinded the minds of them which believe not, lest the light of the glorious gospel of Christ, who is the image of God, should shine unto them."*
 
@@ -94,23 +164,23 @@ image:
 
 **2 Corinthians 11:14** — *"And no marvel; for Satan himself is transformed into an angel of light."*
 
----
+<a name="2-john"></a>## 2 John
 
-## 2 Peter
+<a name="2-kings"></a>## 2 Kings
+
+<a name="2-peter"></a>## 2 Peter
 
 **2 Peter 1:3–5** — *"According as his divine power hath given unto us all things that pertain unto life and godliness, through the knowledge of him that hath called us to glory and virtue: Whereby are given unto us exceeding great and precious promises: that by these ye might be partakers of the divine nature, having escaped the corruption that is in the world through lust. And beside this, giving all diligence, add to your faith virtue; and to virtue knowledge; And to knowledge temperance; and to temperance patience; and to patience godliness; And to godliness brotherly kindness; and to brotherly kindness charity. For if these things be in you, and abound, make you that ye shall neither be barren nor unfruitful in the knowledge of our Lord Jesus Christ."*
 
 **2 Peter 1:8–11** — *"For if these things be in you, and abound, make you that ye shall not be barren nor unfruitful in the knowledge of our Lord Jesus Christ. But he that lacketh these things is blind, and cannot see afar off, and hath forgotten that he was purged from his old sins. Wherefore the rather, brethren, give diligence to make your calling and election sure: for if ye do these things, ye shall never fall: For so an entrance shall be ministered unto you abundantly into the everlasting kingdom of our Lord and Saviour Jesus Christ."*
 
----
+<a name="2-samuel"></a>## 2 Samuel
 
-## 2 Thessalonians
+<a name="2-thessalonians"></a>## 2 Thessalonians
 
 **2 Thessalonians 3:3** — *"But the Lord is faithful, who shall stablish you, and keep you from evil."*
 
----
-
-## 2 Timothy
+<a name="2-timothy"></a>## 2 Timothy
 
 **2 Timothy 1:6** — *"Wherefore I put thee in remembrance that thou stir up the gift of God, which is in thee by the putting on of my hands."*
 
@@ -118,9 +188,9 @@ image:
 
 **2 Timothy 2:3** — *"Thou therefore endure hardness, as a good soldier of Jesus Christ."*
 
----
+<a name="3-john"></a>## 3 John
 
-## Acts
+<a name="acts"></a>## Acts
 
 **Acts 2:3–4** — *"And divided tongues as of fire appeared to them and rested on each one of them. And they were all filled with the Holy Ghost, and began to speak with other tongues, as the Spirit gave them utterance."*
 
@@ -130,9 +200,9 @@ image:
 
 **Acts 13:2** — *"As they ministered to the Lord, and fasted, the Holy Ghost said, Separate me Barnabas and Saul for the work whereunto I have called them."*
 
----
+<a name="amos"></a>## Amos
 
-## Colossians
+<a name="colossians"></a>## Colossians
 
 **Colossians 1:13** — *"Who hath delivered us from the power of darkness, and hath translated us into the kingdom of his dear Son:"*
 
@@ -142,9 +212,15 @@ image:
 
 **Colossians 3:23–24** — *"And whatsoever ye do, do it heartily, as to the Lord, and not unto men; Knowing that of the Lord ye shall receive the reward of the inheritance: for ye serve the Lord Christ."*
 
----
+<a name="daniel"></a>## Daniel
 
-## Ephesians
+<a name="deuteronomy"></a>## Deuteronomy
+
+**Deuteronomy 11:18–27** — *"And ye shall lay up these my words in your heart and in your soul, and bind them for a sign upon your hand, that they may be as frontlets between your eyes. And ye shall teach them your children, speaking of them when thou sittest in thine house, and when thou walkest by the way, when thou liest down, and when thou risest up. And thou shalt write them upon the door posts of thine house, and upon thy gates: That your days may be multiplied, and the days of your children, in the land which the LORD sware unto your fathers to give them, as the days of heaven upon the earth. For if ye shall diligently keep all these commandments which I command you this day, to love the LORD your God, and to walk in all his ways, and to cleave unto him; Then will the LORD drive out these nations from before you, and thou shalt possess greater nations and mightier than yourselves. Every place whereon the soles of your feet shall tread shall be yours: from the wilderness and Lebanon, from the river, the river Euphrates, even unto the utmost sea shall your coast be. There shall no man be able to stand before you; for the LORD your God shall lay the dread of you and the fear of you upon all the land that ye shall tread upon, as he hath said unto you. Behold, I set before you this day a blessing and a curse; a blessing, if ye obey the commandments of the LORD your God, which I command you this day;"*
+
+<a name="ecclesiastes"></a>## Ecclesiastes
+
+<a name="ephesians"></a>## Ephesians
 
 **Ephesians 1:17–23** — *"That the God of our Lord Jesus Christ, the Father of glory, may give unto you the spirit of wisdom and revelation in the knowledge of him: The eyes of your understanding being enlightened; that ye may know what is the hope of his calling, and what the riches of the glory of his inheritance in the saints, And what is the exceeding greatness of his power to us-ward who believe, according to the working of his mighty power, Which he wrought in Christ, when he raised him from the dead, and set him at his own right hand in the heavenly places,"*
 
@@ -168,45 +244,49 @@ image:
 
 **Ephesians 6:18** — *"Praying always with all prayer and supplication in the Spirit, and watching thereunto with all perseverance and supplication for all saints;"*
 
----
+<a name="esther"></a>## Esther
 
-## Exodus
+<a name="exodus"></a>## Exodus
 
 **Exodus 14:14** — *"The LORD shall fight for you, and ye shall hold your peace."*
 
 **Exodus 25:10** — *"And they shall make an ark of shittim wood: two cubits and a half shall be the length thereof, and a cubit and a half the breadth thereof, and a cubit and a half the height thereof; and thou shalt overlay it with gold, within and without shalt thou overlay it."*
 
----
+<a name="ezekiel"></a>## Ezekiel
 
-## Galatians
+<a name="ezra"></a>## Ezra
+
+<a name="galatians"></a>## Galatians
 
 **Galatians 1:15** — *"But when it pleased God, who separated me from my mother's womb, and called me by his grace,"*
 
 **Galatians 5:22–23** — *"But the fruit of the Spirit is love, joy, peace, longsuffering, gentleness, goodness, faith, Meekness, temperance: against such there is no law."*
 
----
-
-## Genesis
+<a name="genesis"></a>## Genesis
 
 **Genesis 1:26** — *"And God said, Let us make man in our image, after our likeness: and let them have dominion over the fish of the sea, and over the fowl of the air, and over the cattle, and over all the earth, and over every creeping thing that creepeth upon the earth."*
 
 **Genesis 28:15** — *"And, behold, I am with thee, and will keep thee in all whither thou goest, and will bring thee again into this land; for I will not leave thee, until I have done that which I have spoken to thee of."*
 
----
+<a name="habakkuk"></a>## Habakkuk
 
-## Hebrews
+<a name="haggai"></a>## Haggai
+
+<a name="hebrews"></a>## Hebrews
 
 **Hebrews 3:1** — *"Wherefore, holy brethren, partakers of the heavenly calling, consider the Apostle and High Priest of our profession, Christ Jesus;"*
 
 **Hebrews 3:15** — *"(As he saith in a certain place, To day if ye will hear his voice, harden not your hearts.)"*
 
+**Hebrews 4:12** — *"For the word of God is quick, and powerful, and sharper than any twoedged sword, piercing even to the dividing asunder of soul and spirit, and of the joints and marrow, and is a discerner of the thoughts and intents of the heart."*
+
 **Hebrews 4:16** — *"Let us therefore come boldly unto the throne of grace, that we may obtain mercy, and find grace to help in time of need."*
 
 **Hebrews 12:11** — *"But no chastening for the present seemeth to be joyous, but grievous: nevertheless afterward it yieldeth the peaceable fruit of righteousness unto them which are exercised thereby."*
 
----
+<a name="hosea"></a>## Hosea
 
-## Isaiah
+<a name="isaiah"></a>## Isaiah
 
 **Isaiah 6:6–8** — *"Also I saw the Lord sitting upon a throne, high and lifted up, and his train filled the temple. Above it stood the seraphims: each one had six wings; with twain he covered his face, and with twain he covered his feet, and with twain he did fly. And one cried unto another, and said, Holy, holy, holy, is the LORD of hosts: the whole earth is full of his glory. Then said I, Woe is me! for I am undone; because I am a man of unclean lips, and I dwell in the midst of a people of unclean lips: for mine eyes have seen the King, the LORD of hosts. Then flew one of the seraphims unto me, having a live coal in his hand, which he had taken with the tongs from off the altar: And he laid it upon my mouth, and said, Lo, this hath touched thy lips; and thine iniquity is taken away, and thy sin is pardoned. Also I heard the voice of the Lord, saying, Whom shall I send, and who will go for us? Then said I, Here am I; send me."*
 
@@ -222,9 +302,7 @@ image:
 
 **Isaiah 58:11** — *"And the Lord shall guide thee continually, and satisfy thy soul in scorched places, and make thy bones strong; and thou shalt be like a watered garden, and like a spring of water, whose waters fail not."*
 
----
-
-## James
+<a name="james"></a>## James
 
 **James 1:2–4** — *"My brethren, count it all joy when ye fall into divers temptations; Knowing this, that the trying of your faith worketh patience. But let patience have her perfect work, that ye may be perfect and entire, wanting nothing."*
 
@@ -238,9 +316,7 @@ image:
 
 **James 5:16** — *"Confess your faults one to another, and pray one for another, that ye may be healed. The effectual fervent prayer of a righteous man availeth much."*
 
----
-
-## Jeremiah
+<a name="jeremiah"></a>## Jeremiah
 
 **Jeremiah 1:5** — *"Before I formed thee in the belly I knew thee; and before thou camest forth out of the womb I sanctified thee, and I ordained thee a prophet unto the nations."*
 
@@ -248,23 +324,23 @@ image:
 
 **Jeremiah 29:11** — *"For I know the thoughts that I think toward you, saith the LORD, thoughts of peace, and not of evil, to give you an expected end."*
 
----
+<a name="job"></a>## Job
 
-## Joel
+<a name="joel"></a>## Joel
 
 **Joel 2:28–29** — *"And it shall come to pass afterward, that I will pour out my spirit upon all flesh; and your sons and your daughters shall prophesy, your old men shall dream dreams, your young men shall see visions: And also upon the servants and upon the handmaidens in those days will I pour out my spirit."*
 
----
-
-## John
+<a name="john"></a>## John
 
 **John 1:12** — *"But as many as received him, to them gave he power to become the sons of God, even to them that believe on his name:"*
 
-**John 8:44** — *"Ye are of your father the devil, and the lusts of your father ye will do. He was a murderer from the beginning, and abode not in the truth, because there is no truth in him. When he speaketh a lie, he speaketh of his own: for he is a liar, and the father of it."*
+**John 8:43–45** — *"Why do ye not understand my speech? even because ye cannot hear my word. Ye are of your father the devil, and the lusts of your father ye will do. He was a murderer from the beginning, and abode not in the truth, because there is no truth in him. When he speaketh a lie, he speaketh of his own: for he is a liar, and the father of it. And because I tell you the truth, ye believe me not."*
 
 **John 12:31** — *"Now is the judgment of this world: now shall the prince of this world be cast out."*
 
 **John 14:2–3** — *"In my Father's house are many mansions: if it were not so, I would have told you. I go to prepare a place for you. And if I go and prepare a place for you, I will come again, and receive you unto myself; that where I am, there ye may be also."*
+
+**John 14:15–24** — *"If ye love me, keep my commandments. And I will pray the Father, and he shall give you another Comforter, that he may abide with you for ever; Even the Spirit of truth; whom the world cannot receive, because it seeth him not, neither knoweth him: but ye know him; for he dwelleth with you, and shall be in you. I will not leave you comfortless: I will come to you. A little while, and the world shall see me no more; but ye shall see me: because I live, ye shall live also. At that day ye shall know that I am in my Father, and ye in me, and I in you. He that hath my commandments, and keepeth them, he it is that loveth me: and he that loveth me shall be loved of my Father, and I will love him, and will manifest myself to him. Judas saith unto him, not Iscariot, Lord, how is it that thou wilt manifest thyself unto us, and not unto the world? Jesus answered and said unto him, If a man love me, he will keep my words: and my Father will love him, and we will come unto him, and make our abode with him. He that loveth me not keepeth not my sayings: and the word which ye hear is not mine, but the Father's which sent me."*
 
 **John 14:26** — *"But the Comforter, which is the Holy Ghost, whom the Father will send in my name, he shall teach you all things, and bring all things to his remembrance, whatsoever I have said unto you."*
 
@@ -276,25 +352,37 @@ image:
 
 **John 16:33** — *"These things have I spoken unto you, that in me ye might have peace. In the world ye shall have tribulation: but be of good cheer; I have overcome the world."*
 
----
+**John 21:15–17** — *"So when they had dined, Jesus saith to Simon Peter, Simon, son of Jonas, lovest thou me more than these? He saith unto him, Yea, Lord; thou knowest that I love thee. He saith unto him, Feed my lambs. He saith to him again the second time, Simon, son of Jonas, lovest thou me? He saith unto him, Yea, Lord; thou knowest that I love thee. He saith unto him, Feed my sheep. He saith unto him the third time, Simon, son of Jonas, lovest thou me? Peter was grieved because he said unto him the third time, Lovest thou me? And he said unto him, Lord, thou knowest all things; thou knowest that I love thee. Jesus saith unto him, Feed my sheep."*
 
-## Luke
+<a name="jonah"></a>## Jonah
+
+<a name="joshua"></a>## Joshua
+
+<a name="jude"></a>## Jude
+
+<a name="judges"></a>## Judges
+
+<a name="lamentations"></a>## Lamentations
+
+<a name="leviticus"></a>## Leviticus
+
+<a name="luke"></a>## Luke
 
 **Luke 3:16** — *"John answered, saying unto them all, I indeed baptize you with water; but one mightier than I cometh, the latchet of whose shoes I am not worthy to unloose: he shall baptize you with the Holy Ghost, and with fire:"*
 
 **Luke 18:1** — *"And he spake a parable unto them to this end, that men ought always to pray, and not to faint;"*
 
----
+<a name="malachi"></a>## Malachi
 
-## Mark
+<a name="mark"></a>## Mark
 
 **Mark 11:24** — *"Therefore I say unto you, What things soever ye desire, when ye pray, believe that ye receive them, and ye shall have them."*
 
----
-
-## Matthew
+<a name="matthew"></a>## Matthew
 
 **Matthew 3:11** — *"I indeed baptize you with water unto repentance: but he that cometh after me is mightier than I, whose shoes I am not worthy to bear: he shall baptize you with the Holy Ghost, and with fire:"*
+
+**Matthew 4:1–11** — *"Then was Jesus led up of the Spirit into the wilderness to be tempted of the devil. And when he had fasted forty days and forty nights, he was afterward an hungred. And when the tempter came to him, he said, If thou be the Son of God, command that these stones be made bread. But he answered and said, It is written, Man shall not live by bread alone, but by every word that proceedeth out of the mouth of God. Then the devil taketh him up into the holy city, and setteth him on a pinnacle of the city, And saith unto him, If thou be the Son of God, cast thyself down: for it is written, He shall give his angels charge concerning thee: and in their hands they shall bear thee up, lest at any time thou dash thy foot against a stone. Jesus said unto him, It is written again, Thou shalt not tempt the Lord thy God. The devil taketh him up into an exceeding high mountain, and sheweth him all the kingdoms of the world, and the glory of them; And saith unto him, All these things will I give thee, if thou wilt fall down and worship me. Then saith Jesus unto him, Get thee hence, Satan: for it is written, Thou shalt worship the Lord thy God, and him only shalt thou serve. Then the devil leaveth him, and, behold, angels came and ministered unto him."*
 
 **Matthew 6:6** — *"But thou, when thou prayest, enter into thy closet, and when thou hast shut thy door, pray to thy Father which is in secret; and thy Father which seeth in secret shall reward thee openly."*
 
@@ -302,15 +390,23 @@ image:
 
 **Matthew 11:28–30** — *"Come unto me, all ye that labour and are heavy laden, and I will give you rest. Take my yoke upon you, and learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls. For my yoke is easy, and my burden is light."*
 
----
+**Matthew 26:31–35** — *"Then saith Jesus unto them, All ye shall be offended because of me this night: for it is written, I will smite the shepherd, and the sheep of the flock shall be scattered abroad. But after I am risen again, I will go before you into Galilee. But Peter answered and said unto him, Though all men shall be offended because of thee, yet will I never be offended. Jesus said unto him, Verily I say unto thee, That this night, before the cock crow, thou shalt deny me thrice. Peter said unto him, Though I should die with thee, yet will I not deny thee. Likewise also said all the disciples."*
 
-## Numbers
+<a name="micah"></a>## Micah
+
+<a name="nahum"></a>## Nahum
+
+<a name="nehemiah"></a>## Nehemiah
+
+<a name="numbers"></a>## Numbers
 
 **Numbers 11:25** — *"And the LORD came down in a cloud, and spake unto him, and took of the spirit that was upon him, and put it upon the seventy elders: and the spirit rested upon them; and they prophesied, and did not cease."*
 
----
+<a name="obadiah"></a>## Obadiah
 
-## Philippians
+<a name="philemon"></a>## Philemon
+
+<a name="philippians"></a>## Philippians
 
 **Philippians 1:6** — *"Being confident of this very thing, that he which hath begun a good work in you will perform it until the day of Jesus Christ:"*
 
@@ -320,9 +416,7 @@ image:
 
 **Philippians 4:12–13** — *"I know both how to be abased, and I know how to abound: every where in all things I am instructed both to be full and to be hungry, both to abound and to suffer need. I can do all things through Christ which strengtheneth me."*
 
----
-
-## Proverbs
+<a name="proverbs"></a>## Proverbs
 
 **Proverbs 3:5–6** — *"Trust in the LORD with all thine heart; and lean not unto thine own understanding. In all thy ways acknowledge him, and he shall direct thy paths."*
 
@@ -342,9 +436,7 @@ image:
 
 **Proverbs 27:17** — *"Iron sharpeneth iron; so a man sharpeneth the countenance of his friend."*
 
----
-
-## Psalms
+<a name="psalms"></a>## Psalms
 
 **Psalms 8:5** — *"But thou hast made him a little lower than the angels, and hast crowned him with glory and honour."*
 
@@ -367,6 +459,8 @@ image:
 **Psalms 34:7** — *"The angel of the LORD encampeth round about them that fear him, and delivereth them."*
 
 **Psalms 34:17–19** — *"These righteous cry, and the LORD heareth, and delivereth them out of all their troubles. The LORD is nigh unto them that are of a broken heart; and saveth such as be of a troubled spirit. Many are the afflictions of the righteous: but the LORD delivereth him out of them all."*
+
+**Psalms 37:4–5** — *"Delight thyself also in the LORD; and he shall give thee the desires of thine heart. Commit thy way unto the LORD; trust also in him; and he shall bring it to pass."*
 
 **Psalms 37:23** — *"The steps of a good man are ordered by the Lord: and he delighteth in his way."*
 
@@ -402,9 +496,7 @@ image:
 
 **Psalm 139:16** — *"Thine eyes did see my substance, yet being unperfect; and in thy book all my members were written, which in continuance were fashioned, when as yet there was none of them."*
 
----
-
-## Revelation
+<a name="revelation"></a>## Revelation
 
 **Revelation 3:12** — *"Him that overcometh will I make a pillar in the temple of my God, and he shall go no more out: and I will write upon him the name of my God, and the name of the city of my God, which is new Jerusalem, which cometh down out of heaven from my God: and I will write upon me my new name."*
 
@@ -412,9 +504,7 @@ image:
 
 **Revelation 19:10** — *"And I fell at his feet to worship him. And he said unto me, See thou do it not: I am thy fellowservant, and of thy brethren that have the testimony of Jesus: worship God: for the testimony of Jesus is the spirit of prophecy."*
 
----
-
-## Romans
+<a name="romans"></a>## Romans
 
 **Romans 5:3–5** — *"And not only so, but we glory in tribulations also: knowing that tribulation worketh patience; And patience, experience; and experience, hope: And hope maketh not ashamed; because the love of God is shed abroad in our hearts by the Holy Ghost which is given to us."*
 
@@ -432,19 +522,21 @@ image:
 
 **Romans 11:29** — *"For the gifts and calling of God are without repentance."*
 
-**Romans 12:2** — *"And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God."*
+**Romans 12:1–2** — *"I beseech you therefore, brethren, by the mercies of God, that ye present your bodies a living sacrifice, holy, acceptable unto God, which is your reasonable service. And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God."*
 
 **Romans 15:4** — *"For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope."*
 
----
+<a name="ruth"></a>## Ruth
 
-## Titus
+<a name="song-of-solomon"></a>## Song of Solomon
+
+<a name="titus"></a>## Titus
 
 **Titus 2** — *"That teaching us, that denying ungodliness and worldly lusts, we should live soberly, and righteously, and godly, in this present world;"*
 
----
+<a name="zechariah"></a>## Zechariah
 
-## Zephaniah
+<a name="zephaniah"></a>## Zephaniah
 
 **Zephaniah 3:17** — *"The LORD thy God in the midst of thee is mighty; he will save, he will rejoice over thee with joy; he will rest in his love, he will joy over thee with singing."*
 

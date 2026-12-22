@@ -15,7 +15,36 @@ image:
   </blockquote>
 </div>
 
-## A
+<div style="text-align: center; margin-bottom: 2em;">
+  <a href="#letter-a" style="margin: 0 4px; padding: 4px 8px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.8em;">A</a>
+  <a href="#letter-b" style="margin: 0 4px; padding: 4px 8px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.8em;">B</a>
+  <a href="#letter-c" style="margin: 0 4px; padding: 4px 8px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.8em;">C</a>
+  <a href="#letter-d" style="margin: 0 4px; padding: 4px 8px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.8em;">D</a>
+  <a href="#letter-e" style="margin: 0 4px; padding: 4px 8px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.8em;">E</a>
+  <a href="#letter-f" style="margin: 0 4px; padding: 4px 8px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.8em;">F</a>
+  <a href="#letter-g" style="margin: 0 4px; padding: 4px 8px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.8em;">G</a>
+  <a href="#letter-h" style="margin: 0 4px; padding: 4px 8px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.8em;">H</a>
+  <a href="#letter-i" style="margin: 0 4px; padding: 4px 8px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.8em;">I</a>
+  <a href="#letter-j" style="margin: 0 4px; padding: 4px 8px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.8em;">J</a>
+  <a href="#letter-k" style="margin: 0 4px; padding: 4px 8px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.8em;">K</a>
+  <a href="#letter-l" style="margin: 0 4px; padding: 4px 8px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.8em;">L</a>
+  <a href="#letter-m" style="margin: 0 4px; padding: 4px 8px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.8em;">M</a>
+  <a href="#letter-n" style="margin: 0 4px; padding: 4px 8px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.8em;">N</a>
+  <a href="#letter-o" style="margin: 0 4px; padding: 4px 8px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.8em;">O</a>
+  <a href="#letter-p" style="margin: 0 4px; padding: 4px 8px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.8em;">P</a>
+  <a href="#letter-q" style="margin: 0 4px; padding: 4px 8px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.8em;">Q</a>
+  <a href="#letter-r" style="margin: 0 4px; padding: 4px 8px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.8em;">R</a>
+  <a href="#letter-s" style="margin: 0 4px; padding: 4px 8px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.8em;">S</a>
+  <a href="#letter-t" style="margin: 0 4px; padding: 4px 8px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.8em;">T</a>
+  <a href="#letter-u" style="margin: 0 4px; padding: 4px 8px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.8em;">U</a>
+  <a href="#letter-v" style="margin: 0 4px; padding: 4px 8px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.8em;">V</a>
+  <a href="#letter-w" style="margin: 0 4px; padding: 4px 8px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.8em;">W</a>
+  <a href="#letter-x" style="margin: 0 4px; padding: 4px 8px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.8em;">X</a>
+  <a href="#letter-y" style="margin: 0 4px; padding: 4px 8px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.8em;">Y</a>
+  <a href="#letter-z" style="margin: 0 4px; padding: 4px 8px; background-color: #613920; color: #fff; text-decoration: none; border-radius: 4px; font-size: 0.8em;">Z</a>
+</div>
+
+<a name="letter-a"></a>## A
 
 **Abiding** — Continually remaining in Christ and walking in agreement with Him, allowing His life and character to be expressed through ours. Remaining in Christ and allowing His words to remain active within you.
 
@@ -45,7 +74,9 @@ image:
 
 **Awe** — A deep sense of wonder and reverence for God's greatness. It's the feeling you get when you truly realize how powerful and majestic El Shaddai is, which helps you trust Him completely.
 
-## C
+<a name="letter-b"></a>## B
+
+<a name="letter-c"></a>## C
 
 **Captivity (Captive Thought)** — A thought that has been brought under the authority and obedience of Christ.
 
@@ -57,15 +88,17 @@ image:
 
 **Character Development** — The progressive process of bringing a believer's personality and conduct into agreement with God's nature.
 
+**Cleave** — To adhere, attach, or pursue God with passion and resolve. It indicates a greater level of passion and commitment than simply 'staying attached.'
+
 **Closure** — Knowing that a hard time is over. It's the confidence that what you are going through right now is temporary and will eventually reach a peaceful end.
 
 **Course Correction** — The Holy Spirit's adjustment of a believer's direction so that he or she remains aligned with God's path.
 
 **Course of This World** — The pathway described in Ephesians 2 as being associated with the prince of the power of the air and disobedience.
 
-**Covenant** — The established relationship with God from which believers can confidently approach Him.
-
 **Corporate Authority** — Believers joining together in agreement and exercising authority as the body of Christ.
+
+**Corporate Calling** — Understanding your purpose as connected to the body of Christ and the people God has called you to serve.
 
 **Cloud of Witnesses** — The people of faith who came before us. Their lives are examples of endurance, allowing us to build on their foundation and fulfill our own part in God's story.
 
@@ -75,7 +108,7 @@ image:
 
 **Conformed to Christ** — The process of becoming more like Jesus through the work of the Holy Spirit.
 
-**Corporate Calling** — Understanding your purpose as connected to the body of Christ and the people God has called you to serve.
+**Conformed to Christ** — The process of becoming more like Jesus through the work of the Holy Spirit.
 
 **Counsel** — Wisdom and direction that provides perspective and helps prevent unnecessary failure in our plans and decisions.
 
@@ -83,7 +116,9 @@ image:
 
 **Cultural Pressure** — The force of societal trends that try to convince us to change our values to fit in. Dwelling with God strengthens us to resist this and choose God's ways.
 
-## D
+**Covenant** — The established relationship with God from which believers can confidently approach Him.
+
+<a name="letter-d"></a>## D
 
 **Day, of Jesus Christ** — The future day of completion and reward for the good work God begins in a believer.
 
@@ -105,17 +140,21 @@ image:
 
 **Diligence** — Working hard and staying consistent even when you're tired. It means keeping up the spiritual work of praying and reading your Bible every day, not just when you feel like it. Continuing to seek God, study, work, and remain faithful even when progress appears slow.
 
-**Discernment** — Having spiritual eyes to see what is really happening. The ability to recognize and understand what agrees with God's will.
+**Discernment** — Having spiritual eyes to see what is really happening. The ability to recognize and understand what agrees with God's will and doctrines so you will not be deceived, and can help others not be deceived.
 
 **Discipline** — The training or correction you receive from God. Spiritual training that may be uncomfortable but produces the peaceful fruit of righteousness.
 
 **Discovery Journey** — The process of discovering God, His purpose, what He has placed within you, and where you fit within His plan.
 
+**Divine Nature** — The spiritual life and character of God that awakens in a person upon the born-again experience. It is the new capacity to think and respond like God rather than like the world.
+
 **Divine Timing** — God's coordination of the individual steps, people, opportunities, and circumstances involved in fulfilling His purposes.
 
 **Dominion of Darkness** — The spiritual realm from which believers are delivered through salvation.
 
-## E
+**Dual Nature (Soul vs. Spirit)** — The reality that a believer has both a physical body and a spiritual nature (the soul being the mind, will, and emotions, and the spirit being the new creation). The Word of God distinguishes between the two, as the soul often needs renewal while the spirit is already made new.
+
+<a name="letter-e"></a>## E
 
 **Ear to Hear** — Spiritual sensitivity to recognize and respond to the Holy Spirit's voice. It's having a heart tuned into God's direction and correction.
 
@@ -125,11 +164,11 @@ image:
 
 **Endorsement** — Public support or approval, often referring to standing in agreement with what God has already done.
 
-**Enforcement** — Standing in and applying what Christ has already accomplished through His victory.
-
 **Endurance** — Continuing faithfully through difficulty. It's the ability to keep going when things are tough, trusting that God remains faithful. It is rooted in confidence in divine character and promises.
 
 **Engagement** — Actively involving God in your life. Instead of hiding from your problems, you intentionally bring them to Him in prayer and ask Him to work in them.
+
+**Enforcement** — Standing in and applying what Christ has already accomplished through His victory.
 
 **Established** — Becoming stronger, more stable, and confident in God through our relationship with Him. It's a process of spiritual growth where we become more grounded, mature, and anchored in who He is.
 
@@ -137,13 +176,15 @@ image:
 
 **Expectancy** — A faith-filled anticipation that God can and will intervene supernaturally, refusing to give up hope when circumstances seem impossible.
 
-## F
+<a name="letter-f"></a>## F
 
 **Faith** — The means by which believers live in confidence concerning spiritual realities that are not naturally visible.
 
 **Faithfulness** — God's dependable and trustworthy character. It means He never changes, and He always keeps His promises. Consistently doing what God has placed before you, whether the assignment appears large or small.
 
 **Fear of the Lord** — A deep respect and awe for God... not terror but profound respect. Reverence for God that recognizes Him as Almighty and produces humility and willingness to change.
+
+**Favor** — Unmerited divine approval and open doors that result from obedience and love for God. It is the visible evidence that God is working on your behalf.
 
 **Five-Fold Ministry** — The five ministry gifts given to the Church (apostles, prophets, evangelists, pastors, and teachers) to equip and build up the Body of Christ toward maturity and unity.
 
@@ -155,7 +196,7 @@ image:
 
 **Free Will** — The God-given ability to make genuine choices. God desires relationship but won't force us; we must willingly choose to draw near, listen, and obey.
 
-## G
+<a name="letter-g"></a>## G
 
 **Good Works** — The actions and opportunities God prepared beforehand for believers to walk in as the fruit of their life in Christ.
 
@@ -169,7 +210,7 @@ image:
 
 **Guidance** — The Holy Spirit's direction as the believer begins walking out God's purpose step by step.
 
-## H
+<a name="letter-h"></a>## H
 
 **Heavenly Calling** — The calling shared by all believers who have been set apart for God's purposes.
 
@@ -185,33 +226,39 @@ image:
 
 **Hope** — A confident expectation that gets you through the night. It's the belief that God hasn't forgotten you and that He has a good ending planned for your story.
 
-## I
+<a name="letter-i"></a>## I
 
 **Imitator of God** — A call to act like God. Just as a child copies a parent, we observe God's character (love, patience, justice) and reflect it in our own actions.
 
 **Impartation** — The communication of spiritual wisdom and understanding to those prepared to receive it.
 
+**Influence** — The transformative effect of God's presence on our thoughts, words, and character. It's the process of becoming more like Him through continual closeness.
+
 **Inheritance** — What believers receive through their relationship and covenant with Jesus Christ, including spiritual blessings, calling, and the greatness of God's power. What belongs to believers as children of God and fellow heirs with Christ.
 
-**Influence** — The transformative effect of God's presence on our thoughts, words, and character. It's the process of becoming more like Him through continual closeness.
+**Innocence** — The believer's forgiven status because past sins have been washed away.
 
 **Instruction** — Direction and understanding God provides concerning the way a believer should go.
 
 **Intimacy** — Being very close to God... highest level of spiritual relationship. The continual pursuit of personally knowing Jesus Christ more deeply.
 
-**Innocence** — The believer's forgiven status because past sins have been washed away.
+**Intercession** — Prayer in which the Holy Spirit helps believers pray concerning situations where they do not know what should be prayed.
 
 **Intercessor** — The Holy Spirit representing believers in prayer, stepping in to help carry burdens, and bringing them into agreement with God's perfect will.
 
-**Intercession** — Prayer in which the Holy Spirit helps believers pray concerning situations where they do not know what should be prayed.
-
 **Irrevocable** — Not withdrawn or taken back; used concerning God's gifts and calling.
 
-## L
+<a name="letter-j"></a>## J
+
+<a name="letter-k"></a>## K
+
+<a name="letter-l"></a>## L
+
+**Love (Biblical)** — Love = Obedience. Love is not just a feeling; it is demonstrated by keeping God's commandments. True love for God is obedience, not just emotion.
 
 **Lofty Opinions** — Prideful ideas or beliefs that exalt themselves above the knowledge of God.
 
-## M
+<a name="letter-m"></a>## M
 
 **Manifestation** — The visible expression or experience of God's goodness and presence.
 
@@ -221,7 +268,7 @@ image:
 
 **Momentum** — The forward movement of your spiritual life. If you stop, you lose ground; if you keep going, you make progress and grow stronger in your faith.
 
-## N
+<a name="letter-n"></a>## N
 
 **New Creation** — The believer's identity in Christ in which the old has passed away and the new has come.
 
@@ -229,11 +276,13 @@ image:
 
 **No Condemnation** — The believer's position in Christ in which the case against them has been settled through what Jesus accomplished.
 
-## O
+**No Neutral Ground** — The spiritual principle that there is no middle ground in the Christian life; you are either actively engaged in spiritual growth and warfare, or you are losing ground to the enemy. Passive faith is insufficient.
+
+<a name="letter-o"></a>## O
 
 **Overcomer** — Someone who doesn't give up when things get hard. They choose to stand firm in faith and respond to God, living a lifestyle of perseverance.
 
-## P
+<a name="letter-p"></a>## P
 
 **Participation** — Actively working with God through prayer, obedience, and faith. It's recognizing that while God is sovereign, He expects us to play our part in our spiritual growth.
 
@@ -263,19 +312,17 @@ image:
 
 **Purpose of the Lord** — God's intention that remains greater than the many plans formed by human reasoning.
 
-## R
+<a name="letter-q"></a>## Q
 
-**Royal Priesthood** — The corporate identity God gives His people as a priesthood belonging to Him.
-
-**Ruler of This World** — The title Jesus uses in John 14:30 for Satan in the context discussed in this session.
-
-**Revelation** — Understanding made known by the Holy Spirit rather than discovered through natural reasoning alone. Spiritual truth made known to believers through the Holy Spirit, illuminating things of God that were once hidden.
-
-**Renewal of the Mind** — Replacing worldly patterns of thinking with the truth of God's Word.
+<a name="letter-r"></a>## R
 
 **Refuge** — A safe place to run to when danger is near. Spiritually, it means God is the first place we go when we feel fear or vulnerability, rather than running away or handling it alone.
 
 **Refute** — To argue against something false. It means you don't accept the enemy's accusations; you stand your ground and declare God's truth instead.
+
+**Renewal of the Mind** — Replacing worldly patterns of thinking with the truth of God's Word.
+
+**Renewing the Mind** — The active process of replacing worldly, cultural, or anti-Christ mindsets with the truth of God’s Word. It is essential for spiritual survival and for proving God’s perfect will.
 
 **Rest** — A spiritual state of peace and security God provides. It's like the "Promised Land" for the soul—a place of fulfillment entered through faith, not striving or doubt.
 
@@ -283,9 +330,15 @@ image:
 
 **Resist** — To push back forcefully against opposition rather than passively accepting it.
 
+**Righteousness** — Right standing with God. Jesus is our righteousness, and He desires for believers to walk in righteousness and justice.
+
 **Reward** — The blessing or victory you receive for staying faithful. It's the good thing God gives you in the future because you trusted Him in the difficult present.
 
-## S
+**Royal Priesthood** — The corporate identity God gives His people as a priesthood belonging to Him.
+
+**Ruler of This World** — The title Jesus uses in John 14:30 for Satan in the context discussed in this session.
+
+<a name="letter-s"></a>## S
 
 **Scorched Places** — Difficult seasons in which circumstances may be challenging while God's provision and guidance remain available.
 
@@ -304,6 +357,8 @@ image:
 **Skill Set** — Abilities developed through training, practice, education, and experience that can prepare a person to fulfill God's call.
 
 **Soul** — The mind, will, and emotions of a person.
+
+**Soul vs. Spirit** — The distinction between the soul (mind, will, and emotions) which must be renewed, and the spirit (the eternal part of you) which is made new at conversion. Many Christians operate only at the soul level, lacking the depth of spiritual engagement.
 
 **Spirit** — The eternal part of a person that is born again and able to receive spiritual truth.
 
@@ -331,23 +386,27 @@ image:
 
 **Spiritual Warfare** — The conflict believers encounter involving spiritual opposition rather than merely natural circumstances or people.
 
+**Stand** — To maintain and defend the spiritual position already provided rather than attempting to earn or acquire it.
+
+**Standing** — Maintaining and defending the spiritual position already provided rather than attempting to earn or acquire it.
+
 **Sober-Minded** — Being mentally alert, aware, disciplined, and prepared rather than spiritually careless.
 
 **Special Call** — The particular purpose and assignment God has prepared for an individual's life.
-
-**Stand** — To maintain and defend the spiritual position already provided rather than attempting to earn or acquire it.
 
 **Standby** — The Holy Spirit continually present and ready to intervene whenever help is needed, like emergency personnel always on alert.
 
 **Strengthener** — The Holy Spirit supplying supernatural strength and power when human ability is insufficient or exhausted.
 
-**Submission** — Yielding personal plans, decisions, and commitments to God's will rather than acting independently; willingly placing yourself under His authority and living under His leadership.
+**Submission** — Yielding personal plans, decisions, and commitments to God's will rather than acting independently. Willingly placing yourself under God's authority and yielding your life to His leadership.
 
 **Stronghold** — A fortified place of safety. It's the confidence and stability you build in your spirit that keeps you from being shaken by difficult circumstances. In the context of spiritual warfare, it also refers to arguments, lofty opinions, and patterns of thought that oppose the knowledge of God.
 
 **Supernatural Peace** — Specifically refers to the peace that surpasses understanding (Philippians 4:7).
 
-## T
+**Sword of the Spirit** — The Word of God, used as a spiritual weapon to pull down strongholds, counter lies, and discern truth from error.
+
+<a name="letter-t"></a>## T
 
 **Thanksgiving** — Maintaining gratitude toward God while praying and waiting for the answer.
 
@@ -359,7 +418,7 @@ image:
 
 **Tribulation** — Trouble or pressure that comes from living in this world. Jesus said we would have tribulation, but this doesn't mean God has left us; it just means we need His strength.
 
-## U
+<a name="letter-u"></a>## U
 
 **Understanding** — Spiritual comprehension that goes beyond simply hearing and enables believers to properly respond to what God has revealed.
 
@@ -371,11 +430,11 @@ image:
 
 **Upward Call** — The call of God in Christ toward which the believer continues pressing.
 
-## V
+<a name="letter-v"></a>## V
 
 **Vindication** — God proving you right and clearing your name. It's the moment He steps in to show that the enemy's lies were wrong and that He is faithful to His promises.
 
-## W
+<a name="letter-w"></a>## W
 
 **Watchful** — Maintaining spiritual awareness because the adversary may operate without immediately revealing his presence. Remaining spiritually alert and expectant after praying.
 
@@ -385,10 +444,14 @@ image:
 
 **Wisdom** — God-given understanding that helps believers make effective, Spirit-led decisions and walk in alignment with His purposes.
 
-**Works of the Devil** — The sinful and destructive works that the Son of God appeared to destroy.
-
 **Workmanship** — The believer as God's creation, project, or work of art being formed in Christ Jesus. The believer as God's ongoing project—someone He is forming, developing, and preparing for.
 
-## Y
+**Works of the Devil** — The sinful and destructive works that the Son of God appeared to destroy.
+
+<a name="letter-x"></a>## X
+
+<a name="letter-y"></a>## Y
 
 **Yoke** — Jesus' instruction and guidance. It means agreeing to learn from Him and letting Him carry your burden so you can walk with Him instead of trying to carry it alone.
+
+<a name="letter-z"></a>## Z
