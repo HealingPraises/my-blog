@@ -2,11 +2,11 @@
   The CSS in this style tag is based off of Bear Blog's default CSS.
   https://github.com/HermanMartinus/bearblog/blob/297026a877bc2ab2b3bdfbd6b9f7961c350917dd/templates/styles/blog/default.css
   License MIT: https://github.com/HermanMartinus/bearblog/blob/master/LICENSE.md
- */
+*/
 
 :root {
 	--accent: #563019;
---accent-dark: #422615;   
+--accent-dark: #422615;
 	--black: 15, 18, 25;
 	--gray: 96, 115, 159;
 	--gray-light: 229, 233, 240;
@@ -21,7 +21,7 @@ body {
 	margin: 0;
 	padding: 0;
 	text-align: left;
-	background: linear-gradient(rgba(210, 175, 130, 0.25), #fff) no-repeat;   
+	background: linear-gradient(rgba(210, 175, 130, 0.25), #fff) no-repeat;
 	background-size: 100% 600px;
 	word-wrap: break-word;
 	overflow-wrap: break-word;
@@ -209,11 +209,4 @@ img {
 /* Reserve space for the image to stop the "flicker" */
 .recipe-image-wrapper img {
   contain: layout;
-}
-/* Force recipe thumbnails to be perfect squares */
-.recipe-thumbnail {
-  width: 100%;
-  aspect-ratio: 1 / 1;
-  object-fit: cover;
-  border-radius: 12px;
 }

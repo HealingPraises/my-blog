@@ -77,14 +77,14 @@ const allTags = [...new Set(recipes.flatMap((r) => r.data.tags || []))].sort();
   ul li:first-child .recipe-image-wrapper {
     margin: 0 auto 0.5rem;
   }
-  ul li .recipe-image-wrapper {
+   ul li .recipe-image-wrapper {
     width: 100px;
     height: 100px;
     overflow: hidden;
     border-radius: 12px;
     margin-bottom: 0.5rem;
-    background-color: #FDFBF9;
-    contain: strict;
+        background-color: #FDFBF9;
+    background-image: url('data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7');
   }
   ul li .recipe-image-wrapper img {
     width: 100px;
@@ -126,7 +126,7 @@ const allTags = [...new Set(recipes.flatMap((r) => r.data.tags || []))].sort();
       font-size: 1.563em;
     }
   }
-</style>   
+</style>
   </head>
   <body>
     <Header />
@@ -159,7 +159,7 @@ const allTags = [...new Set(recipes.flatMap((r) => r.data.tags || []))].sort();
       ))}
     </ul>
   </section>
-</main>   
+</main>
     <Footer />
    <script is:inline>
   // Search filter
@@ -193,6 +193,6 @@ const allTags = [...new Set(recipes.flatMap((r) => r.data.tags || []))].sort();
       });
     });
   });
-</script>   
+</script>
   </body>
 </html>
