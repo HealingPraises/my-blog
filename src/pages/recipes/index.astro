@@ -86,12 +86,11 @@ const allTags = [...new Set(recipes.flatMap((r) => r.data.tags || []))].sort();
         background-color: #FDFBF9;
     background-image: url('data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7');
   }
-  ul li .recipe-image-wrapper img {
-    width: 100px;
-    height: 100px;
+   ul li .recipe-image-wrapper img {
+    width: 100%;
+    height: 100%;
     object-fit: cover;
     display: block;
-    image-rendering: -webkit-optimize-contrast;
   }
   ul li .title {
     margin: 0;
