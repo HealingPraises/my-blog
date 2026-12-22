@@ -1,5 +1,5 @@
 ---
-title: "Unified Definitions List"
+title: "Master Definitions List"
 description: "173 alphabetized spiritual definitions from The Shadow of El Shaddai course, Levels 1 through 9."
 pubDate: 2026-12-21T12:00:00
 tags: ["warrior-notes", "study", "foundational", "definitions"]
@@ -11,7 +11,7 @@ image:
 <div style="display: flex; gap: 20px; align-items: center; margin-bottom: 2em;">
   <img src="/Definitions.jpg" alt="Picture of definitions in a dictionary" style="max-width: 150px; height: auto; border-radius: 8px;" />
   <blockquote style="border-left: 4px solid #613920; padding: 0 0 0 20px; font-style: italic; color: #613920; margin: 0;">
-    "For he shall give his angels charge over thee, to keep thee in all thy ways." — Psalm 91:11 (KJV)
+    "Some of the key terms defined in a similar fashion to how they are used in the Warrior Notes classes that may be helpful for your studies."
   </blockquote>
 </div>
 

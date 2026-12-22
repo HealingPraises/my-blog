@@ -1,7 +1,7 @@
 ---
 title: "Whole-Wheat French Bread"
 description: "A wholesome whole-wheat french bread with a crisp crust and soft interior. Perfect for garlic butter spreading."
-pubDate: 2026-12-19T12:50:00
+pubDate: 2026-12-20T12:00:00
 tags: ["bread", "dinner", "whole-wheat"]
 image:
   url: "/FrenchBread.jpg"

@@ -1,7 +1,7 @@
 ---
 title: "Zucchini Bread"
 description: "A moist, wholesome zucchini bread made with whole-wheat flour, applesauce, and toasted pecans."
-pubDate: 2026-12-19T12:40:00
+pubDate: 2026-12-20T12:40:00
 tags: ["bread", "zucchini", "whole-wheat", "breakfast"]
 image:
   url: "/ZucchiniBread.jpg"
