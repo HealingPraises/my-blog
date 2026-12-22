@@ -60,7 +60,11 @@ const allTags = [...new Set(resources.flatMap((r) => r.data.tags || []))].sort()
     text-align: center;
   }
  ul li:first-child img {
-    width: 100%;
+    max-width: 300px;
+    width: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 12px;
   }
   ul li:first-child .title {
     font-size: 2.369rem;

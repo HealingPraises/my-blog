@@ -62,8 +62,12 @@ const allTags = [...new Set(posts.flatMap((p) => p.data.tags || []))].sort();
     margin-bottom: 1rem;
     text-align: center;
   }
-  ul li:first-child img {
-    width: 100%;
+   ul li:first-child img {
+    max-width: 300px;
+    width: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 12px;
   }
   ul li:first-child .title {
     font-size: 2.369rem;
