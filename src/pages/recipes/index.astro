@@ -32,7 +32,7 @@ const allTags = [...new Set(recipes.flatMap((r) => r.data.tags || []))].sort();
     color: #3A1F0D;
 }
 #search input:hover {
-    border: 3px solid #613920;
+    border: 3px solid #61390;
 }
 #search input:focus {
     background-color: #B89880;
@@ -74,21 +74,24 @@ const allTags = [...new Set(recipes.flatMap((r) => r.data.tags || []))].sort();
   ul li:first-child .date {
     text-align: center;
   }
+  ul li:first-child .recipe-image-wrapper {
+    margin: 0 auto 0.5rem;
+  }
   ul li .recipe-image-wrapper {
     width: 100px;
     height: 100px;
     overflow: hidden;
     border-radius: 12px;
     margin-bottom: 0.5rem;
+    background-color: #FDFBF9;
+    contain: strict;
   }
   ul li .recipe-image-wrapper img {
-    width: 100%;
-    height: 100%;
+    width: 100px;
+    height: 100px;
     object-fit: cover;
     display: block;
-  }
-  ul li:first-child .recipe-image-wrapper {
-    margin: 0 auto 0.5rem;
+    image-rendering: -webkit-optimize-contrast;
   }
   ul li .title {
     margin: 0;
@@ -144,7 +147,7 @@ const allTags = [...new Set(recipes.flatMap((r) => r.data.tags || []))].sort();
           <a href={`/recipes/${recipe.id}/`}>
             {recipe.data.image && (
               <div class="recipe-image-wrapper">
-                <img src={recipe.data.image.url} alt={recipe.data.image.alt} class="recipe-thumbnail" />
+                <img src={recipe.data.image.url} alt={recipe.data.image.alt} class="recipe-thumbnail" width="100" height="100" />
               </div>
             )}
             <h4 class="title">{recipe.data.title}</h4>
