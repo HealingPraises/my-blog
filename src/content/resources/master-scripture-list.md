@@ -110,6 +110,8 @@ image:
 
 **1 Corinthians 12:4–7** — *"Now there are diversities of gifts, but the same Spirit. And there are differences of administrations, but the same Lord. And there are diversities of operations, but it is the same God which worketh all in all. But the manifestation of the Spirit is given to every man to profit withal."*
 
+**1 Corinthians 14:1** — *"Follow after charity, and desire spiritual gifts, but rather that ye may prophesy."*
+
 **1 Corinthians 15:33** — *"Be not deceived: evil communications corrupt good manners."*
 
 <a name="1-john"></a>## 1 John
@@ -126,6 +128,8 @@ image:
 
 <a name="1-kings"></a>## 1 Kings
 
+**1 Kings 18:38** — *"Then the fire of the Lord fell, and consumed the burnt sacrifice, and the wood, and the stones, and the dust, and licked up the water that was in the trench."*
+
 <a name="1-peter"></a>## 1 Peter
 
 **1 Peter 2:9** — *"But ye are a chosen generation, a royal priesthood, an holy nation, a peculiar people; that ye should shew forth the praises of him who hath called you out of darkness into his marvellous light:"*
@@ -141,6 +145,8 @@ image:
 <a name="1-samuel"></a>## 1 Samuel
 
 <a name="1-thessalonians"></a>## 1 Thessalonians
+
+**1 Thessalonians 5:19–21** — *"Quench not the Spirit. Despise not prophesyings. Prove all things; hold fast that which is good."*
 
 **1 Thessalonians 5:23–24** — *"And the very God of peace sanctify you wholly; and I pray God your whole spirit and soul and body be preserved blameless unto the coming of our Lord Jesus Christ. Faithful is he that calleth you, who also will do it."*
 
@@ -290,8 +296,6 @@ image:
 
 **Isaiah 6:6–8** — *"Also I saw the Lord sitting upon a throne, high and lifted up, and his train filled the temple. Above it stood the seraphims: each one had six wings; with twain he covered his face, and with twain he covered his feet, and with twain he did fly. And one cried unto another, and said, Holy, holy, holy, is the LORD of hosts: the whole earth is full of his glory. Then said I, Woe is me! for I am undone; because I am a man of unclean lips, and I dwell in the midst of a people of unclean lips: for mine eyes have seen the King, the LORD of hosts. Then flew one of the seraphims unto me, having a live coal in his hand, which he had taken with the tongs from off the altar: And he laid it upon my mouth, and said, Lo, this hath touched thy lips; and thine iniquity is taken away, and thy sin is pardoned. Also I heard the voice of the Lord, saying, Whom shall I send, and who will go for us? Then said I, Here am I; send me."*
 
-**Isaiah 6:8** — *"Also I heard the voice of the Lord, saying, Whom shall I send, and who will go for us? Then said I, Here am I; send me."*
-
 **Isaiah 9:6** — *"For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counselor, The mighty God, The everlasting Father, The Prince of Peace."*
 
 **Isaiah 41:10** — *"Fear thou not; for I am with thee: be not dismayed; for I am thy God: I will strengthen thee; yea, I will help thee; yea, I will uphold thee with the right hand of my righteousness."*
@@ -350,6 +354,8 @@ image:
 
 **John 15:16** — *"Ye have not chosen me, but I have chosen you, and ordained you, that ye should go and bring forth fruit, and that your fruit should remain: that whatsoever ye shall ask of the Father in my name he may give you."*
 
+**John 15:18–20** — *"If the world hate you, ye know that it hated me before it hated you. If ye were of the world, the world would love his own: but because ye are not of the world, but I have chosen you out of the world, therefore the world hateth you. Remember the word that I said unto you, The servant is not greater than his lord. If they have persecuted me, they will also persecute you; if they have kept my saying, they will keep yours also."*
+
 **John 16:33** — *"These things have I spoken unto you, that in me ye might have peace. In the world ye shall have tribulation: but be of good cheer; I have overcome the world."*
 
 **John 21:15–17** — *"So when they had dined, Jesus saith to Simon Peter, Simon, son of Jonas, lovest thou me more than these? He saith unto him, Yea, Lord; thou knowest that I love thee. He saith unto him, Feed my lambs. He saith to him again the second time, Simon, son of Jonas, lovest thou me? He saith unto him, Yea, Lord; thou knowest that I love thee. He saith unto him, Feed my sheep. He saith unto him the third time, Simon, son of Jonas, lovest thou me? Peter was grieved because he said unto him the third time, Lovest thou me? And he said unto him, Lord, thou knowest all things; thou knowest that I love thee. Jesus saith unto him, Feed my sheep."*
@@ -357,6 +363,8 @@ image:
 <a name="jonah"></a>## Jonah
 
 <a name="joshua"></a>## Joshua
+
+**Joshua 1:9** — *"Have not I commanded thee? Be strong and of a good courage; be not afraid, neither be thou dismayed: for the Lord thy God is with thee whithersoever thou goest."*
 
 <a name="jude"></a>## Jude
 
@@ -438,61 +446,65 @@ image:
 
 <a name="psalms"></a>## Psalms
 
-**Psalms 8:5** — *"But thou hast made him a little lower than the angels, and hast crowned him with glory and honour."*
+**Psalm 8:5** — *"But thou hast made him a little lower than the angels, and hast crowned him with glory and honour."*
 
-**Psalms 18:2** — *"The LORD is my rock, and my fortress, and my deliverer; my God, my strength, in whom I will trust; my buckler, and the horn of my salvation, and my shield."*
+**Psalm 18:2** — *"The LORD is my rock, and my fortress, and my deliverer; my God, my strength, in whom I will trust; my buckler, and the horn of my salvation, and my shield."*
 
-**Psalms 23:4** — *"Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me."*
+**Psalm 23:4** — *"Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me."*
 
-**Psalms 23:6** — *"Surely goodness and mercy shall follow me all the days of my life: and I will dwell in the house of the LORD for ever."*
+**Psalm 23:6** — *"Surely goodness and mercy shall follow me all the days of my life: and I will dwell in the house of the LORD for ever."*
 
-**Psalms 27:1** — *"The LORD is my light and my salvation; whom shall I fear? The LORD is the strength of my life; of whom shall I be afraid?"*
+**Psalm 27:1** — *"The LORD is my light and my salvation; whom shall I fear? The LORD is the strength of my life; of whom shall I be afraid?"*
 
-**Psalms 27:5** — *"For in the time of trouble he shall hide me in his pavilion: in the secret place of his tabernacle shall he hide me; he shall set me up upon a rock."*
+**Psalm 27:5** — *"For in the time of trouble he shall hide me in his pavilion: in the secret place of his tabernacle shall he hide me; he shall set me up upon a rock."*
 
-**Psalms 31:20** — *"Thou shalt hide them in the secret of thy presence from the pride of man: thou shalt keep them secretly in a pavilion from the strife of tongues."*
+**Psalm 31:20** — *"Thou shalt hide them in the secret of thy presence from the pride of man: thou shalt keep them secretly in a pavilion from the strife of tongues."*
 
-**Psalms 32:7** — *"Thou art my hiding place; thou shalt preserve me from trouble; thou shalt compass me about with songs of deliverance. Selah."*
+**Psalm 32:7** — *"Thou art my hiding place; thou shalt preserve me from trouble; thou shalt compass me about with songs of deliverance. Selah."*
 
-**Psalms 32:8** — *"I will instruct thee and teach thee in the way which thou shalt go: I will guide thee with mine eye."*
+**Psalm 32:8** — *"I will instruct thee and teach thee in the way which thou shalt go: I will guide thee with mine eye."*
 
-**Psalms 34:7** — *"The angel of the LORD encampeth round about them that fear him, and delivereth them."*
+**Psalm 34** — *"David changed his behaviour before them, and feigned himself mad in their hands, and scratched the gates of their door, and let his spittle fall down upon his beard. And said unto his servants, Let me go away, and ye shall see that I am mad. And the king said unto his servants, Lo, ye see this man is mad; why will ye bring him to me?"*
 
-**Psalms 34:17–19** — *"These righteous cry, and the LORD heareth, and delivereth them out of all their troubles. The LORD is nigh unto them that are of a broken heart; and saveth such as be of a troubled spirit. Many are the afflictions of the righteous: but the LORD delivereth him out of them all."*
+**Psalm 34:7** — *"The angel of the LORD encampeth round about them that fear him, and delivereth them."*
 
-**Psalms 37:4–5** — *"Delight thyself also in the LORD; and he shall give thee the desires of thine heart. Commit thy way unto the LORD; trust also in him; and he shall bring it to pass."*
+**Psalm 34:17–19** — *"These righteous cry, and the LORD heareth, and delivereth them out of all their troubles. The LORD is nigh unto them that are of a broken heart; and saveth such as be of a troubled spirit. Many are the afflictions of the righteous: but the LORD delivereth him out of them all."*
 
-**Psalms 37:23** — *"The steps of a good man are ordered by the Lord: and he delighteth in his way."*
+**Psalm 37:4–5** — *"Delight thyself also in the LORD; and he shall give thee the desires of thine heart. Commit thy way unto the LORD; trust also in him; and he shall bring it to pass."*
 
-**Psalms 46:1** — *"God is our refuge and strength, a very present help in trouble."*
+**Psalm 37:23** — *"The steps of a good man are ordered by the Lord: and he delighteth in his way."*
 
-**Psalms 90:17** — *"And let the beauty of the LORD our God be upon us: and establish thou the work of our hands upon us; yea, the work of our hands establish thou it."*
+**Psalm 46:1** — *"God is our refuge and strength, a very present help in trouble."*
 
-**Psalms 91:1–2** — *"He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty. I will say of the LORD, He is my refuge and my fortress: my God; in him will I trust."*
+**Psalm 90:17** — *"And let the beauty of the LORD our God be upon us: and establish thou the work of our hands upon us; yea, the work of our hands establish thou it."*
 
-**Psalms 91:3–4** — *"Surely he shall deliver thee from the snare of the fowler, and from the noisome pestilence. He shall cover thee with his feathers, and under his wings shalt thou trust: his truth shall be thy shield and buckler."*
+**Psalm 91:1–2** — *"He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty. I will say of the LORD, He is my refuge and my fortress: my God; in him will I trust."*
 
-**Psalms 91:5–6** — *"Thou shalt not be afraid for the terror by night; nor for the arrow that flieth by day; Nor for the pestilence that walketh in darkness; nor for the destruction that wasteth at noonday."*
+**Psalm 91:3–4** — *"Surely he shall deliver thee from the snare of the fowler, and from the noisome pestilence. He shall cover thee with his feathers, and under his wings shalt thou trust: his truth shall be thy shield and buckler."*
 
-**Psalms 91:7–8** — *"A thousand shall fall at thy side, and ten thousand at thy right hand; but it shall not come nigh thee. Only with thine eyes shalt thou behold and see the reward of the wicked."*
+**Psalm 91:5–6** — *"Thou shalt not be afraid for the terror by night; nor for the arrow that flieth by day; Nor for the pestilence that walketh in darkness; nor for the destruction that wasteth at noonday."*
 
-**Psalms 91:9–10** — *"Because thou hast made the LORD, which is my refuge, even the most High, thy habitation; There shall no evil befall thee, neither shall any plague come nigh thy dwelling."*
+**Psalm 91:7–8** — *"A thousand shall fall at thy side, and ten thousand at thy right hand; but it shall not come nigh thee. Only with thine eyes shalt thou behold and see the reward of the wicked."*
 
-**Psalms 91:11–12** — *"For he shall give his angels charge over thee, to keep thee in all thy ways. They shall bear thee up in their hands, lest thou dash thy foot against a stone."*
+**Psalm 91:9–10** — *"Because thou hast made the LORD, which is my refuge, even the most High, thy habitation; There shall no evil befall thee, neither shall any plague come nigh thy dwelling."*
 
-**Psalms 91:14–16** — *"Because he hath set his love upon me, therefore will I deliver him: I will set him on high, because he hath known my name. He shall call upon me, and I will answer him: I will be with him in trouble; I will deliver him, and honour him. With long life will I satisfy him, and shew him my salvation."*
+**Psalm 91:11–12** — *"For he shall give his angels charge over thee, to keep thee in all thy ways. They shall bear thee up in their hands, lest thou dash thy foot against a stone."*
 
-**Psalms 104:15** — *"And wine that maketh glad the heart of man, and oil to make his face to shine, and bread which strengtheneth man's heart."*
+**Psalm 91:13** - *"Thou shalt tread upon the lion and adder: the young lion and the dragon shalt thou trample under feet."*
 
-**Psalms 121:1–2** — *"I will lift up mine eyes unto the hills, from whence cometh my help. My help cometh from the LORD, which made heaven and earth."*
+**Psalm 91:14–16** — *"Because he hath set his love upon me, therefore will I deliver him: I will set him on high, because he hath known my name. He shall call upon me, and I will answer him: I will be with him in trouble; I will deliver him, and honour him. With long life will I satisfy him, and shew him my salvation."*
 
-**Psalms 121:7–8** — *"The LORD shall preserve thee from all evil: he shall preserve thy soul. The LORD shall preserve thy going out and thy coming in from this time forth, and even for evermore."*
+**Psalm 104:15** — *"And wine that maketh glad the heart of man, and oil to make his face to shine, and bread which strengtheneth man's heart."*
 
-**Psalms 128:2** — *"For thou shalt eat the labour of thine hands: happiness shalt thou have, and it shall be well with thee."*
+**Psalm 121:1–2** — *"I will lift up mine eyes unto the hills, from whence cometh my help. My help cometh from the LORD, which made heaven and earth."*
 
-**Psalms 139** — *"Search me, O God, and know my heart: try me, and know my thoughts: And see if there be any wicked way in me, and lead me in the way everlasting."*
+**Psalm 121:7–8** — *"The LORD shall preserve thee from all evil: he shall preserve thy soul. The LORD shall preserve thy going out and thy coming in from this time forth, and even for evermore."*
 
-**Psalms 139:14** — *"I will praise thee; for I am fearfully and wonderfully made: marvellous are thy works; and that my soul knoweth right well."*
+**Psalm 128:2** — *"For thou shalt eat the labour of thine hands: happiness shalt thou have, and it shall be well with thee."*
+
+**Psalm 139** — *"Search me, O God, and know my heart: try me, and know my thoughts: And see if there be any wicked way in me, and lead me in the way everlasting."*
+
+**Psalm 139:14** — *"I will praise thee; for I am fearfully and wonderfully made: marvellous are thy works; and that my soul knoweth right well."*
 
 **Psalm 139:16** — *"Thine eyes did see my substance, yet being unperfect; and in thy book all my members were written, which in continuance were fashioned, when as yet there was none of them."*
 
@@ -512,7 +524,11 @@ image:
 
 **Romans 8:10–11** — *"And if Christ be in you, the body is dead because of sin; but the Spirit is life because of righteousness. But if the Spirit of him that raised up Jesus from the dead dwell in you, he that raised up Christ from the dead shall also quicken your mortal bodies by his Spirit that dwelleth in you."*
 
+**Romans 8:28** — *"And we know that all things work together for good to them that love God, to them who are the called according to his purpose."*
+
 **Romans 8:14–17** — *"For as many as are led by the Spirit of God, they are the sons of God. For ye have not received the spirit of bondage again to fear; but ye have received the Spirit of adoption, whereby we cry, Abba, Father. The Spirit itself beareth witness with our spirit, that we are the children of God: And if children, then heirs; heirs of God, and joint-heirs with Christ; if so be we suffer with him, that we may be also glorified together."*
+
+**Romans 8:35–39** — *"Who shall separate us from the love of Christ? shall tribulation, or distress, or persecution, or famine, or nakedness, or peril, or sword? As it is written, For thy sake we are killed all the day long; we are accounted as sheep for the slaughter. Nay, in all these things we are more than conquerors through him that loved us. For I am persuaded, that neither death, nor life, nor angels, nor principalities, nor powers, nor things present, nor things to come, Nor height, nor depth, nor any other creature, shall be able to separate us from the love of God, which is in Christ Jesus our Lord."*
 
 **Romans 8:18** — *"For I reckon that the sufferings of this present time are not worthy to be compared with the glory which shall be revealed in us."*
 

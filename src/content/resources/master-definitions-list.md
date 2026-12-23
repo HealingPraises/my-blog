@@ -48,9 +48,9 @@ image:
 
 **Abiding** — Continually remaining in Christ and walking in agreement with Him, allowing His life and character to be expressed through ours. Remaining in Christ and allowing His words to remain active within you.
 
-**Abundance** — Often linked to God's provision.
+**Abundance** — God's generous provision that meets our needs and enables us to bless others. It is rooted in His character as a generous Father, not in our circumstances.
 
-**Abundant Supply** — God has already planted within believers the virtues necessary for godly character.
+**Abundant Supply** — The truth that God has already placed within believers the spiritual virtue and capacity necessary for godly living. We draw from His internal reserve, not our own.
 
 **Accuser** — A description of Satan in Revelation 12, emphasizing his activity of accusation against believers.
 
@@ -76,45 +76,52 @@ image:
 
 <a name="letter-b"></a>## B
 
+**Baptism of Fire** — The emphasis on Matthew 3:11 and Jesus baptizing with the Holy Spirit and fire, representing an empowered life yielded to the Holy Spirit.
+
+
 <a name="letter-c"></a>## C
 
 **Captivity (Captive Thought)** — A thought that has been brought under the authority and obedience of Christ.
 
-**Checkpoints** — Stages of development, training, obedience, and growth encountered while progressing toward God's purpose.
+**Challenge by Fire** — Situations where truth and falsehood confront each other, allowing God to demonstrate His power and vindicate His people. (Elijah's confrontation on Mount Carmel) 
 
-**Christ, Mind of** — The spiritual capacity given to believers to understand the things of God through His Spirit.
+**Checkpoints** — Stages of development, obedience, and training encountered while progressing toward God's purpose. They mark growth and readiness for greater assignments.
+
+**Christ, Mind of** — The spiritual capacity given to believers to understand the things of God through His Spirit (1 Corinthians 2:16).
 
 **Character** — The person you become when you keep trusting God through hard times. It's the spiritual maturity and strength that grows inside you during a trial.
 
-**Character Development** — The progressive process of bringing a believer's personality and conduct into agreement with God's nature.
+**Character Development** — The progressive process of bringing a believer's personality and conduct into agreement with God's nature, shaped through obedience and experience.
 
 **Cleave** — To adhere, attach, or pursue God with passion and resolve. It indicates a greater level of passion and commitment than simply 'staying attached.'
 
-**Closure** — Knowing that a hard time is over. It's the confidence that what you are going through right now is temporary and will eventually reach a peaceful end.
+**Closure** — Knowing that a hard time is over.  The confident assurance that a difficult season has reached its God-ordained end, allowing you to move forward in peace.
 
-**Course Correction** — The Holy Spirit's adjustment of a believer's direction so that he or she remains aligned with God's path.
+**Courage** — Choosing not to surrender to fear because of confidence that God is present.
 
-**Course of This World** — The pathway described in Ephesians 2 as being associated with the prince of the power of the air and disobedience.
+**Course Correction** — The Holy Spirit's adjustment of a believer's direction to keep them aligned with God's will.
 
-**Corporate Authority** — Believers joining together in agreement and exercising authority as the body of Christ.
+**Course of This World** — The prevailing system of values and patterns opposed to God, described in Ephesians 2:2 as being influenced by the prince of the power of the air.
+
+**Corporate Authority** — Believers joining together in agreement and exercising the authority Christ has given to His Church as a unified body.
 
 **Corporate Calling** — Understanding your purpose as connected to the body of Christ and the people God has called you to serve.
 
-**Cloud of Witnesses** — The people of faith who came before us. Their lives are examples of endurance, allowing us to build on their foundation and fulfill our own part in God's story.
+**Cloud of Witnesses** — The great cloud of faithful believers described in Hebrews 12 who have gone before us, whose lives encourage and inspire us to run our race with endurance.
 
 **Comforter** — The Holy Spirit bringing peace, encouragement, stability, and reassurance to believers during times of difficulty.
 
-**Confidence** — Assurance in prayer that develops from knowing God's revealed will and believing what He has said. The deep security that comes from knowing your value is established in God. It allows you to face life with stability, regardless of others' opinions.
+**Confidence** —Deep assurance in prayer that comes from knowing God's character and revealed will. It is the stability that allows you to face life regardless of circumstances or others' opinions. The deep security that comes from knowing your value is established in God. 
+
+**Conformed to Christ** — The ongoing process of becoming more like Jesus in character and conduct through the transformative work of the Holy Spirit.
 
 **Conformed to Christ** — The process of becoming more like Jesus through the work of the Holy Spirit.
 
-**Conformed to Christ** — The process of becoming more like Jesus through the work of the Holy Spirit.
-
-**Counsel** — Wisdom and direction that provides perspective and helps prevent unnecessary failure in our plans and decisions.
+**Counsel** — Wisdom and direction that provides perspective, prevents unnecessary failure, and helps align our plans and decisions with His will.
 
 **Counselor** — The Holy Spirit personally providing instruction, wisdom, correction, and direction to believers.
 
-**Cultural Pressure** — The force of societal trends that try to convince us to change our values to fit in. Dwelling with God strengthens us to resist this and choose God's ways.
+**Cultural Pressure** — The force of societal trends that try to convince us to change our values to fit in. Dwelling with God strengthens us to resist this and choose God's ways instead.
 
 **Covenant** — The established relationship with God from which believers can confidently approach Him.
 
@@ -122,29 +129,29 @@ image:
 
 **Day, of Jesus Christ** — The future day of completion and reward for the good work God begins in a believer.
 
-**Deep Things of God** — The deeper things of God's heart, thoughts, purposes, and wisdom that the Holy Spirit searches and reveals.
+**Deep Things of God** — The deeper things of God's heart, thoughts, purposes, and wisdom that the Holy Spirit searches and reveals; spiritually revealed by the Holy Spirit and inaccessible through human reasoning alone (1 Corinthians 2:10).
 
-**Defender** — God's role in standing with and fighting for His people. He actively protects and defends you against spiritual attacks, injustice, and the schemes of the enemy.
+**Defender** — God's active role in standing with and fighting for His people, protecting them against spiritual attacks, injustice, and the schemes of the enemy.
 
 **Defense Attorney** — Someone who stands up for you when someone is accusing you. In this sense, the Holy Spirit is like a defense attorney who exposes lies and helps you overcome attacks.
 
 **Deliverance** — God bringing you out of a difficult situation and fixing the problem. It's what happens when He rescues you, removes the pressure, and brings your circumstances to a happy end.
 
-**Demonstration of the Spirit** — The evident manifestation and activity of the Holy Spirit rather than reliance upon words alone.
+**Demonstration of the Spirit** — The evident, powerful manifestation of the Holy Spirit's work, going beyond mere words to produce tangible results and conviction (1 Corinthians 2:4).
 
 **Deception** — A falsehood presented in a way that causes someone to accept it as truth.
 
-**Dependence** — Trusting that you need God. It's living like a child who knows they need their Father to guide them, rather than trying to act like an adult who doesn't need anyone.
+**Dependence** — A childlike trust that we need God daily for guidance, provision, and strength, rather than relying on our own understanding or ability.
 
-**Destination** — The fulfillment of what God has planned and prepared for a person's life; also, the place God is leading you toward according to His purposes and preparation.
+**Destination** — The fulfillment of God's plan for a person's life; the place and purpose God is leading them toward through His preparation and timing.
 
 **Diligence** — Working hard and staying consistent even when you're tired. It means keeping up the spiritual work of praying and reading your Bible every day, not just when you feel like it. Continuing to seek God, study, work, and remain faithful even when progress appears slow.
 
-**Discernment** — Having spiritual eyes to see what is really happening. The ability to recognize and understand what agrees with God's will and doctrines so you will not be deceived, and can help others not be deceived.
+**Discernment** — Having spiritual eyes to see what is really happening. The ability to recognize and understand what agrees with God's will and doctrines so you will not be deceived, and can help others not be deceived. Spiritually evaluating prophecy, dreams, and other impressions rather than automatically accepting or rejecting them.
 
 **Discipline** — The training or correction you receive from God. Spiritual training that may be uncomfortable but produces the peaceful fruit of righteousness.
 
-**Discovery Journey** — The process of discovering God, His purpose, what He has placed within you, and where you fit within His plan.
+**Discovery Journey** — The lifelong process of learning who God is, discovering the gifts and purpose He has placed within you, and understanding your place in His plan.
 
 **Divine Nature** — The spiritual life and character of God that awakens in a person upon the born-again experience. It is the new capacity to think and respond like God rather than like the world.
 
@@ -152,27 +159,27 @@ image:
 
 **Dominion of Darkness** — The spiritual realm from which believers are delivered through salvation.
 
-**Dual Nature (Soul vs. Spirit)** — The reality that a believer has both a physical body and a spiritual nature (the soul being the mind, will, and emotions, and the spirit being the new creation). The Word of God distinguishes between the two, as the soul often needs renewal while the spirit is already made new.
+**Dual Nature (Soul vs. Spirit)** — The biblical distinction between the soul (mind, will, emotions) which needs ongoing renewal, and the spirit (the new creation) which is already made new in Christ (Hebrews 4:12).
 
 <a name="letter-e"></a>## E
 
-**Ear to Hear** — Spiritual sensitivity to recognize and respond to the Holy Spirit's voice. It's having a heart tuned into God's direction and correction.
+**Ear to Hear** — Spiritual sensitivity and a teachable heart tuned to recognize and respond to the Holy Spirit's voice and direction. It's having a heart tuned into God's direction and correction.
 
 **El Elyon** — A Hebrew name for God meaning "The Most High God." It emphasizes that there is no power or authority above Him, reminding us that our God is bigger than any problem we face.
 
 **El Shaddai** — A name for God meaning "God Almighty" or "The All-Sufficient One." It reminds us that God has all power and resources, is abundant, and actively provides for our growth.
 
-**Endorsement** — Public support or approval, often referring to standing in agreement with what God has already done.
+**Endorsement** — Public agreement with and affirmation of what God has already done or declared, standing in solidarity with His truth and in agreement with what God has already done.
 
 **Endurance** — Continuing faithfully through difficulty. It's the ability to keep going when things are tough, trusting that God remains faithful. It is rooted in confidence in divine character and promises.
 
-**Engagement** — Actively involving God in your life. Instead of hiding from your problems, you intentionally bring them to Him in prayer and ask Him to work in them.
+**Engagement** — The intentional act of bringing your situations, problems, and decisions into God's presence through prayer, inviting Him to work rather than handling things alone.
 
 **Enforcement** — Standing in and applying what Christ has already accomplished through His victory.
 
 **Established** — Becoming stronger, more stable, and confident in God through our relationship with Him. It's a process of spiritual growth where we become more grounded, mature, and anchored in who He is.
 
-**Expected Destination** — The future and hope God has already planned and prepared for a believer.
+**Expected Destination** — The future hope and specific plan God has prepared for a believer, which serves as an anchor for the soul (Hebrews 6:19).
 
 **Expectancy** — A faith-filled anticipation that God can and will intervene supernaturally, refusing to give up hope when circumstances seem impossible.
 
@@ -182,9 +189,12 @@ image:
 
 **Faithfulness** — God's dependable and trustworthy character. It means He never changes, and He always keeps His promises. Consistently doing what God has placed before you, whether the assignment appears large or small.
 
+**Fan Into Flame** — Actively cultivating and developing the gift of God rather than allowing it to become dormant.
+
 **Fear of the Lord** — A deep respect and awe for God... not terror but profound respect. Reverence for God that recognizes Him as Almighty and produces humility and willingness to change.
 
-**Favor** — Unmerited divine approval and open doors that result from obedience and love for God. It is the visible evidence that God is working on your behalf.
+**Favor** — Unmerited divine approval that opens doors and creates opportunities, typically resulting from obedience, humility, and a right relationship with God.
+
 
 **Five-Fold Ministry** — The five ministry gifts given to the Church (apostles, prophets, evangelists, pastors, and teachers) to equip and build up the Body of Christ toward maturity and unity.
 
@@ -192,7 +202,7 @@ image:
 
 **Foreknowledge** — God's knowledge of a person and His purposes before that person's earthly life begins.
 
-**Forward Movement** — Continuing to study, practice, work, prepare, and obey while God's direction becomes clearer.
+**Forward Movement** — The principle that spiritual growth requires continuous progress; studying, practicing, and obeying while God's full direction becomes clearer. Standing still means losing ground.
 
 **Free Will** — The God-given ability to make genuine choices. God desires relationship but won't force us; we must willingly choose to draw near, listen, and obey.
 
@@ -200,15 +210,15 @@ image:
 
 **Good Works** — The actions and opportunities God prepared beforehand for believers to walk in as the fruit of their life in Christ.
 
-**God's Counsel** — God's intention and wise planning that will ultimately stand and prevail over human plans.
+**God's Counsel** — God's wise and intentional planning that ultimately prevails over human schemes and plans (Proverbs 19:21).
 
-**God's Will** — God's desires and direction revealed through His Word. For general matters, Scripture tells us what He wants; for specific personal decisions, we intentionally bring them to Him in prayer.
+**God's Will** — God's desires and direction revealed through Scripture and the Holy Spirit. While general will is clear in the Bible, specific personal guidance comes through prayer and discernment.
 
-**God's Ways** — His character, personality, and established pathways, which believers learn through relationship and intimacy with Him.
+**God's Ways** — God's character, personality, and established patterns of operation, which believers learn through intimate relationship and obedience over time.
 
-**Godliness** — Developing character that reflects God and imitates His nature.
+**Godliness** — The development of Christlike character that reflects God's nature in thoughts, words, and actions.
 
-**Guidance** — The Holy Spirit's direction as the believer begins walking out God's purpose step by step.
+**Guidance** — The Holy Spirit's step-by-step direction as a believer walks out God's purpose, providing clarity for immediate decisions and next steps.
 
 <a name="letter-h"></a>## H
 
@@ -216,13 +226,15 @@ image:
 
 **Helper** — The Holy Spirit who continually assists, empowers, and walks alongside believers in their daily walk with God.
 
-**Heritage** — The spiritual inheritance and rights that belong to those who serve the Lord. It's the identity and blessings God promises to His people, such as protection, vindication, and provision.
+**Heritage** — The spiritual inheritance, identity, blessings, and rights that belong to children of God, including protection, provision, and vindication.
 
-**Hidden with Christ** — Our spiritual identity is securely found in Jesus, not defined by our past or the world's opinion. It means our life is tucked away safely in God's hands, protected and known fully by Him.
+**Hidden with Christ** — Our spiritual identity is securely found in Jesus, not defined by our past or the world's opinion. The secure spiritual identity of believers, whose true life is kept safe in God Himself, independent of worldly opinions or past failures (Colossians 3:3).
 
 **Hold Fast** — Staying firmly attached to God. It means not letting go, even when fear or doubt tries to pull you away during a trial. It is an act of will that must be renewed continually.
 
 **Holy Calling** — The calling believers receive according to God's purpose and grace.
+
+**Holy Spirit and Fire** — The language of Luke 3:16 describing Jesus as the One who baptizes with the Holy Spirit and fire.
 
 **Hope** — A confident expectation that gets you through the night. It's the belief that God hasn't forgotten you and that He has a good ending planned for your story.
 
@@ -244,7 +256,7 @@ image:
 
 **Intercession** — Prayer in which the Holy Spirit helps believers pray concerning situations where they do not know what should be prayed.
 
-**Intercessor** — The Holy Spirit representing believers in prayer, stepping in to help carry burdens, and bringing them into agreement with God's perfect will.
+**Intercessor** — The Holy Spirit representing believers in prayer, stepping in to help carry burdens, and bringing them into agreement with God's perfect will.  One who prays on behalf of others, standing in the gap and carrying their burdens before God. 
 
 **Irrevocable** — Not withdrawn or taken back; used concerning God's gifts and calling.
 
@@ -260,13 +272,17 @@ image:
 
 <a name="letter-m"></a>## M
 
-**Manifestation** — The visible expression or experience of God's goodness and presence.
+**Manifestation** — The visible expression or experience of God's goodness and presence in a person's life or a situation.
 
-**Manifestation of the Spirit** — The Holy Spirit working through believers through the gifts described in 1 Corinthians 12.
+**Manifestation of the Spirit** — The supernatural working of the Holy Spirit through believers via the spiritual gifts listed in 1 Corinthians 12, given to benefit the whole body.
 
 **Message in Tongues** — A public manifestation of the gift of tongues that requires interpretation so the assembled body can be edified.
 
+**Minister of Fire** — A believer who is anointed and ready; when the Holy Spirit moves, they are available to be used for His fire, prophecy, and power.
+
 **Momentum** — The forward movement of your spiritual life. If you stop, you lose ground; if you keep going, you make progress and grow stronger in your faith.
+
+**More Than Conquerors** — Paul's description in Romans 8 of believers overcoming through Christ's love despite difficult circumstances.
 
 <a name="letter-n"></a>## N
 
@@ -276,11 +292,13 @@ image:
 
 **No Condemnation** — The believer's position in Christ in which the case against them has been settled through what Jesus accomplished.
 
-**No Neutral Ground** — The spiritual principle that there is no middle ground in the Christian life; you are either actively engaged in spiritual growth and warfare, or you are losing ground to the enemy. Passive faith is insufficient.
+**No Neutral Ground** — The spiritual principle that there is no middle ground in the Christian life; you are either actively engaged in spiritual growth and warfare, or you are losing ground to the enemy. Passive faith is insufficient and unsustainable.
 
 <a name="letter-o"></a>## O
 
-**Overcomer** — Someone who doesn't give up when things get hard. They choose to stand firm in faith and respond to God, living a lifestyle of perseverance.
+**Overcomer** — Someone who doesn't give up when things get hard. They choose to stand firm in faith and respond to God, living a lifestyle of perseverance. 
+
+**Overcoming** — Walking through trials with Christ and remaining faithful rather than allowing circumstances to defeat you.
 
 <a name="letter-p"></a>## P
 
@@ -289,6 +307,8 @@ image:
 **Patient Endurance** — The ability to remain steady and faithful over time, maintaining the pace God establishes.
 
 **Peace of God** — A calmness that comes from God's Spirit. It's a settled mind that remains steady even when you are surrounded by noise, worry, or trouble.
+
+**Persecution** — Opposition experienced because of a person's identification with and obedience to Christ.
 
 **Perseverance** — Continuing faithfully in prayer and intercession without losing heart.
 
@@ -308,7 +328,11 @@ image:
 
 **Productivity** — Actively fulfilling the purpose God has for you right now. Involves growing in character, helping others, and bearing fruit in this life, not just waiting for heaven.
 
+**Prophetic Fire** — The Holy Spirit’s fire and prophetic activity in and through believers—bold, warm, and alive.
+
 **Prophecy** — Spirit-inspired words spoken in a known language that can communicate revelation, direction, or encouragement.
+
+**Prophetic Generation** — Dr. Zadai's description of a generation in which he expects prophecy and the gifts of the Spirit to become increasingly evident.
 
 **Purpose of the Lord** — God's intention that remains greater than the many plans formed by human reasoning.
 
@@ -320,7 +344,7 @@ image:
 
 **Refute** — To argue against something false. It means you don't accept the enemy's accusations; you stand your ground and declare God's truth instead.
 
-**Renewal of the Mind** — Replacing worldly patterns of thinking with the truth of God's Word.
+**Renewal of the Mind** — The active, ongoing process of replacing worldly, cultural, or deceptive thought patterns with the truth of God's Word, essential for spiritual discernment and proving God's will (Romans 12:2).
 
 **Renewing the Mind** — The active process of replacing worldly, cultural, or anti-Christ mindsets with the truth of God’s Word. It is essential for spiritual survival and for proving God’s perfect will.
 
@@ -336,7 +360,7 @@ image:
 
 **Royal Priesthood** — The corporate identity God gives His people as a priesthood belonging to Him.
 
-**Ruler of This World** — The title Jesus uses in John 14:30 for Satan in the context discussed in this session.
+**Ruler of This World** — The title Jesus uses in John 14:30 for Satan. In this session, Jesus tells us Satan will come, but He has overcome the world.
 
 <a name="letter-s"></a>## S
 
@@ -349,6 +373,8 @@ image:
 **Self-Correction** — Realizing you are thinking wrong and fixing it. When fear tries to take over, you stop and remind yourself of what God's Word says instead of reacting impulsively.
 
 **Self-Denial** — Choosing to say "no" to your own desires. It means putting God's will and needs above your own comfort to learn to rely on Him more fully.
+
+**Self-Feeder** — A believer who personally reads, studies, prays, and learns from Scripture rather than depending completely upon another person for spiritual nourishment.
 
 **Sealed with Christ** — The spiritual reality that we have been raised from our old state and positioned with Jesus in the heavenly realms. It gives us confidence and authority because we don't have to strive to earn our status.
 
@@ -365,6 +391,10 @@ image:
 **Spirit of Adoption** — The Holy Spirit's witness that believers belong to God as His children rather than approaching Him as slaves.
 
 **Spirit of Prophecy** — The testimony of Jesus that forms the foundation and focus of true prophecy.
+
+**Spirit Within** — The Holy Spirit dwelling within the believer and producing a flow of spiritual life and utterance.
+
+**Spirit Upon** — The Holy Spirit's anointing upon a person for empowerment, ministry, and manifestation.
 
 **Spiritual Authority** — Delegated authority exercised through submission to Jesus Christ.
 
@@ -390,6 +420,8 @@ image:
 
 **Standing** — Maintaining and defending the spiritual position already provided rather than attempting to earn or acquire it.
 
+**Steadfastness** — Remaining consistent and faithful under pressure, opposition, or trial.
+
 **Sober-Minded** — Being mentally alert, aware, disciplined, and prepared rather than spiritually careless.
 
 **Special Call** — The particular purpose and assignment God has prepared for an individual's life.
@@ -407,6 +439,10 @@ image:
 **Sword of the Spirit** — The Word of God, used as a spiritual weapon to pull down strongholds, counter lies, and discern truth from error.
 
 <a name="letter-t"></a>## T
+
+**Testing Prophecy** — Examining what is spoken and holding fast to what is good, according to 1 Thessalonians 5.
+
+**Testimony of Jesus** — Speaking about Jesus, His works, His power, and what He has done.
 
 **Thanksgiving** — Maintaining gratitude toward God while praying and waiting for the answer.
 
@@ -430,6 +466,8 @@ image:
 
 **Upward Call** — The call of God in Christ toward which the believer continues pressing.
 
+**Utterance** — Spirit-enabled speech, including tongues and prophetic expression.
+
 <a name="letter-v"></a>## V
 
 **Vindication** — God proving you right and clearing your name. It's the moment He steps in to show that the enemy's lies were wrong and that He is faithful to His promises.
@@ -438,6 +476,8 @@ image:
 
 **Watchful** — Maintaining spiritual awareness because the adversary may operate without immediately revealing his presence. Remaining spiritually alert and expectant after praying.
 
+**Warning Dream** — A dream that shows a difficult possibility as a warning, so we can pray and act, rather than just accepting it as a fixed future.
+
 **Ways of Escape** — The specific path or solution God provides for getting out of a difficult situation. It's the door or method He opens so you don't have to stay stuck in the trouble.
 
 **Weakness** — Knowing that you can't do it alone. In this lesson, it's the realization that your human strength is limited, which actually opens the door for God to use His power in you.
@@ -445,6 +485,8 @@ image:
 **Wisdom** — God-given understanding that helps believers make effective, Spirit-led decisions and walk in alignment with His purposes.
 
 **Workmanship** — The believer as God's creation, project, or work of art being formed in Christ Jesus. The believer as God's ongoing project—someone He is forming, developing, and preparing for.
+
+**Working of Miracles** — A spiritual gift described in 1 Corinthians 12 that Dr. Zadai associates with extraordinary acts of the Holy Spirit.
 
 **Works of the Devil** — The sinful and destructive works that the Son of God appeared to destroy.
 
