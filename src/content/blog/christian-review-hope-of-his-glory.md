@@ -1,6 +1,6 @@
 ---
-title: "A Christian Review of 'The Hope of His Glory' Hymn"
-description: "A theological review of 'The Hope of His Glory' hymn based on Ephesians 1:17-23 — exploring faith, hope, resurrection power, and spiritual discernment."
+title: 'A Christian Review of "The Hope of His Glory" Hymn'
+description: 'A theological review of "The Hope of His Glory" hymn based on Ephesians 1:17-23 — exploring faith, hope, resurrection power, and spiritual discernment.'
 pubDate: 2026-12-24T12:30:00
 author: "Healing Praises"
 tags: ["hymn","spiritual living"]
@@ -100,7 +100,7 @@ As I reflect on this hymn and the truth it contains, I am moved to pray:
 
 May this hymn and its message settle deep in your heart. I'll be singing it over my home this week, and I'd love for you to sing it with me.
 
-<a href="https://www.youtube.com/@HealingPraises-snd" target="_blank">Watch on YouTube</a>
+<a href="https://www.youtube.com/@HealingPraises-snd" target="_blank">Watch on YouTube</a> Once it is recorded and uploaded.
 
 <div style="max-width:950px; margin:1em auto 2em; padding:0 1em;">
   <hr style="border:none; border-top:1px solid #613920; margin:0.5em 0;">

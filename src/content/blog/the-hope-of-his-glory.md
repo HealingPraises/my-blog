@@ -1,5 +1,5 @@
 ---
-title: "The Hope of His Glory - Christian Hymn based on Ephesians 1:17-23"
+title: '"The Hope of His Glory" - Christian Hymn based on Ephesians 1:17-23'
 description: "Discover the Christian hymn 'The Hope of His Glory,' inspired by Ephesians 1:17-23. Let its themes of faith, hope, and divine love transform your spiritual life."
 pubDate: 2026-12-24T12:00:00
 author: "Healing Praises"
@@ -133,7 +133,7 @@ I want to close with a prayer that reflects the heart of this hymn and this pass
 
 May this hymn and its message settle deep in your heart. I'd love for you to sing it with me.
 
-Watch on YouTube once I get it recorded and posted.
+<a href="https://www.youtube.com/@HealingPraises-snd" target="_blank">Watch on YouTube</a> Once it is recorded and uploaded.
 
 <div style="max-width:950px; margin:1em auto 2em; padding:0 1em;">
   <hr style="border:none; border-top:1px solid #613920; margin:0.5em 0;">
@@ -148,6 +148,7 @@ Watch on YouTube once I get it recorded and posted.
     <li style="margin-bottom:8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/forgiveness-as-daily-defense/" style="color:#613920; font-weight:normal; text-decoration:underline;">Forgiveness as a Daily Defense</a></li>
     <li style="margin-bottom:8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/fruit-of-the-spirit/" style="color:#613920; font-weight:normal; text-decoration:underline;">The Fruit of the Spirit as a Battle Plan</a></li>
    <li style="margin-bottom:8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/the-hope-of-his-glory/" style="color:#613920; font-weight:normal; text-decoration:underline;">The Hope of His Glory — Hymn Based on Ephesians 1:17-23</a></li>
+   <li style="margin-bottom:8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/christian-review-hope-of-his-glory/" style="color:#613920; font-weight:normal; text-decoration:underline;">A Christian Review of "The Hope of His Glory" Hymn</a></li>
    </ul>
   <hr style="border: none; border-top: 1px solid #613920; margin: 1.5em 0;">
   <p style="text-align: left; margin: 16px 0;">
