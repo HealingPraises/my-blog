@@ -96,9 +96,9 @@ The renewal of the mind is a central biblical theme. Paul writes that believers 
 
 As I reflect on this hymn and the truth it contains, I am moved to pray:
 
-*Father of glory, grant us the spirit of wisdom and revelation in the knowledge of You. Open the eyes of our understanding that we may know the hope of our calling, the riches of Your grace, and the exceeding greatness of Your power. Let the same power that raised Christ from the dead be at work in us. Help us to live in the victory of Christ, knowing that He is Lord of all and that He shall have the day. Give us wisdom from on high to discern Your truth in an age of deception. In Jesus' name, Amen.*
+*Father of glory, grant us the spirit of wisdom and revelation in the knowledge of You. Open the eyes of our understanding that we may know the hope of our calling through Christ, the riches of Your grace, and the exceeding greatness of Your power. Let the same power that raised Christ from the dead be at work in us. Help us to live in the victory of Christ, knowing that He is Lord of all and that He shall have the day. Give us wisdom from on high to discern Your truth in an age of deception. In Jesus' name, Amen.*
 
-May this hymn and its message settle deep in your heart. I'll be singing it over my home this week, and I'd love for you to sing it with me.
+May this hymn and its message settle deep in your heart. I'd love for you to sing it with me.
 
 <a href="https://www.youtube.com/@HealingPraises-snd" target="_blank">Watch on YouTube</a> Once it is recorded and uploaded.
 

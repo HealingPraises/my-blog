@@ -54,7 +54,7 @@ I created "Entering the Secret Place" to help you practice this — to transitio
 
 I invite you to use this meditation daily. Feed your spirit. Submit your mind, will, and emotions to God and experience the peace of the Most High.
 
-If you'd prefer to follow along with a guided audio version (once I have it recorded and uploaded), you can find it on the **Healing Praises YouTube channel**. Simply press play, close your eyes, and let the words and gentle sounds lead you into His presence. <a href="https://www.youtube.com/@HealingPraises-snd" target="_blank">Watch on YouTube</a>
+If you'd prefer to follow along with a guided audio version (once I have it recorded and uploaded), you can find it on the **Healing Praises YouTube channel**. Simply press play, close your eyes, and let the words and gentle sounds lead you into His presence. <a href="https://www.youtube.com/@HealingPraises-snd" target="_blank">Watch on YouTube</a> Once I have it recorded and uploaded.
 
 ---
 
