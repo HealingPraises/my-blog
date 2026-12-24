@@ -1,6 +1,6 @@
 ---
 title: "Master Definitions List"
-description: "173 alphabetized spiritual definitions from The Shadow of El Shaddai course, Levels 1 through 9."
+description: "alphabetized spiritual definitions inspired from Warrior Notes School of Ministry courses"
 pubDate: 2026-12-21T12:00:00
 tags: ["warrior notes", "study", "foundational", "definitions"]
 image:
@@ -115,8 +115,6 @@ image:
 
 **Conformed to Christ** — The ongoing process of becoming more like Jesus in character and conduct through the transformative work of the Holy Spirit.
 
-**Conformed to Christ** — The process of becoming more like Jesus through the work of the Holy Spirit.
-
 **Counsel** — Wisdom and direction that provides perspective, prevents unnecessary failure, and helps align our plans and decisions with His will.
 
 **Counselor** — The Holy Spirit personally providing instruction, wisdom, correction, and direction to believers.
@@ -146,6 +144,8 @@ image:
 **Destination** — The fulfillment of God's plan for a person's life; the place and purpose God is leading them toward through His preparation and timing.
 
 **Diligence** — Working hard and staying consistent even when you're tired. It means keeping up the spiritual work of praying and reading your Bible every day, not just when you feel like it. Continuing to seek God, study, work, and remain faithful even when progress appears slow.
+
+**Discerning** — Recognizing the time of God's visitation and acting on what the Holy Spirit reveals, rather than missing divine appointments.
 
 **Discernment** — Having spiritual eyes to see what is really happening. The ability to recognize and understand what agrees with God's will and doctrines so you will not be deceived, and can help others not be deceived. Spiritually evaluating prophecy, dreams, and other impressions rather than automatically accepting or rejecting them.
 
@@ -191,10 +191,9 @@ image:
 
 **Fan Into Flame** — Actively cultivating and developing the gift of God rather than allowing it to become dormant.
 
-**Fear of the Lord** — A deep respect and awe for God... not terror but profound respect. Reverence for God that recognizes Him as Almighty and produces humility and willingness to change.
+**Fear of the Lord** — A deep respect and awe for God... not terror but profound respect. Reverence for God that recognizes Him as Almighty and produces humility and willingness to change. It is the beginning of wisdom and keeps us sober-minded.
 
 **Favor** — Unmerited divine approval that opens doors and creates opportunities, typically resulting from obedience, humility, and a right relationship with God.
-
 
 **Five-Fold Ministry** — The five ministry gifts given to the Church (apostles, prophets, evangelists, pastors, and teachers) to equip and build up the Body of Christ toward maturity and unity.
 
@@ -234,11 +233,15 @@ image:
 
 **Holy Calling** — The calling believers receive according to God's purpose and grace.
 
+**Holy Spirit** — The third Person of the Trinity who dwells within and rests upon believers, imparting wisdom, understanding, counsel, might, knowledge, and the fear of the Lord. He reveals truth, teaches, guides into God's purposes, and empowers supernatural living.
+
 **Holy Spirit and Fire** — The language of Luke 3:16 describing Jesus as the One who baptizes with the Holy Spirit and fire.
 
 **Hope** — A confident expectation that gets you through the night. It's the belief that God hasn't forgotten you and that He has a good ending planned for your story.
 
 <a name="letter-i"></a>## I
+
+**Idle Words** — Words with the wrong intention or wrong destination; inoperative, nonworking speech that fails to accomplish God's purposes. They create roadblocks rather than access to God's power.
 
 **Imitator of God** — A call to act like God. Just as a child copies a parent, we observe God's character (love, patience, justice) and reflect it in our own actions.
 
@@ -263,6 +266,8 @@ image:
 <a name="letter-j"></a>## J
 
 <a name="letter-k"></a>## K
+
+**Kingdom of God** — God's government established on earth through Jesus' death and resurrection. Every believer born again is part of it. It operates by spiritual laws and principles, and believers access its provisions through faith, submission, and covenant authority.
 
 <a name="letter-l"></a>## L
 
@@ -344,8 +349,6 @@ image:
 
 **Refute** — To argue against something false. It means you don't accept the enemy's accusations; you stand your ground and declare God's truth instead.
 
-**Renewal of the Mind** — The active, ongoing process of replacing worldly, cultural, or deceptive thought patterns with the truth of God's Word, essential for spiritual discernment and proving God's will (Romans 12:2).
-
 **Renewing the Mind** — The active process of replacing worldly, cultural, or anti-Christ mindsets with the truth of God’s Word. It is essential for spiritual survival and for proving God’s perfect will.
 
 **Rest** — A spiritual state of peace and security God provides. It's like the "Promised Land" for the soul—a place of fulfillment entered through faith, not striving or doubt.
@@ -363,6 +366,8 @@ image:
 **Ruler of This World** — The title Jesus uses in John 14:30 for Satan. In this session, Jesus tells us Satan will come, but He has overcome the world.
 
 <a name="letter-s"></a>## S
+
+**Sanctification** — Separation from the world's way of doing and thinking; disconnecting from worldly systems and connecting with God. It is a circumcision of the heart, not merely an outward list of rules.
 
 **Scorched Places** — Difficult seasons in which circumstances may be challenging while God's provision and guidance remain available.
 
@@ -382,7 +387,7 @@ image:
 
 **Skill Set** — Abilities developed through training, practice, education, and experience that can prepare a person to fulfill God's call.
 
-**Soul** — The mind, will, and emotions of a person.
+**Soul** — The mind, will, and emotions of a person. It connects directly to the spirit man and can be wounded by untrue words spoken against a person, creating a "dark vest" that obscures who they truly are in Christ.
 
 **Soul vs. Spirit** — The distinction between the soul (mind, will, and emotions) which must be renewed, and the spirit (the eternal part of you) which is made new at conversion. Many Christians operate only at the soul level, lacking the depth of spiritual engagement.
 
@@ -415,8 +420,6 @@ image:
 **Spiritual Stability** — Remaining established in God through developed character and continual relationship with Him.
 
 **Spiritual Warfare** — The conflict believers encounter involving spiritual opposition rather than merely natural circumstances or people.
-
-**Stand** — To maintain and defend the spiritual position already provided rather than attempting to earn or acquire it.
 
 **Standing** — Maintaining and defending the spiritual position already provided rather than attempting to earn or acquire it.
 
@@ -471,6 +474,8 @@ image:
 <a name="letter-v"></a>## V
 
 **Vindication** — God proving you right and clearing your name. It's the moment He steps in to show that the enemy's lies were wrong and that He is faithful to His promises.
+
+**Visitation** — A planned time when God visits a person to reveal spiritual truths, activate them in their supernatural assignment, and instruct them in His plan. Everyone who knows God can expect more than one visitation. Missing the time of your visitation can be disastrous.
 
 <a name="letter-w"></a>## W
 
