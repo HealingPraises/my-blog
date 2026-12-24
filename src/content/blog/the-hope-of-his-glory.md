@@ -3,7 +3,7 @@ title: '"The Hope of His Glory" - Christian Hymn based on Ephesians 1:17-23'
 description: "Discover the Christian hymn 'The Hope of His Glory,' inspired by Ephesians 1:17-23. Let its themes of faith, hope, and divine love transform your spiritual life."
 pubDate: 2026-12-24T12:00:00
 author: "Healing Praises"
-tags: ["hymn", "sound healing", "spiritual living"]
+tags: ["hymn", "sound healing", "spiritual living", "tounge drum"]
 image:
   url: "/Ephesians.jpg"
   alt: "Bible open to Ephesians"
