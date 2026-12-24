@@ -179,7 +179,8 @@ If this hymn blesses you, I’d love to hear how God speaks to you through it.
     <li style="margin-bottom:8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/the-secret-to-spiritual-growth/" style="color:#613920; font-weight:normal; text-decoration:underline;">The Secret to Spiritual Growth: A 3-Tier Strategy for Bible Study</a></li>
     <li style="margin-bottom:8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/forgiveness-as-daily-defense/" style="color:#613920; font-weight:normal; text-decoration:underline;">Forgiveness as a Daily Defense</a></li>
     <li style="margin-bottom:8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/fruit-of-the-spirit/" style="color:#613920; font-weight:normal; text-decoration:underline;">The Fruit of the Spirit as a Battle Plan</a></li>
-  </ul>
+   <li style="margin-bottom:8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/days-of-heaven-on-earth-hymn/" style="color:#613920; font-weight:normal; text-decoration:underline;">The Hope of His Glory — Hymn Based on Ephesians 1:17-23</a></li>
+   </ul>
   <hr style="border: none; border-top: 1px solid #613920; margin: 1.5em 0;">
   <p style="text-align: left; margin: 16px 0;">
     👉 Read more in my new book: <a href="https://books.brightlearn.ai/Days-of-Heaven-on-Earth-Walking-in-the-448c07ad8-en/index.html" target="_blank" rel="noopener noreferrer" style="color: #613920;">Days of Heaven on Earth: Walking in the Perfect Will of God</a>
