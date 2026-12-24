@@ -87,7 +87,7 @@ I'll be taking more classes from Warrior Notes and sharing what I learn.
     <li style="margin-bottom:8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/fruit-of-the-spirit/" style="color:#613920; font-weight:normal; text-decoration:underline;">The Fruit of the Spirit as a Battle Plan</a></li>
   <li style="margin-bottom:8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/the-hope-of-his-glory/" style="color:#613920; font-weight:normal; text-decoration:underline;">The Hope of His Glory — Hymn Based on Ephesians 1:17-23</a></li>
   <li style="margin-bottom:8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/christian-review-hope-of-his-glory/" style="color:#613920; font-weight:normal; text-decoration:underline;">A Christian Review of "The Hope of His Glory" Hymn</a></li>
-   </ul>
+  </ul>
   <hr style="border: none; border-top: 1px solid #613920; margin: 1.5em 0;">
   <p style="text-align: left; margin: 16px 0;">
     👉 Read more in my new book: <a href="https://books.brightlearn.ai/Days-of-Heaven-on-Earth-Walking-in-the-448c07ad8-en/index.html" target="_blank" rel="noopener noreferrer" style="color: #613920;">Days of Heaven on Earth: Walking in the Perfect Will of God</a>
