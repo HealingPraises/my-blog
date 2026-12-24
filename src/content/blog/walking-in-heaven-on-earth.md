@@ -44,7 +44,7 @@ Living in alignment with God’s will brings tangible blessings that extend beyo
     <li style="margin-bottom:8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/the-secret-to-spiritual-growth/" style="color:#613920; font-weight:normal; text-decoration:underline;">The Secret to Spiritual Growth: A 3-Tier Strategy for Bible Study</a></li>
     <li style="margin-bottom:8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/forgiveness-as-daily-defense/" style="color:#613920; font-weight:normal; text-decoration:underline;">Forgiveness as a Daily Defense</a></li>
     <li style="margin-bottom:8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/fruit-of-the-spirit/" style="color:#613920; font-weight:normal; text-decoration:underline;">The Fruit of the Spirit as a Battle Plan</a></li>
-   <li style="margin-bottom:8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/days-of-heaven-on-earth-hymn/" style="color:#613920; font-weight:normal; text-decoration:underline;">The Hope of His Glory — Hymn Based on Ephesians 1:17-23</a></li>
+   <li style="margin-bottom:8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/the-hope-of-his-glory/" style="color:#613920; font-weight:normal; text-decoration:underline;">The Hope of His Glory — Hymn Based on Ephesians 1:17-23</a></li>
    </ul>
   <hr style="border: none; border-top: 1px solid #613920; margin: 1.5em 0;">
   <p style="text-align: left; margin: 16px 0;">
