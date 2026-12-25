@@ -139,6 +139,8 @@ To make use of these frequencies deliberately, I recommend this approach:
     <li style="margin-bottom:8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/the-secret-to-spiritual-growth/" style="color:#613920; font-weight:normal; text-decoration:underline;">The Secret to Spiritual Growth: A 3-Tier Strategy for Bible Study</a></li>
     <li style="margin-bottom:8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/forgiveness-as-daily-defense/" style="color:#613920; font-weight:normal; text-decoration:underline;">Forgiveness as a Daily Defense</a></li>
     <li style="margin-bottom:8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/fruit-of-the-spirit/" style="color:#613920; font-weight:normal; text-decoration:underline;">The Fruit of the Spirit as a Battle Plan</a></li>
+  <li style="margin-bottom:8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/scriptural-review-of-days-of-heaven/" style="color:#613920; font-weight:normal; text-decoration:underline;">A Scriptural Review of "Days of Heaven on Earth" Hymn</a></li>
+  <li style="margin-bottom:8px;"><a href="https://my-blog.healingpraises.workers.dev/blog/scriptural-review-of-days-of-heaven/" style="color:#613920; font-weight:normal; text-decoration:underline;">A Scriptural Review of "Days of Heaven on Earth" Hymn</a></li>
   </ul>
   <hr style="border: none; border-top: 1px solid #613920; margin: 1.5em 0;">
   <p style="text-align: left; margin: 16px 0;">
