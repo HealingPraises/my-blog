@@ -146,6 +146,3 @@ To make use of these frequencies deliberately, I recommend this approach:
     👉 Read more in my new book: <a href="https://books.brightlearn.ai/Days-of-Heaven-on-Earth-Walking-in-the-448c07ad8-en/index.html" target="_blank" rel="noopener noreferrer" style="color: #613920;">Days of Heaven on Earth: Walking in the Perfect Will of God</a>
   </p>
 </div>
-
-<small style="color: #B89880; font-size: 0.7em; text-align: left; display: block; margin-top: 1em;">Photo by [Name] on Unsplash</small>
-
