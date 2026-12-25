@@ -147,3 +147,4 @@ To make use of these frequencies deliberately, I recommend this approach:
 </div>
 
 <small style="color: #B89880; font-size: 0.7em; text-align: left; display: block; margin-top: 1em;">Photo by [Name] on Unsplash</small>
+
