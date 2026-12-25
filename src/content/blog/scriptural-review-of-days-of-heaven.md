@@ -5,13 +5,13 @@ pubDate: 2026-12-24T12:50:00
 author: "Healing Praises"
 tags: ["hymn", "sound healing", "tongue drum", "spiritual living"]
 image:
-  url: "/DaysOfHeaven.png"
+  url: "/DaysofHeaven.png"
   alt: "Heaven shining down on person"
 ---
 
 <div style="display: flex; gap: 20px; align-items: center; max-width: 950px; margin: 1em auto;">
   <div style="flex-shrink: 0;">
-    <img src="/DaysOfHeaven.png" alt=""Heaven shining down on person" style="max-width: 150px; height: auto; display: block; border-radius: 12px;" />
+    <img src="/DaysofHeaven.png" alt=""Heaven shining down on person" style="max-width: 150px; height: auto; display: block; border-radius: 12px;" />
   </div>
   <blockquote style="border-left: 4px solid #613920; padding: 0 0 0 20px; font-style: italic; color: #613920; margin: 0;">
     <p style="margin: 0;">"For the weapons of our warfare are not carnal, but mighty through God to the pulling down of strongholds; Casting down imaginations, and every high thing that exalteth itself against the knowledge of God, and bringing into captivity every thought to the obedience of Christ;" — <strong>2 Corinthians 10:4-5</strong></p>
