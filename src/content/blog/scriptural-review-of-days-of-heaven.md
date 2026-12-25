@@ -18,7 +18,7 @@ image:
   </blockquote>
 </div>
 
-I wrote the hymn "Days of Heaven on Earth" with a specific purpose in mind — to weave together deep scriptural truth with sound healing frequencies that can transform both the mind and the spirit. Today, I want to walk through each verse and explore the rich theological foundations that make this hymn so much more than a simple song.
+I wrote the hymn "Days of Heaven on Earth" with a specific purpose in mind — to weave together deep scriptural truth with sound healing frequencies that can transform both the mind and the spirit. Let's walk through each verse and explore the rich theological foundations that make this hymn so much more than a simple song.
 
 ## Verse One: The Foundation of Scripture
 
@@ -124,7 +124,7 @@ To make use of these frequencies deliberately, I recommend this approach:
 
 *Lord, renew this mind in me. Let Your Word bind deep in my heart. When I hear the tones of this hymn, let Your Spirit bring Your peace into every chamber of my soul. Restore me where I have fallen, strengthen me where I am weak, and fill me with Your Comforter. May the Days of Heaven reign in me, on Earth as it shall be. In Jesus' name, Amen.*
 
-<a href="https://www.youtube.com/@HealingPraises-snd" target="_blank">Watch on YouTube</a>
+<a href="https://www.youtube.com/@HealingPraises-snd" target="_blank">Watch on YouTube</a> Once recorded and uploaded.
 
 <div style="max-width:950px; margin:1em auto 2em; padding:0 1em;">
   <hr style="border:none; border-top:1px solid #613920; margin:0.5em 0;">
